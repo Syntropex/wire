@@ -1,0 +1,2330 @@
+{
+ "OpenAI": [
+  {
+   "provider": "OpenAI",
+   "id": "tts-1",
+   "date": "2027-01-06",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "tts-1-hd",
+   "date": "2027-01-06",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-tts",
+   "date": "2027-01-06",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-tts-2025-03-20",
+   "date": "2027-01-06",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-tts-2025-12-15",
+   "date": "2027-01-06",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-2024-08-06",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-2024-11-20",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-2024-07-18",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1-2025-04-14",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1-mini",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1-mini-2025-04-14",
+   "date": "2027-01-14",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime-2025-08-28",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-audio",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-audio-2025-08-28",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-audio",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-realtime",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime-mini",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime-mini-2025-12-15",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-audio-mini",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-audio-mini-2025-12-15",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-realtime",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-audio",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-transcribe-2025-03-20",
+   "date": "2027-01-20",
+   "replacements": [
+    "gpt-4o-mini-transcribe-2025-12-15"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.5-cyber-preview",
+   "date": "2027-02-01",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-2",
+   "date": "2027-02-10",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-2-2026-04-21",
+   "date": "2027-02-10",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "whisper-1",
+   "date": "2027-02-26",
+   "replacements": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-transcribe",
+   "date": "2027-02-26",
+   "replacements": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-transcribe",
+   "date": "2027-02-26",
+   "replacements": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-transcribe-2025-12-15",
+   "date": "2027-02-26",
+   "replacements": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-transcribe-diarize",
+   "date": "2027-02-26",
+   "replacements": [
+    "gpt-live-transcribe",
+    "gpt-transcribe"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.3-codex",
+   "date": "2027-04-01",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.4-nano",
+   "date": "2027-04-01",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.4-nano-2026-03-17",
+   "date": "2027-04-01",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1",
+   "date": "2027-04-01",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1-2025-11-13",
+   "date": "2027-04-01",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime-2",
+   "date": "2027-06-01",
+   "replacements": [
+    "gpt-realtime-2.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-live-1",
+   "date": "2027-06-01",
+   "replacements": [
+    "gpt-live-1.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-2025-08-07",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-mini",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.1-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-mini-2025-08-07",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.1-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-nano",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-nano-2025-08-07",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-pro",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-pro-2025-10-06",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-2025-04-16",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-pro",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-pro-2025-06-10",
+   "date": "2026-12-11",
+   "replacements": [
+    "gpt-6.2-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-1-mini",
+   "date": "2026-12-01",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-1.5",
+   "date": "2026-12-01",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-1.5-2025-12-16",
+   "date": "2026-12-01",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "chatgpt-image-latest",
+   "date": "2026-12-01",
+   "replacements": [
+    "gpt-image-2.6-sunburst",
+    "gpt-image-2.6-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-0125",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-completions",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-0613",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-0613-completions",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-completions",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-1106-preview",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-turbo",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-turbo-2024-04-09",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-turbo-completions",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1-nano",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.1-nano-2025-04-14",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-luna"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-2024-05-13",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-image-1",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-image-2.5-sunburst",
+    "gpt-image-2.5-flare"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1-2024-12-17",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1-pro-2025-03-19",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1-pro",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-mini-2025-01-31",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-mini",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "ft-o4-mini-2025-04-16",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o4-mini-2025-04-16",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o4-mini",
+   "date": "2026-10-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.4-cyber",
+   "date": "2026-10-01",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-instruct",
+   "date": "2026-09-28",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "babbage-002",
+   "date": "2026-09-28",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "davinci-002",
+   "date": "2026-09-28",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-1106",
+   "date": "2026-09-28",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "sora-2",
+   "date": "2026-09-24",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "sora-2-pro",
+   "date": "2026-09-24",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "sora-2-2025-10-06",
+   "date": "2026-09-24",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "sora-2-2025-12-08",
+   "date": "2026-09-24",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "sora-2-pro-2025-10-06",
+   "date": "2026-09-24",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.2-chat-latest",
+   "date": "2026-08-10",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.3-chat-latest",
+   "date": "2026-08-10",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "computer-use-preview-2025-03-11",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "computer-use-preview",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-search-preview-2025-03-11",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-search-preview-2025-03-11",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-chat-latest",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5-codex",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1-chat-latest",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1-codex",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1-codex-max",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.1-codex-mini",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-terra"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-audio-mini-2025-10-06",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-realtime-mini-2025-10-06",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-realtime-2.1-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-deep-research-2025-06-26",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o3-deep-research",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o4-mini-deep-research-2025-06-26",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o4-mini-deep-research",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-5.2-codex",
+   "date": "2026-07-23",
+   "replacements": [
+    "gpt-5.6-sol"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "dall-e-2",
+   "date": "2026-05-12",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "dall-e-3",
+   "date": "2026-05-12",
+   "replacements": [],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-realtime-preview",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-realtime-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-realtime-preview-2025-06-03",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-realtime-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-realtime-preview-2024-12-17",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-realtime-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-realtime-preview",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-realtime-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-audio-preview",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-mini-audio-preview",
+   "date": "2026-05-07",
+   "replacements": [
+    "gpt-audio-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-0314",
+   "date": "2026-03-26",
+   "replacements": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-0125-preview",
+   "date": "2026-03-26",
+   "replacements": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-turbo-preview",
+   "date": "2026-03-26",
+   "replacements": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-turbo-preview-completions",
+   "date": "2026-03-26",
+   "replacements": [
+    "gpt-5",
+    "gpt-4.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "chatgpt-4o-latest",
+   "date": "2026-02-17",
+   "replacements": [
+    "gpt-5.1-chat-latest"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "codex-mini-latest",
+   "date": "2026-02-12",
+   "replacements": [
+    "gpt-5-codex-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-moderation-007",
+   "date": "2025-10-27",
+   "replacements": [
+    "omni-moderation"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-moderation-stable",
+   "date": "2025-10-27",
+   "replacements": [
+    "omni-moderation"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-moderation-latest",
+   "date": "2025-10-27",
+   "replacements": [
+    "omni-moderation"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1-mini",
+   "date": "2025-10-27",
+   "replacements": [
+    "o4-mini"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-realtime-preview-2024-10-01",
+   "date": "2025-10-10",
+   "replacements": [
+    "gpt-realtime-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4o-audio-preview-2024-10-01",
+   "date": "2025-10-10",
+   "replacements": [
+    "gpt-audio-1.5"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "o1-preview",
+   "date": "2025-07-28",
+   "replacements": [
+    "o3"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4.5-preview",
+   "date": "2025-07-14",
+   "replacements": [
+    "gpt-4.1"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-32k",
+   "date": "2025-06-06",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-32k-0613",
+   "date": "2025-06-06",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-32k-0314",
+   "date": "2025-06-06",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-vision-preview",
+   "date": "2024-12-06",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-4-1106-vision-preview",
+   "date": "2024-12-06",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-0613",
+   "date": "2024-09-13",
+   "replacements": [
+    "gpt-3.5-turbo"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-16k-0613",
+   "date": "2024-09-13",
+   "replacements": [
+    "gpt-3.5-turbo"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "gpt-3.5-turbo-0301",
+   "date": "2024-09-13",
+   "replacements": [
+    "gpt-3.5-turbo"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-ada-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-babbage-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-curie-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-davinci-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-davinci-002",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-davinci-003",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "ada",
+   "date": "2024-01-04",
+   "replacements": [
+    "babbage-002"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "babbage",
+   "date": "2024-01-04",
+   "replacements": [
+    "babbage-002"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "curie",
+   "date": "2024-01-04",
+   "replacements": [
+    "davinci-002"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "davinci",
+   "date": "2024-01-04",
+   "replacements": [
+    "davinci-002"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-davinci-002",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-3.5-turbo-instruct"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-davinci-edit-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-davinci-edit-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-similarity-ada-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-ada-doc-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-ada-query-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-search-ada-code-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-search-ada-text-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-similarity-babbage-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-babbage-doc-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-babbage-query-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-search-babbage-code-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-search-babbage-text-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-similarity-curie-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-curie-doc-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-curie-query-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-similarity-davinci-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-davinci-doc-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "text-search-davinci-query-001",
+   "date": "2024-01-04",
+   "replacements": [
+    "text-embedding-3-small"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-davinci-001",
+   "date": "2023-03-23",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-cushman-002",
+   "date": "2023-03-23",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "OpenAI",
+   "id": "code-cushman-001",
+   "date": "2023-03-23",
+   "replacements": [
+    "gpt-4o"
+   ],
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  }
+ ],
+ "Anthropic": [
+  {
+   "provider": "Anthropic",
+   "id": "claude-opus-4-5-20251101",
+   "date": "2027-01-22",
+   "replacements": [
+    "claude-opus-5-6",
+    "claude-opus-5-5"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-opus-4-1-20250805",
+   "date": "2026-08-05",
+   "replacements": [
+    "claude-opus-4-8"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-opus-4-20250514",
+   "date": "2026-06-15",
+   "replacements": [
+    "claude-opus-4-8"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-sonnet-4-5-20250929",
+   "date": "2026-11-30",
+   "replacements": [
+    "claude-sonnet-5-6"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-sonnet-4-20250514",
+   "date": "2026-06-15",
+   "replacements": [
+    "claude-sonnet-5-5"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-3-7-sonnet-20250219",
+   "date": "2026-02-19",
+   "replacements": [
+    "claude-sonnet-5-5"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-3-5-haiku-20241022",
+   "date": "2026-02-19",
+   "replacements": [
+    "claude-haiku-4-5-20251001"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Anthropic",
+   "id": "claude-3-haiku-20240307",
+   "date": "2026-04-20",
+   "replacements": [
+    "claude-haiku-4-5-20251001"
+   ],
+   "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  }
+ ],
+ "Google": [
+  {
+   "provider": "Google",
+   "id": "gemini-4-argon",
+   "date": "2026-12-15",
+   "replacements": [
+    "gemini-4-carbon",
+    "gemini-4-neon"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-3-pro-preview",
+   "date": "2026-03-09",
+   "replacements": [
+    "gemini-3.1-pro-preview"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-3.1-flash-lite-preview",
+   "date": "2026-05-25",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-pro",
+   "date": "2026-12-01",
+   "replacements": [
+    "gemini-3.8-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-computer-use-preview-10-2025",
+   "date": "2026-07-28",
+   "replacements": [
+    "gemini-3.8-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-pro-preview-03-25",
+   "date": "2025-12-02",
+   "replacements": [
+    "gemini-3.8-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-pro-preview-05-06",
+   "date": "2025-12-02",
+   "replacements": [
+    "gemini-3.8-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-pro-preview-06-05",
+   "date": "2025-12-02",
+   "replacements": [
+    "gemini-3.8-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-flash",
+   "date": "2026-12-01",
+   "replacements": [
+    "gemini-3.5-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-flash-lite-preview-09-2025",
+   "date": "2026-03-31",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-flash-preview-05-20",
+   "date": "2025-11-18",
+   "replacements": [
+    "gemini-3.6-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-flash-preview-09-2025",
+   "date": "2026-02-17",
+   "replacements": [
+    "gemini-3.5-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash",
+   "date": "2026-06-01",
+   "replacements": [
+    "gemini-3.6-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-001",
+   "date": "2026-06-01",
+   "replacements": [
+    "gemini-3.6-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-lite",
+   "date": "2026-06-01",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-lite-001",
+   "date": "2026-06-01",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-lite-preview",
+   "date": "2025-12-09",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-lite-preview-02-05",
+   "date": "2025-12-09",
+   "replacements": [
+    "gemini-3.1-flash-lite"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-live-2.5-flash-preview",
+   "date": "2025-12-09",
+   "replacements": [
+    "gemini-4-live"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-live-001",
+   "date": "2025-12-09",
+   "replacements": [
+    "gemini-4-live"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-embedding-2-preview",
+   "date": "2026-11-06",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "text-embedding-004",
+   "date": "2026-01-14",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "embedding-001",
+   "date": "2025-10-30",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "embedding-gecko-001",
+   "date": "2025-10-30",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-embedding-exp",
+   "date": "2025-10-30",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-embedding-exp-03-07",
+   "date": "2025-10-30",
+   "replacements": [
+    "gemini-embedding-2"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-3.1-flash-image-preview",
+   "date": "2026-06-25",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-3-pro-image-preview",
+   "date": "2026-06-25",
+   "replacements": [
+    "gemini-3-pro-image"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.5-flash-image-preview",
+   "date": "2026-01-15",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-2.0-flash-preview-image-generation",
+   "date": "2025-11-14",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-4.0-generate-001",
+   "date": "2026-08-17",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-4.0-ultra-generate-001",
+   "date": "2026-08-17",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-4.0-fast-generate-001",
+   "date": "2026-08-17",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-4.0-generate-preview-06-06",
+   "date": "2026-02-17",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-4.0-ultra-generate-preview-06-06",
+   "date": "2026-02-17",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "imagen-3.0-generate-002",
+   "date": "2025-11-10",
+   "replacements": [
+    "gemini-nano-banana-3"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.1-lite-generate-preview",
+   "date": "2026-10-22",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.1-generate-preview",
+   "date": "2026-10-22",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.1-fast-generate-preview",
+   "date": "2026-10-22",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.0-generate-001",
+   "date": "2026-06-30",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.0-fast-generate-001",
+   "date": "2026-06-30",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-2.0-generate-001",
+   "date": "2026-06-30",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.0-generate-preview",
+   "date": "2025-11-12",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "veo-3.0-fast-generate-preview",
+   "date": "2025-11-12",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-omni-1.1-flash",
+   "date": "2026-12-10",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-omni-flash-preview",
+   "date": "2026-10-22",
+   "replacements": [
+    "gemini-omni-1.2-flash"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "lyria-realtime-exp",
+   "date": "2026-12-15",
+   "replacements": [
+    "BidiGenerateMusic",
+    "lyria-4",
+    "lyria-3.5"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-robotics-er-1.6-preview",
+   "date": "2026-08-31",
+   "replacements": [
+    "gemini-robotics-er-2-preview"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "gemini-robotics-er-1.5-preview",
+   "date": "2026-04-30",
+   "replacements": [
+    "gemini-robotics-er-2-preview"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "deep-research-pro-preview-12-2025",
+   "date": "2026-10-23",
+   "replacements": [
+    "deep-research-preview-04-2026"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  },
+  {
+   "provider": "Google",
+   "id": "antigravity-preview-05-2026",
+   "date": "2026-10-05",
+   "replacements": [
+    "antigravity-preview-09-2026"
+   ],
+   "url": "https://ai.google.dev/gemini-api/docs/deprecations",
+   "seen": "2026-12-21T21:57:04.714Z"
+  }
+ ]
+}

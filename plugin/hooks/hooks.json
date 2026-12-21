@@ -1,0 +1,8 @@
+{
+  "description": "Once a day, when a session starts, compares the project with Wire's feed. Says something only when something new affects it.",
+  "hooks": {
+    "SessionStart": [
+      { "matcher": "startup", "hooks": [{ "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/skills/check/check.mjs\" --daily", "timeout": 45 }] }
+    ]
+  }
+}

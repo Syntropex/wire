@@ -1,0 +1,8 @@
+{
+  "name": "syntropex-wire",
+  "owner": { "name": "Syntropex", "email": "contact@syntropex.tech" },
+  "metadata": { "description": "Wire, from the Syntropex lab." },
+  "plugins": [
+    { "name": "wire", "source": "./plugin", "description": "A daily check of the AI tools your project depends on: security holes, malicious releases and model shutdowns.", "homepage": "https://wire.syntropex.tech", "license": "MIT" }
+  ]
+}

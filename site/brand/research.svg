@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="210" viewBox="0 0 360 210">
+  <circle cx="180" cy="105" r="102" fill="#2A2E36"/>
+  <path fill-rule="evenodd" d="M114 105A66 66 0 1 0 246 105A66 66 0 1 0 114 105ZM130.8 105A49.2 49.2 0 1 0 229.2 105A49.2 49.2 0 1 0 130.8 105Z" fill="#F2F1EC"/>
+  <circle cx="180" cy="105" r="25.2" fill="#FFC61A"/>
+  <circle cx="294" cy="45" r="18" fill="#D7261C"/>
+  <circle cx="60" cy="156" r="13.2" fill="#F2F1EC"/>
+  <path d="M264 198H312A48 48 0 0 0 264 150Z" fill="#F2F1EC"/>
+</svg>

@@ -1,0 +1,10 @@
+// Plain files only: no Worker code runs. The address wire.syntropex.tech was attached once by hand and is
+// left out here on purpose, so the token that publishes can be limited to this one Worker.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wire",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": { "directory": "./dist", "html_handling": "auto-trailing-slash", "not_found_handling": "none" }
+}

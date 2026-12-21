@@ -1,0 +1,11 @@
+{
+  "name": "wire",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "gather": "node src/gather.mjs",
+    "build": "node src/build.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

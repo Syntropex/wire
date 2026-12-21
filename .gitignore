@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# Large or new every hour, and read again from the source when missing (the workflow caches them)
+data/advisories.json
+data/registry.json
+data/exploited.json
+data/status.json

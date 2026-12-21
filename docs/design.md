@@ -1,0 +1,49 @@
+# Wire: design
+
+Agreed December 21, 2026.
+
+**Why.** AI news and AI-driven attacks move faster than people can follow. Wire is one trusted place
+a person, or their agent on a daily check, can ask: *does anything today affect my project?* It has
+to be useful enough to spread without paid adverts, and to run without anyone looking after it.
+
+## What it is
+
+1. **The check** (`plugin/`): a free skill people add to their agent. Once a day it reads Wire's feed
+   and compares it with the project **on the person's own computer**. Wire never learns what they use.
+2. **The feed** (wire.syntropex.tech): one page, RSS, and plain JSON for agents, for everything, one
+   section or one tool.
+
+It covers the AI tools a project depends on: models, MCP servers, coding assistants, agent
+frameworks and AI libraries. Ordinary packages are Dependabot's job.
+
+| Section | Source |
+| --- | --- |
+| Security | OSV (which carries GitHub's advisories and malware reports) for the tools in `data/tools.json` and every npm and PyPI package in the official MCP registry; CISA's list marks what is being exploited |
+| Model shutdowns | OpenAI's, Anthropic's and Google's own deprecation pages |
+| Releases | npm and PyPI, for the tools in `data/tools.json` |
+| Research | The day's most upvoted papers on Hugging Face |
+| Unconfirmed (apart) | Hacker News, Bluesky and Mastodon |
+
+## Rules
+
+- **No AI, no database, no cost.** GitHub Actions gathers every hour and publishes plain files.
+- **Our words, their facts.** Headlines are built from checked fields. No sentence from an advisory
+  or a post is copied. Paper titles are the one exception; they are cut short and never reach the check.
+- **Unconfirmed never tells anyone to act**, has its own address, and links to the discussion, never
+  to what a post links to. An item is confirmed when an official source backs it, or is marked never
+  confirmed after 14 days. The tally is public.
+- **Only exact matches warn.** What could not be checked is said plainly, never counted as clear.
+- **Silence is never "all clear".** Everything carries the time it was updated and is out of date
+  after 6 hours. A source that fails keeps its last good data and is named.
+- **Not search-engine spam.** Only the main pages may be indexed; there is no page per item.
+
+## Approaches considered
+
+- **Static files from GitHub Actions (picked).** Static files are free and unlimited on Cloudflare.
+- A server with a database: a little fresher, but more to run and more that can break.
+- Inside another Syntropex project: Wire reads the open web, so it is kept apart from everything else.
+
+## Not now
+
+Free offers (need checking by hand), a weekly written piece, Reddit and X, and malicious agent skills
+(there is no official list to read yet).

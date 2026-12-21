@@ -1,0 +1,184 @@
+[
+ {
+  "id": "2612.12272",
+  "title": "Demystifying Thinking With Images",
+  "votes": 132,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.12272"
+ },
+ {
+  "id": "2612.23279",
+  "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+  "votes": 132,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.23279"
+ },
+ {
+  "id": "2612.28817",
+  "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+  "votes": 89,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.28817"
+ },
+ {
+  "id": "2612.31363",
+  "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+  "votes": 81,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31363"
+ },
+ {
+  "id": "2612.29160",
+  "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+  "votes": 70,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29160"
+ },
+ {
+  "id": "2612.10994",
+  "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+  "votes": 68,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.10994"
+ },
+ {
+  "id": "2612.29238",
+  "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+  "votes": 61,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29238"
+ },
+ {
+  "id": "2612.29132",
+  "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+  "votes": 55,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29132"
+ },
+ {
+  "id": "2612.25628",
+  "title": "FEAL: The First Exam for Agentic Laboratories",
+  "votes": 54,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.25628"
+ },
+ {
+  "id": "2612.19990",
+  "title": "Can Video Generation Models Really Learn to Reason?",
+  "votes": 53,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.19990"
+ },
+ {
+  "id": "2612.27404",
+  "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+  "votes": 51,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.27404"
+ },
+ {
+  "id": "2612.29408",
+  "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+  "votes": 50,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29408"
+ },
+ {
+  "id": "2612.29072",
+  "title": "PEAR-Go: Learning to Use Robots Efficiently",
+  "votes": 49,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29072"
+ },
+ {
+  "id": "2612.28863",
+  "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+  "votes": 45,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.28863"
+ },
+ {
+  "id": "2612.29005",
+  "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+  "votes": 44,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29005"
+ },
+ {
+  "id": "2612.29491",
+  "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+  "votes": 35,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29491"
+ },
+ {
+  "id": "2612.31262",
+  "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+  "votes": 31,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31262"
+ },
+ {
+  "id": "2612.29130",
+  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+  "votes": 25,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29130"
+ },
+ {
+  "id": "2612.28590",
+  "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+  "votes": 22,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.28590"
+ },
+ {
+  "id": "2612.30758",
+  "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+  "votes": 21,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30758"
+ },
+ {
+  "id": "2612.28879",
+  "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+  "votes": 21,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.28879"
+ },
+ {
+  "id": "2612.26210",
+  "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+  "votes": 21,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.26210"
+ },
+ {
+  "id": "2612.25928",
+  "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+  "votes": 21,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.25928"
+ },
+ {
+  "id": "2612.29037",
+  "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+  "votes": 21,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.29037"
+ },
+ {
+  "id": "2612.22854",
+  "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+  "votes": 21,
+  "date": "2026-12-18T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.22854"
+ },
+ {
+  "id": "2612.30448",
+  "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space",
+  "votes": 20,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30448"
+ }
+]
