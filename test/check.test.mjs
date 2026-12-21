@@ -5,7 +5,7 @@ import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
-import { clean, compareAll, report, sentence } from '../plugin/skills/check/check.mjs';
+import { FEEDS, clean, compareAll, load, report, sentence } from '../plugin/skills/check/check.mjs';
 
 const NOW = Date.parse('2026-12-21T12:00:00Z');
 const adv = (id, name, more) => ({ id, eco: 'PyPI', name, severity: 'high', kind: 'code injection', url: `https://osv.dev/vulnerability/${id}`, ...more });
@@ -82,7 +82,7 @@ const asked = [];
 const project = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-e2e-'));
 fs.writeFileSync(path.join(project, 'requirements.txt'), 'litellm==1.82.8\nsecret-internal-package==1.0\n');
 const home = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-home-'));
-const cli = (args, env) => new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', ...args, project], { env: { ...process.env, HOME: home, USERPROFILE: home, WIRE_HOME: path.join(home, 'state'), ...env } }, (error, out, err) => done({ code: error?.code ?? 0, out, err })));
+const cli = (args, env) => new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', ...args, project], { env: { ...process.env, HOME: home, USERPROFILE: home, WIRE_HOME: path.join(home, 'state'), CLAUDE_CODE_REMOTE: '', ...env } }, (error, out, err) => done({ code: error?.code ?? 0, out, err })));
 
 test('the command: says it, says it once a day, and sends nothing about the project', async () => {
   let body = raw({ updated: new Date().toISOString() });
@@ -106,4 +106,68 @@ test('the command: says it, says it once a day, and sends nothing about the proj
     assert.equal(bad.code, 2);
     assert.match(bad.err, /so nothing was checked/);
   } finally { server.close(); }
+});
+
+/** A server that answers every request the same way. */
+async function serving(answer, work) {
+  const hits = [];
+  const server = http.createServer((req, res) => { hits.push(req.url); answer(res); });
+  await new Promise((r) => server.listen(0, '127.0.0.1', r));
+  try { return await work(`http://127.0.0.1:${server.address().port}/v1`, hits); } finally { server.close(); }
+}
+const good = (res) => res.end(JSON.stringify(raw({ updated: new Date().toISOString() })));
+
+test('when the site cannot be read, the copy on GitHub is', async () => {
+  assert.deepEqual(FEEDS.map((f) => new URL(f).host), ['wire.syntropex.tech', 'raw.githubusercontent.com']);
+  await serving(good, async (copy, hits) => {
+    const blocked = (res) => { res.statusCode = 403; res.end('blocked'); };
+    const page = (res) => res.end('<html>This site is blocked</html>');
+    const wrong = (res) => res.end('{"nonsense":true}');
+    for (const bad of [blocked, page, wrong]) await serving(bad, async (site) => {
+      const { body, base } = await load('check.json', [site, copy], clean);
+      assert.equal(body.advisories.length, 4);
+      assert.equal(base, copy);
+    });
+    assert.equal((await load('check.json', ['http://127.0.0.1:1/v1', copy], clean)).base, copy, 'no answer at all');
+    assert.equal(hits.length, 4);
+    await serving(good, async (site) => assert.equal((await load('check.json', [site, copy], clean)).base, site, 'the site comes first'));
+    assert.equal(hits.length, 4, 'and the copy is left alone when the site answers');
+  });
+  await serving((res) => { res.statusCode = 404; res.end(); }, (copy) => assert.rejects(load('check.json', ['http://127.0.0.1:1/v1', copy], clean), /fetch failed|bad port/, 'the first reason is the one said'));
+});
+
+test('in a cloud chat: only the project, and nothing called new', async () => {
+  // A temporary machine: its own old programs and settings are not the person's to fix.
+  fs.writeFileSync(path.join(home, '.claude.json'), JSON.stringify({ mcpServers: { old: { command: 'uvx', args: ['litellm==1.80.0'] } } }));
+  await serving(good, async (feed) => {
+    const env = (n, cloud) => ({ WIRE_FEED: feed, WIRE_HOME: path.join(home, `cloud-${n}`), CLAUDE_CODE_REMOTE: cloud ? 'true' : '' });
+    assert.match((await cli([], env(1, false))).out, /~\/\.claude\.json/, 'on a computer, its settings count');
+    const { out } = await cli([], env(1, true));
+    assert.doesNotMatch(out, /\.claude\.json/);
+    assert.match(out, /malicious code/);
+    assert.match(out, /in this cloud chat/);
+    assert.match(out, /not your own computer/);
+    // Every chat is a new machine, so it cannot know what it has said before.
+    for (const n of [2, 3]) {
+      const said = JSON.parse((await cli(['--daily'], env(n, true))).out);
+      assert.equal(said.systemMessage, 'Wire: 1 thing affects this project. Ask about it, or run /wire:check.');
+      assert.match(said.hookSpecificOutput.additionalContext, /one line/);
+      assert.doesNotMatch(said.hookSpecificOutput.additionalContext, /not been told/);
+    }
+  });
+  fs.rmSync(path.join(home, '.claude.json'));
+});
+
+test('the hook never fills the chat: ten things at most, and it says there are more', async () => {
+  const many = Array.from({ length: 25 }, (_, i) => `retired-model-${i}`);
+  const big = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-big-'));
+  fs.writeFileSync(path.join(big, 'a.py'), many.map((m) => `model = "${m}"`).join('\n'));
+  const answer = (res) => res.end(JSON.stringify(raw({ updated: new Date().toISOString(), models: many.map((id) => ({ provider: 'OpenAI', id, date: '2026-01-02', replacements: [], url: 'https://developers.openai.com/x' })) })));
+  await serving(answer, async (feed) => {
+    const out = await new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', '--daily', big], { env: { ...process.env, HOME: home, USERPROFILE: home, WIRE_HOME: path.join(home, 'big'), WIRE_FEED: feed, CLAUDE_CODE_REMOTE: '' } }, (_, o) => done(o)));
+    const { systemMessage, hookSpecificOutput: { additionalContext: text } } = JSON.parse(out);
+    assert.match(systemMessage, /25 new things/);
+    assert.equal(text.match(/^\d+\. The model/gm).length, 10);
+    assert.match(text, /And 15 more\. Run \/wire:check to see them all\./);
+  });
 });

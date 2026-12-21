@@ -87,9 +87,14 @@ export function home({ all, status, missing, example, tools, servers, site }) {
 <p class="lede">Wire checks the AI tools you build with every day, for security holes, malicious releases and models about to shut down. It runs on your computer and sends nothing about your project.</p>
 <p class="go"><a class="btn silver" href="#add">Add the daily check</a><a class="text" href="#security">See the latest</a></p></div>
 <div class="proof"><img src="/brand/hero.svg" alt="" width="540" height="216">${answer(example[0])}<p class="note">A real answer, from a made-up project. Most days it says nothing.</p></div></section>
-<section class="add" id="add" aria-labelledby="add-title"><div class="head"><div><h2 id="add-title">Add it once</h2><p>Free, with no account and no key.</p></div></div>
-<div class="ways"><div><h3>Claude Code</h3><p>Checks once a day when you open a project. Run <code>/wire:check</code> any time.</p>${copy('/plugin marketplace add Syntropex/wire', 'the first command')}${copy('/plugin install wire@syntropex-wire', 'the second command')}</div>
-<div><h3>Any other agent</h3><p>Give it this, or put it in a scheduled task.</p>${copy(ASK, 'the request')}</div></div></section>
+<section class="add" id="add" aria-labelledby="add-title"><div class="head"><div><h2 id="add-title">Add it once</h2><p>Free. Nothing to sign up for, and no key.</p></div></div>
+<div class="ways"><div><h3>Claude Code, on your computer and in the cloud</h3>
+<ol class="steps"><li><p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace.</p></li>
+<li><p>Enter this:</p>${copy('Syntropex/wire', 'the marketplace')}</li>
+<li><p>Add Wire, then start a new chat.</p></li></ol>
+<p>It checks once a day when you open a project, and in each new cloud chat. Run <code>/wire:check</code> any time.</p></div>
+<div><h3>Only on one computer</h3><p>Run these in Claude Code there.</p>${copy('/plugin marketplace add Syntropex/wire', 'the first command')}${copy('/plugin install wire@syntropex-wire', 'the second command')}
+<h3 class="next">Any other agent</h3><p>Give it this, or put it in a scheduled task.</p>${copy(ASK, 'the request')}</div></div></section>
 ${section('security', 'Security', `Covers ${tools.filter((t) => t.npm.length + t.pypi.length).length} well-known AI tools and ${servers.toLocaleString('en-US')} published MCP packages.`, security, 3)}
 ${section('shutdowns', 'Model shutdowns', 'Dates from OpenAI, Anthropic and Google, and tools their makers have dropped.', of('shutdowns'), 3)}
 ${section('releases', 'Releases', 'New versions of the covered tools, leaving out small fixes.', of('releases'), 6, true)}

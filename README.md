@@ -8,7 +8,11 @@ computer compares them with what your project uses. It says only what affects yo
 
 ## The check
 
-In Claude Code:
+For Claude Code on your computer and in the cloud, add it to your Claude account once: open
+[Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, enter
+`Syntropex/wire`, and add Wire. On a Team or Enterprise plan an owner may have to allow it.
+
+Or only on one computer, in Claude Code there:
 
 ```
 /plugin marketplace add Syntropex/wire
@@ -20,6 +24,11 @@ In Claude Code:
 
 It runs once a day when a session starts, and says nothing when nothing new affects you. Ask for it
 at any time with `/wire:check`.
+
+A cloud chat runs on a new, temporary machine each time. There it looks at the project only, not at
+that machine, and it cannot remember what an earlier chat said, so it may say the same thing again in
+one line. If the environment cannot reach wire.syntropex.tech, it reads the same files from this
+repository's `feed` branch, which is replaced every hour.
 
 Without Claude Code, with Node 18 or later, from a copy of this repository:
 

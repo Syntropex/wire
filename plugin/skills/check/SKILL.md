@@ -15,6 +15,9 @@ It downloads Wire's public feed and compares it **on this computer** with the ve
 files, the packages the MCP settings run, the assistants installed with npm, and the model names in
 the code. It sends nothing about the project. It needs Node 18 or later.
 
+In a cloud chat it looks at the project only and says so: the person's own computer, and the MCP
+servers set up there, were not checked.
+
 ## Tell the person
 
 - What affects them, worst first, in plain words, with the fix and the link. A malicious release
@@ -35,7 +38,8 @@ named or later, and run the project's own tests.
 
 ## A daily check
 
-In Claude Code the plugin already does this once a day when a session starts. Elsewhere, put the
+In Claude Code the plugin already does this when a session starts: once a day on a computer, and in
+each new cloud chat. Elsewhere, put the
 command above in the agent's own scheduled task, with `--json` if a program will read the answer.
 
 If Node is missing, read https://wire.syntropex.tech/llms.txt and compare by hand, exact versions only.
