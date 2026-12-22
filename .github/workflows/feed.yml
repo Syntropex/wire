@@ -45,6 +45,18 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # The same files the check reads, for the cloud chats that can reach GitHub but not the site. The
+      # branch holds one commit, replaced each time, so the repository does not grow.
+      - name: Put the copy on GitHub
+        if: vars.WIRE_LIVE == 'on'
+        run: |
+          export GIT_INDEX_FILE="$RUNNER_TEMP/copy"
+          for f in check.json servers.json; do
+            git update-index --add --cacheinfo "100644,$(git hash-object -w "dist/v1/$f"),v1/$f"
+          done
+          export GIT_AUTHOR_NAME="github-actions[bot]" GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com"
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          git push -q --force origin "$(git commit-tree "$(git write-tree)" -m "Wire's feed, copied from wire.syntropex.tech")":refs/heads/feed
       - name: Keep what changed
         run: |
           git add data

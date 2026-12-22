@@ -37,6 +37,22 @@ frameworks and AI libraries. Ordinary packages are Dependabot's job.
   after 6 hours. A source that fails keeps its last good data and is named.
 - **Not search-engine spam.** Only the main pages may be indexed; there is no page per item.
 
+## In cloud chats
+
+Agreed December 21, 2026. People should add Wire once and have it everywhere, cloud chats included.
+
+- **Added to the Claude account.** Claude loads an account's plugins in cloud chats and on the
+  person's computer. A cloud chat does not add the marketplaces a repository lists in its settings,
+  so asking people to commit a file would not work.
+- **A copy of the feed on GitHub.** By default a cloud chat reaches only a short list of sites. Ours
+  is not on it and GitHub is. The `feed` branch has the check's two files, in one commit that is
+  replaced every hour. The check reads the site first.
+- **The project only.** The machine is temporary, so its programs and settings are left alone. It
+  cannot remember earlier chats, so nothing is called new and the agent says it in one line.
+
+Left for later: a checker on the site that reads a file in the browser, and a GitHub job for people
+who do not use Claude.
+
 ## Approaches considered
 
 - **Static files from GitHub Actions (picked).** Static files are free and unlimited on Cloudflare.

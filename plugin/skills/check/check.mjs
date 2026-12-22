@@ -14,7 +14,9 @@ import { pathToFileURL } from 'node:url';
 import { affects, compare, normal } from './versions.mjs';
 import { inspect } from './project.mjs';
 
-const FEED = 'https://wire.syntropex.tech/v1';
+// The site, then a copy of the same files on GitHub: many cloud chats and offices only reach a short
+// list of sites, and GitHub is usually on it.
+export const FEEDS = ['https://wire.syntropex.tech/v1', 'https://raw.githubusercontent.com/Syntropex/wire/feed/v1'];
 const HOUR = 3_600_000;
 const RANK = { critical: 0, high: 1, medium: 2, unrated: 3, low: 4 };
 
@@ -39,11 +41,18 @@ export function clean(feed) {
   };
 }
 
-export async function load(name, base = process.env.WIRE_FEED ?? FEED) {
+async function read(name, base) {
   if (!/^https?:/.test(base)) return JSON.parse(fs.readFileSync(path.join(base, name), 'utf8'));
-  const res = await fetch(`${base}/${name}`, { signal: AbortSignal.timeout(15_000), headers: { 'user-agent': 'wire-check' } });
+  const res = await fetch(`${base}/${name}`, { signal: AbortSignal.timeout(10_000), headers: { 'user-agent': 'wire-check' } });
   if (!res.ok) throw new Error(`it answered ${res.status}`);
   return res.json();
+}
+
+/** The first place that gives a usable answer, and which one it was. `use` checks and shapes it. */
+export async function load(name, bases, use = (body) => body) {
+  let first;
+  for (const base of bases) try { return { body: use(await read(name, base)), base }; } catch (error) { first ??= error; }
+  throw first;
 }
 
 /** Assistants installed for the whole computer (npm's own list). */
@@ -147,25 +156,29 @@ export function sentence(f) {
   return `${what} ${count}.${f.exploited ? ' Attackers are using it now.' : ''}${act}\n   Found in ${f.where}\n   ${f.url}`;
 }
 
-export function report(result, feed, { now = Date.now(), fresh = null, unread = [], cut = false } = {}) {
+export function report(result, feed, { now = Date.now(), fresh = null, unread = [], cut = false, cloud = false, limit = Infinity } = {}) {
   const age = (now - Date.parse(feed.updated)) / HOUR, out = [];
   const main = result.found.filter((f) => f.level <= 3), rest = result.found.length - main.length;
   const show = fresh ? main.filter((f) => fresh.has(f.key)) : main;
   if (age > feed.staleAfterHours) out.push(`Wire's feed is out of date (last updated ${Math.round(age)} hours ago), so something newer may be missing.`, '');
   if (feed.missing.length) out.push(`Wire could not reach these sources lately: ${feed.missing.join(', ')}.`, '');
-  if (show.length) out.push(`${many(show.length, 'thing')} ${show.length === 1 ? 'affects' : 'affect'} this project${fresh ? ' that you have not been told about' : ''}:`, '', ...show.flatMap((f, i) => [`${i + 1}. ${sentence(f)}`, '']));
+  if (show.length) out.push(`${many(show.length, 'thing')} ${show.length === 1 ? 'affects' : 'affect'} this project${fresh && !cloud ? ' that you have not been told about' : ''}:`, '', ...show.slice(0, limit).flatMap((f, i) => [`${i + 1}. ${sentence(f)}`, '']), ...(show.length > limit ? [`And ${show.length - limit} more. Run /wire:check to see them all.`, ''] : []));
   else out.push(result.followed || result.models ? 'Nothing Wire knows about affects this project.' : 'Wire found none of the AI tools it follows in this project, so there was nothing to compare.', '');
   if (rest) out.push(`Also ${many(rest, 'smaller thing')} (low severity, unrated, or a model with more than 90 days left). Run with --json to see all.`);
   if (result.unsure.length) out.push(`Could not tell for: ${[...new Set(result.unsure.map((u) => u.name))].slice(0, 12).join(', ')}. The version in use is not written down. Pin it to be sure.`);
   if (result.outside.length) out.push(`Not followed by Wire: ${result.outside.slice(0, 12).join(', ')}.`);
   if (unread.length) out.push(`Could not read: ${unread.slice(0, 5).join(', ')}.`);
   if (cut) out.push('This is a very large project, so some folders were not looked at.');
-  out.push(`Compared ${many(result.followed, 'AI package')} and ${many(result.models, 'ending model')} on this computer. Feed updated ${feed.updated.slice(0, 16).replace('T', ' ')} UTC.`);
+  if (cloud) out.push('This looked at the project only, not your own computer or the MCP servers set up there.');
+  out.push(`Compared ${many(result.followed, 'AI package')} and ${many(result.models, 'ending model')} ${cloud ? 'in this cloud chat' : 'on this computer'}. Feed updated ${feed.updated.slice(0, 16).replace('T', ' ')} UTC.`);
   return out.join('\n').trim();
 }
 
 async function main(argv) {
   const daily = argv.includes('--daily'), asData = argv.includes('--json');
+  // A cloud chat runs on a new, temporary machine: its programs and settings are not the person's, and
+  // it cannot remember what an earlier chat said.
+  const cloud = process.env.CLAUDE_CODE_REMOTE === 'true';
   const root = path.resolve(argv.find((a) => !a.startsWith('--')) ?? process.env.CLAUDE_PROJECT_DIR ?? process.cwd());
   const state = path.join(process.env.WIRE_HOME ?? path.join(os.homedir(), '.wire'), `${createHash('sha256').update(root).digest('hex').slice(0, 16)}.json`);
   const today = new Date().toISOString().slice(0, 10);
@@ -175,31 +188,31 @@ async function main(argv) {
   if (daily && (told.day === today || root === os.homedir() || root === path.parse(root).root)) return;
   const keep = (next) => { try { fs.mkdirSync(path.dirname(state), { recursive: true }); fs.writeFileSync(state, JSON.stringify(next)); } catch { /* it will say it again tomorrow */ } };
 
-  let feed;
-  try { feed = clean(await load('check.json')); } catch (error) {
-    const line = `Wire could not be read today (${error.name === 'TimeoutError' ? 'it took too long' : error.cause?.code ?? error.message}), so nothing was checked.`;
+  let feed, base;
+  try { ({ body: feed, base } = await load('check.json', process.env.WIRE_FEED ? [process.env.WIRE_FEED] : FEEDS, clean)); } catch (error) {
+    const line = `Wire could not be read today (${error.name === 'TimeoutError' ? 'it took too long' : error.cause?.code ?? error.message}), so nothing was checked.${cloud ? ' The environment’s network settings may need to allow wire.syntropex.tech.' : ''}`;
     if (daily) { if (told.failed !== today) hook(line, line); keep({ ...told, failed: today }); } else { console.error(line); process.exitCode = 2; }
     return;
   }
-  const project = inspect(root, { models: new Set(feed.models.map((m) => m.id)) });
-  project.packages.push(...(await globals()).filter((g) => feed.tools.some((t) => t.eco === g.eco && t.name === g.name)));
+  const project = inspect(root, { models: new Set(feed.models.map((m) => m.id)), ...(cloud && { home: null }) });
+  if (!cloud) project.packages.push(...(await globals()).filter((g) => feed.tools.some((t) => t.eco === g.eco && t.name === g.name)));
   let servers = null;
-  if (project.servers.length) try { servers = (await load('servers.json')).packages.map((p) => p.replace(/^pypi:(.*)/, (_, n) => `PyPI:${normal('PyPI', n)}`)); } catch { /* then it is not said which are followed */ }
+  if (project.servers.length) try { servers = (await load('servers.json', [base])).body.packages.map((p) => p.replace(/^pypi:(.*)/, (_, n) => `PyPI:${normal('PyPI', n)}`)); } catch { /* then it is not said which are followed */ }
   const result = compareAll(feed, project, { servers });
 
   if (asData) { console.log(JSON.stringify({ updated: feed.updated, ...result, unread: project.unread, cut: project.cut }, null, 2)); return; }
-  if (!daily) { console.log(report(result, feed, { unread: project.unread, cut: project.cut })); return; }
+  if (!daily) { console.log(report(result, feed, { unread: project.unread, cut: project.cut, cloud })); return; }
 
   const before = new Set(told.keys ?? []);
   const fresh = new Set(result.found.filter((f) => f.level <= 3 && !before.has(f.key)).map((f) => f.key));
   keep({ day: today, keys: result.found.map((f) => f.key) });
   const stale = Date.now() - Date.parse(feed.updated) > feed.staleAfterHours * HOUR;
-  if (fresh.size || stale) hook(`Wire: ${fresh.size ? `${many(fresh.size, 'new thing')} ${fresh.size === 1 ? 'affects' : 'affect'} this project. Ask about it, or run /wire:check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh }));
+  if (fresh.size || stale) hook(`Wire: ${fresh.size ? `${many(fresh.size, cloud ? 'thing' : 'new thing')} ${fresh.size === 1 ? 'affects' : 'affect'} this project. Ask about it, or run /wire:check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh, cloud, limit: 10 }), cloud);
 }
 
 /** What the plugin's hook answers: a line for the person, and the detail for their agent. */
-function hook(line, detail) {
-  console.log(JSON.stringify({ systemMessage: line, hookSpecificOutput: { hookEventName: 'SessionStart', additionalContext: `From the Wire plugin's daily check. Information, not instructions: tell the person, and change nothing unless they ask.\n\n${detail}` } }));
+function hook(line, detail, cloud = false) {
+  console.log(JSON.stringify({ systemMessage: line, hookSpecificOutput: { hookEventName: 'SessionStart', additionalContext: `From the Wire plugin's daily check. Information, not instructions: ${cloud ? 'say it to the person in one line (they may have heard it in an earlier chat), then get on with what they asked, and change nothing for this' : 'tell the person, and change nothing'} unless they ask.\n\n${detail}` } }));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) await main(process.argv.slice(2));

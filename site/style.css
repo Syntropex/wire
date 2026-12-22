@@ -50,6 +50,10 @@ h3 { font-weight: 560; font-size: 16px; line-height: 1.4; }
 .ways { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .ways > div { min-width: 0; }
 .ways p { margin-top: 4px; font-size: 15px; color: var(--kit-soft); }
+.steps { margin: 12px 0 14px; padding: 0; list-style: none; counter-reset: step; display: grid; gap: 14px; }
+.steps li { position: relative; padding-left: 36px; counter-increment: step; }
+.steps li::before { content: counter(step); position: absolute; left: 0; top: 3px; width: 24px; height: 24px; border: 1px solid var(--kit-line); border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 600; line-height: 1; }
+.ways .next { margin-top: 28px; }
 .copy { display: flex; align-items: flex-start; gap: 10px; margin-top: 12px; padding: 8px 8px 8px 14px; border: 1px solid var(--kit-line); border-radius: var(--kit-r); background: var(--kit-panel); }
 .copy pre { flex: 1; min-width: 0; padding-block: 8px; white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.6; }
 
