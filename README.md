@@ -150,4 +150,4 @@ npm run gather && npm run build
 The first gathers the news into `data/`, the second writes the site to `dist/`. No AI, no database
 and no dependencies. `data/tools.json` lists the tools followed; suggest one with an issue.
 [`docs/design.md`](docs/design.md) says why it is built this way, and `.github/workflows/feed.yml`
-how it is published. `timer/` starts that every hour. MIT licence; the Syntropex name and logo are not part of it.
+how it is published. `timer/` starts that every hour, and emails the owner if it stops. MIT licence; the Syntropex name and logo are not part of it.
