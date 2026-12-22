@@ -16,6 +16,10 @@ files, the packages the code imports by address, the install commands in Dockerf
 scripts and notebooks (read, never run), the packages the MCP settings run, the assistants installed with npm, and the model names in
 the code. It sends nothing about the project. It needs Node 18 or later.
 
+It has to go online for the feed. If your sandbox blocks that and the script says the feed could not be
+read, ask the person to allow this one command to reach wire.syntropex.tech, then run it again. Until
+then nothing was checked, so say that.
+
 In a cloud chat it looks at the project only and says so: the person's own computer, and the MCP
 servers set up there, were not checked.
 
@@ -39,8 +43,9 @@ named or later, and run the project's own tests.
 
 ## A daily check
 
-In Claude Code the plugin already does this when a session starts: once a day on a computer, and in
-each new cloud chat. Elsewhere, put the
-command above in the agent's own scheduled task, with `--json` if a program will read the answer.
+As a plugin in Claude Code, Codex or Antigravity it already does this when a session starts: once a day
+on a computer, and in each new cloud chat of Claude Code. In Codex the person first has to trust it, with
+`/hooks`. Elsewhere, put the command above in the agent's own scheduled task, with `--json` if a program
+will read the answer.
 
 If Node is missing, read https://wire.syntropex.tech/llms.txt and compare by hand, exact versions only.

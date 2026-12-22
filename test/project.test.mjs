@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { inspect, requirements, serverPackage, modelsIn } from '../plugin/skills/check/project.mjs';
+import { codexServers, inspect, requirements, serverPackage, modelsIn } from '../plugin/skills/check/project.mjs';
 
 const none = path.join(os.tmpdir(), 'wire-no-home');
 function project(files) {
@@ -121,4 +121,17 @@ test('requirements files by their other usual names', () => {
 test('a part of an npm version is a range, not a version', () => {
   assert.deepEqual(serverPackage({ command: 'npx', args: ['foo-mcp@1'] }), ['npm', 'foo-mcp', null]);
   assert.deepEqual(seen({ 'package.json': { dependencies: { ai: '5', openai: '5.1' } }, 'a.ts': 'import "npm:zod@4"' }), ['npm:ai@null', 'npm:openai@null', 'npm:zod@null']);
+});
+
+test('MCP servers set up in Codex and in Antigravity', () => {
+  const toml = '# mine\nmodel = "x"\n\n[mcp_servers.docs]\ncommand = "npx" # why\nargs = [\n  "-y",\n  "foo-mcp@1.0.0", # pinned\n]\n\n[mcp_servers.docs.env]\ncommand = "no"\n\n[mcp_servers."my git"]\ncommand = \'uvx\'\nargs = ["mcp-server-git==2025.1.1"]\n\n[mcp_servers.web]\nurl = "https://x"\n\n[other]\ncommand = "npx"\nargs = ["bar-mcp@1.0.0"]\n';
+  const anti = { mcpServers: { a: { command: 'npx', args: ['baz-mcp@2.0.0'] } } };
+  const found = (root, home) => inspect(root, { home }).servers.map((s) => `${s.name}@${s.version} ${s.where.replace(/\\/g, '/')}`).sort();
+  assert.deepEqual(found(project({ '.codex/config.toml': toml, '.agents/mcp_config.json': anti }), none), ['baz-mcp@2.0.0 .agents/mcp_config.json', 'foo-mcp@1.0.0 .codex/config.toml', 'mcp-server-git@2025.1.1 .codex/config.toml']);
+  assert.deepEqual(found(project({}), project({ '.codex/config.toml': toml, '.gemini/config/mcp_config.json': anti })), ['baz-mcp@2.0.0 ~/.gemini/config/mcp_config.json', 'foo-mcp@1.0.0 ~/.codex/config.toml', 'mcp-server-git@2025.1.1 ~/.codex/config.toml']);
+});
+
+test('a strange Codex settings file cannot hold the check up', { timeout: 5000 }, () => {
+  const top = '[mcp_servers.a]\ncommand = "npx"\nargs = [';
+  for (const odd of ['"a'.repeat(20000), '#a\n'.repeat(5000), '"a", '.repeat(5000), "'".repeat(20001), '\n'.repeat(20000), '\\"'.repeat(9000)]) codexServers(top + odd);
 });
