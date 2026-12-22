@@ -90,7 +90,8 @@ branch.
   Bluesky and Mastodon. It has its own address, never tells anyone to act, and is marked confirmed or
   "never confirmed" afterwards.
 
-No AI writes or sorts any of it.
+No AI writes or sorts any of it. Wire is made by [Syntropex](https://syntropex.tech), a small lab that builds tools
+for people and their agents.
 
 ## Working on it
 
@@ -106,5 +107,3 @@ The first gathers the news into `data/`, the second writes the site to `dist/`. 
 and no dependencies. `data/tools.json` lists the tools followed; suggest one with an issue.
 [`docs/design.md`](docs/design.md) says why it is built this way, and `.github/workflows/feed.yml`
 how it is published. MIT licence; the Syntropex name and logo are not part of it.
-
-[Made by Syntropex](https://syntropex.tech), a small lab that builds tools for people and their agents.
