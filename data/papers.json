@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 166,
+  "votes": 170,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -23,7 +23,7 @@
  {
   "id": "2612.18102",
   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "votes": 134,
+  "votes": 136,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.18102"
  },
@@ -133,18 +133,18 @@
   "url": "https://arxiv.org/abs/2612.35234"
  },
  {
+  "id": "2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "votes": 37,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33656"
+ },
+ {
   "id": "2612.29491",
   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
   "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
- },
- {
-  "id": "2612.33656",
-  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 36,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.33656"
  },
  {
   "id": "2612.34071",
