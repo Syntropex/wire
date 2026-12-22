@@ -1,17 +1,31 @@
 [
  {
+  "id": "2612.34628",
+  "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+  "votes": 163,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34628"
+ },
+ {
   "id": "2612.12272",
   "title": "Demystifying Thinking With Images",
-  "votes": 144,
+  "votes": 148,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.12272"
  },
  {
   "id": "2612.23279",
   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-  "votes": 136,
+  "votes": 137,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.23279"
+ },
+ {
+  "id": "2612.18102",
+  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+  "votes": 130,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.18102"
  },
  {
   "id": "2612.28817",
@@ -30,7 +44,7 @@
  {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-  "votes": 75,
+  "votes": 76,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
  },
@@ -40,13 +54,6 @@
   "votes": 71,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
- },
- {
-  "id": "2612.34628",
-  "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 67,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34628"
  },
  {
   "id": "2612.19990",
@@ -61,13 +68,6 @@
   "votes": 61,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29238"
- },
- {
-  "id": "2612.18102",
-  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "votes": 60,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.18102"
  },
  {
   "id": "2612.29132",
@@ -107,7 +107,7 @@
  {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-  "votes": 46,
+  "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
  },
@@ -119,11 +119,46 @@
   "url": "https://arxiv.org/abs/2612.29005"
  },
  {
+  "id": "2612.34550",
+  "title": "Ichnia: From General to Medical Deep Research",
+  "votes": 43,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34550"
+ },
+ {
   "id": "2612.29491",
   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
   "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
+ },
+ {
+  "id": "2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "votes": 36,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33656"
+ },
+ {
+  "id": "2612.35234",
+  "title": "Keep Moving, Robot",
+  "votes": 36,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35234"
+ },
+ {
+  "id": "2612.34071",
+  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+  "votes": 35,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34071"
+ },
+ {
+  "id": "2612.34577",
+  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+  "votes": 33,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34577"
  },
  {
   "id": "2612.31262",
@@ -135,16 +170,16 @@
  {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-  "votes": 31,
+  "votes": 32,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29342"
  },
  {
-  "id": "2612.34071",
-  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-  "votes": 31,
+  "id": "2612.31362",
+  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "votes": 28,
   "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34071"
+  "url": "https://arxiv.org/abs/2612.31362"
  },
  {
   "id": "2612.29130",
@@ -152,13 +187,6 @@
   "votes": 25,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29130"
- },
- {
-  "id": "2612.34550",
-  "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 25,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.25872",
