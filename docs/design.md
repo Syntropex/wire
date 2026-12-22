@@ -53,6 +53,14 @@ Agreed December 21, 2026. People should add Wire once and have it everywhere, cl
 Left for later: a checker on the site that reads a file in the browser, and a GitHub job for people
 who do not use Claude.
 
+## What starts the update
+
+GitHub's own schedule never fired in the first hours, on two different times, though the same update ran
+every time it was started by hand. So a small timer on Cloudflare (`timer/`, the Worker `wire-timer`) asks
+GitHub to run it at 13 minutes past every hour. It has no address and holds one key, which can only run this
+repository's actions. GitHub's schedule is left on as a second chance; two updates in an hour do no harm. If
+both stop, the page and the check say the news is out of date after 6 hours.
+
 ## Approaches considered
 
 - **Static files from GitHub Actions (picked).** Static files are free and unlimited on Cloudflare.

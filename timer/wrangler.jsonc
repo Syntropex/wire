@@ -1,0 +1,11 @@
+// The timer that starts the hourly update. Put live by hand, only when it changes: npx wrangler deploy -c timer/wrangler.jsonc
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "wire-timer",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": false,
+  "preview_urls": false,
+  "triggers": { "crons": ["13 * * * *"] },
+  "observability": { "enabled": true, "traces": { "enabled": true } }
+}
