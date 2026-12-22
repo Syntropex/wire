@@ -4,10 +4,16 @@ import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
 import { normal } from './versions.mjs';
+import { addressed, exact, installs, notebook, pinned, requirements, serverPackage } from './commands.mjs';
+
+export { requirements, serverPackage };
 
 const SKIP = new Set(['node_modules', '.git', 'dist', 'build', 'out', 'vendor', 'venv', '.venv', 'env', '__pycache__', '.next', 'target', 'coverage', '.tox', '.cache', 'site-packages']);
 const CODE = /\.(m?[jt]sx?|cjs|cts|mts|py|ipynb|go|rb|java|kt|php|rs|cs|swift|vue|svelte|astro|json|ya?ml|toml)$/i;
 const LOCKS = /(^|[-.])lock(\.|$)|^package-lock\.json$|^npm-shrinkwrap\.json$|^pnpm-lock\.yaml$/i;
+const SHELL = /^(Dockerfile|Containerfile)([.-].+)?$|\.(Dockerfile|sh|bash)$|^\.gitlab-ci\.yml$/i;
+const WORKFLOW = /(^|\/)(\.github\/(workflows|actions)|\.circleci)\/.*\.ya?ml$/;
+const REQUIREMENTS = /(^|\/)requirements\/[^/]+\.(txt|in)$|(^|[/._-])requirements[^/]*\.(txt|in)$/i;
 const LIMIT = { files: 8000, depth: 8, code: 512 * 1024, lock: 40 * 1024 * 1024 };
 
 export function walk(root) {
@@ -32,7 +38,6 @@ const text = (file, limit) => { try { return fs.statSync(file).size > limit ? nu
 const json = (s) => { try { return JSON.parse(s); } catch { return null; } };
 /** JSON that may carry comments and trailing commas, as editors' settings do. */
 const loose = (s) => json(s) ?? json(s.replace(/("(?:\\.|[^"\\])*")|\/\/[^\n]*|\/\*[\s\S]*?\*\//g, (_, str) => str ?? '').replace(/,(\s*[}\]])/g, '$1'));
-const exact = (v) => (/^[=v]*\d+(\.\d+)*[\w.+-]*$/.test(v ?? '') ? v.replace(/^[=v]+/, '') : null);
 
 // Each reader returns [eco, name, version | null]; null means the file does not say which version.
 const READ = {
@@ -53,17 +58,13 @@ const READ = {
     return j && ['default', 'develop'].flatMap((k) => Object.entries(j[k] ?? {}).map(([name, d]) => ['PyPI', name, exact(d.version)]));
   },
 };
+READ['deno.lock'] = (s) => {
+  const j = json(s);
+  // A key may end with the packages it was resolved beside: name@1.2.3_other@4.5.6
+  return j && Object.keys(j.npm ?? j.packages?.npm ?? {}).map((k) => /^((?:@[^/@]+\/)?[^@/]+)@([^_]+)/.exec(k)).filter(Boolean).map((m) => ['npm', m[1], m[2]]);
+};
 READ['npm-shrinkwrap.json'] = READ['package-lock.json'];
 READ['poetry.lock'] = READ['pdm.lock'] = READ['uv.lock'];
-
-export function requirements(s) {
-  return s.replace(/\\\r?\n/g, ' ').split(/\r?\n/).flatMap((l) => {
-    const m = /^\s*([A-Za-z0-9][\w.-]*)\s*(?:\[[^\]]*\])?\s*([^;#]*)/.exec(l);
-    if (!m || /^\s*(#|-|git\+|https?:)/.test(l)) return [];
-    const pin = /^===?\s*([^\s,]+)\s*(--hash.*)?$/.exec(m[2].trim());
-    return /^([=<>~!@]|--hash|$)/.test(m[2].trim()) ? [['PyPI', m[1], pin && exact(pin[1])]] : [];
-  });
-}
 
 function manifest(file, s) {
   const dir = path.dirname(file), j = json(s);
@@ -73,7 +74,7 @@ function manifest(file, s) {
     for (let d = dir; ; d = path.dirname(d)) {
       const installed = json(text(path.join(d, 'node_modules', name, 'package.json'), 1e6) ?? '')?.version;
       if (installed) return ['npm', real, installed];
-      if (d === path.dirname(d)) return ['npm', real, exact(want)];
+      if (d === path.dirname(d)) return ['npm', real, pinned(want)];
     }
   });
 }
@@ -86,32 +87,6 @@ function pyproject(s) {
     const lists = head === 'project' ? /^(dependencies)\s*=\s*\[((?:[^\]"']|"[^"\n]*"|'[^'\n]*')*)\]/gm : /^(project\.optional-dependencies|dependency-groups)$/.test(head) ? /^([\w.-]+)\s*=\s*\[((?:[^\]"']|"[^"\n]*"|'[^'\n]*')*)\]/gm : null;
     return lists ? [...part.matchAll(lists)].flatMap((m) => [...m[2].matchAll(/["']([^"'\n]+)["']/g)].flatMap((d) => requirements(d[1]))) : [];
   });
-}
-
-/** The package an MCP server's command runs, or null (a local file, Docker, a web address). */
-export function serverPackage(server) {
-  let args = [server?.command, ...(server?.args ?? [])].filter((a) => typeof a === 'string');
-  if (/^cmd(\.exe)?$/i.test(args[0] ?? '') && /^\/c$/i.test(args[1] ?? '')) args = args.slice(2);
-  const run = path.basename((args.shift() ?? '').replace(/\\/g, '/')).replace(/\.(cmd|exe)$/i, '');
-  let eco;
-  if (run === 'npx' || run === 'bunx') eco = 'npm';
-  else if (['pnpm', 'yarn'].includes(run) && args[0] === 'dlx') { eco = 'npm'; args.shift(); }
-  else if (run === 'npm' && ['exec', 'x'].includes(args[0])) { eco = 'npm'; args.shift(); }
-  else if (run === 'bun' && args[0] === 'x') { eco = 'npm'; args.shift(); }
-  else if (run === 'uvx') eco = 'PyPI';
-  else if (run === 'uv' && args[0] === 'tool' && args[1] === 'run') { eco = 'PyPI'; args.splice(0, 2); }
-  else if (run === 'pipx' && args[0] === 'run') { eco = 'PyPI'; args.shift(); }
-  else return null;
-  const named = eco === 'npm' ? /^(-p|--package)$/ : /^(--from|--spec)$/, takes = /^(--python|-p|--with|--index-url|--registry|-c|--call)$/;
-  let spec = null;
-  for (let i = 0; i < args.length && !spec; i++) {
-    if (named.test(args[i])) spec = args[i + 1];
-    else if (/^(--package|--from|--spec)=/.test(args[i])) spec = args[i].split('=').slice(1).join('=');
-    else if (takes.test(args[i])) i++;
-    else if (!args[i].startsWith('-')) spec = args[i];
-  }
-  const m = eco === 'npm' ? /^((?:@[\w.~-]+\/)?[\w~-][\w.~-]*)(?:@(.+))?$/.exec(spec ?? '') : /^([A-Za-z0-9][\w.-]*)(?:\[[^\]]*\])?(?:(?:==|@)(.+))?$/.exec(spec ?? '');
-  return m ? [eco, m[1], exact(m[2])] : null;
 }
 
 const serversIn = (j) => Object.entries({ ...j?.mcpServers, ...j?.servers, ...j?.mcp?.servers });
@@ -150,7 +125,7 @@ export function modelsIn(s, known) {
 export function inspect(root, { models = new Set(), home = os.homedir() } = {}) {
   root = path.resolve(root);
   const { files, cut } = walk(root);
-  const packages = new Map(), uses = [], unread = [];
+  const packages = new Map(), uses = [], unread = [], loose = [];
   const add = (file, list) => {
     for (const [eco, name, version] of list) {
       if (typeof name !== 'string') continue;
@@ -158,22 +133,39 @@ export function inspect(root, { models = new Set(), home = os.homedir() } = {}) 
       if (!packages.has(key)) packages.set(key, { eco, name, version: version ?? null, where: path.relative(root, file) });
     }
   };
-  const locked = new Set(files.filter((f) => READ[path.basename(f)]).map((f) => path.dirname(f)));
   // A workspace keeps its one lock file at the top, so a folder is covered by any folder above it.
-  const covered = (file, eco) => { for (let d = path.dirname(file); ; d = path.dirname(d)) { if (locked.has(d) && files.some((f) => path.dirname(f) === d && READ[path.basename(f)] && /^(package-lock|npm-shr|pnpm|yarn|bun)/.test(path.basename(f)) === (eco === 'npm'))) return true; if (d === root || d === path.dirname(d)) return false; } };
+  // Deno's lock file is for its own imports, so it covers neither package.json nor pyproject.toml.
+  const above = (file, places) => { for (let d = path.dirname(file); ; d = path.dirname(d)) { if (places.has(d)) return true; if (d === root || d === path.dirname(d)) return false; } };
+  const locks = { npm: new Set(), PyPI: new Set() };
+  for (const f of files) { const base = path.basename(f); if (READ[base] && base !== 'deno.lock') locks[/^(package-lock|npm-shr|pnpm|yarn|bun)/.test(base) ? 'npm' : 'PyPI'].add(path.dirname(f)); }
+  const named = (list) => new Set(list.map(([eco, name]) => `${eco}:${normal(eco, name)}`));
+  const deno = new Map(), npm = new Set();
   for (const f of files) {
-    const base = path.basename(f), rel = path.relative(root, f);
+    const base = path.basename(f), rel = path.relative(root, f), slashed = rel.replace(/\\/g, '/');
     if (READ[base]) {
       const s = text(f, LIMIT.lock), list = s && READ[base](s);
       if (list) add(f, list); else unread.push(rel);
-    } else if (base === 'bun.lockb') unread.push(rel);
-    else if (base === 'package.json' && !covered(f, 'npm')) add(f, manifest(f, text(f, 2e6) ?? ''));
-    else if (/^requirements.*\.(txt|in)$/i.test(base)) add(f, requirements(text(f, 2e6) ?? ''));
-    else if (base === 'pyproject.toml' && !covered(f, 'PyPI')) add(f, pyproject(text(f, 2e6) ?? ''));
-    if (models.size && CODE.test(base) && !LOCKS.test(base)) {
-      const s = text(f, LIMIT.code);
-      if (s) for (const m of modelsIn(s, models)) uses.push({ ...m, where: rel });
+      if (list && base === 'deno.lock') deno.set(path.dirname(f), named(list)); else if (list && locks.npm.has(path.dirname(f))) for (const n of named(list)) npm.add(n);
+      continue;
     }
+    if (base === 'bun.lockb') unread.push(rel);
+    else if (base === 'package.json' && !above(f, locks.npm)) add(f, manifest(f, text(f, 2e6) ?? ''));
+    else if (REQUIREMENTS.test(slashed)) add(f, requirements(text(f, 2e6) ?? ''));
+    else if (base === 'pyproject.toml' && !above(f, locks.PyPI)) add(f, pyproject(text(f, 2e6) ?? ''));
+    const commands = SHELL.test(base) || WORKFLOW.test(slashed), page = /\.(html?|jsonc)$/i.test(base);
+    if (!commands && !page && (!CODE.test(base) || LOCKS.test(base))) continue;
+    const s = text(f, LIMIT.code);
+    if (!s) continue;
+    if (models.size && CODE.test(base)) for (const m of modelsIn(s, models)) uses.push({ ...m, where: rel });
+    if (commands) loose.push(...installs(s).map((p) => [f, p]));
+    else if (/\.ipynb$/i.test(base)) loose.push(...notebook(s).map((p) => [f, p]));
+    else if (base !== 'package.json' && (page || /\.(m?[jt]sx?|cjs|cts|mts|vue|svelte|astro|json)$/i.test(base))) loose.push(...addressed(s).map((p) => [f, [...p, 'import']]));
+  }
+  // With no version written, npx runs the project's own copy and Deno the one in its lock file, and
+  // those are in the list already.
+  for (const [f, p] of loose) {
+    const key = `${p[0]}:${normal(p[0], p[1])}`, known = p[3] === 'run' ? npm.has(key) : p[3] === 'import' && [...deno].some(([dir, names]) => names.has(key) && !path.relative(dir, f).startsWith('..'));
+    if (p[2] || !known) add(f, [p]);
   }
   return { packages: [...packages.values()], servers: mcp(root, files, home), models: uses, unread, cut };
 }

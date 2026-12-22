@@ -65,8 +65,11 @@ The check uses the first two. All four are on the page, as RSS, and as JSON for 
 them where your project is. It has no dependencies, so you can read all of it in
 [`plugin/skills/check/`](plugin/skills/check/).
 
-- **Reads:** lock files (npm, pnpm, Yarn, Bun, uv, Poetry, PDM, Pipenv), `requirements.txt`, MCP settings,
-  the npm programs on your computer, and the model names in your code.
+- **Reads:** lock files (npm, pnpm, Yarn, Bun, Deno, uv, Poetry, PDM, Pipenv), `package.json`,
+  `pyproject.toml` and requirements files, MCP settings, the npm programs on your computer, and the model
+  names in your code. Also packages your code imports by address (`npm:`, esm.sh, jsDelivr, unpkg), and the
+  install commands in Dockerfiles, GitHub workflows, shell scripts and notebooks, which it reads and never runs.
+- **Does not read yet:** conda's `environment.yml` and `setup.py`.
 - **Never opens** `.env` files.
 - **Never says "all clear" when it does not know.** It can only know what is public and what it can read. A
   version that is not written down, or a server it does not follow, is said to be unknown.
