@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import { home, left } from '../src/pages.mjs';
 
 test('the countdown', () => {
@@ -18,4 +19,20 @@ test('nothing from outside becomes markup, and only web addresses are linked', (
 test('a shutdown says its date once', () => {
   const html = page([item({ section: 'shutdowns', ends: '2099-01-14', title: 'OpenAI shuts down m on January 14, 2099', action: 'OpenAI suggests n.' })]);
   assert.equal(html.split('January 14, 2099').length, 2);
+});
+
+test('the bar leads to Syntropex and to Wire, and a shared link has its picture', () => {
+  const html = page([]);
+  assert.match(html, /<header class="bar">.*?<a class="lab" href="https:\/\/syntropex\.tech\/">.*?alt="Syntropex home page".*?<a class="name" href="\/">Wire<\/a>/s);
+  assert.match(html, /property="og:image" content="https:\/\/x\.example\/card\.png"/);
+  const png = fs.readFileSync(new URL('../site/card.png', import.meta.url));
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630]);
+});
+
+test('every picture and file the README points to is there', () => {
+  const root = new URL('../', import.meta.url), readme = fs.readFileSync(new URL('README.md', root), 'utf8');
+  const local = [...readme.matchAll(/(?:src(?:set)?="|\]\()(?!https?:|#)([^")]+)/g)].map((m) => m[1]);
+  assert.ok(local.length > 6);
+  for (const file of local) assert.ok(fs.existsSync(new URL(file, root)), file);
+  assert.doesNotMatch(readme, /<img(?![^>]*alt="[^"]+")/);
 });
