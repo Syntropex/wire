@@ -2,7 +2,7 @@
  {
   "id": "2612.12272",
   "title": "Demystifying Thinking With Images",
-  "votes": 135,
+  "votes": 136,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.12272"
  },
@@ -28,18 +28,18 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.10994",
+  "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+  "votes": 74,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.10994"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 70,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
- },
- {
-  "id": "2612.10994",
-  "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-  "votes": 68,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.10994"
  },
  {
   "id": "2612.29238",
@@ -107,7 +107,7 @@
  {
   "id": "2612.29491",
   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-  "votes": 35,
+  "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
  },
