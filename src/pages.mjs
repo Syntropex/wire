@@ -90,13 +90,25 @@ export function home({ all, status, missing, example, tools, servers, site }) {
 <p class="go"><a class="btn silver" href="#add">Add the daily check</a><a class="text" href="#security">See the latest</a></p></div>
 <div class="proof"><img src="/brand/hero.svg" alt="" width="540" height="216">${answer(example[0])}<p class="note">A real answer, from a made-up project. Most days it says nothing.</p></div></section>
 <section class="add" id="add" aria-labelledby="add-title"><div class="head"><div><h2 id="add-title">Add it once</h2><p>Free. Nothing to sign up for, and no key.</p></div></div>
-<div class="ways"><div><h3>Claude Code, on your computer and in the cloud</h3>
+<div class="ways">
+<details name="agent" open><summary><h3>Claude Code</h3></summary><div>
 <ol class="steps"><li><p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace.</p></li>
 <li><p>Enter this:</p>${copy('Syntropex/wire', 'the marketplace')}</li>
 <li><p>Add Wire, then start a new chat.</p></li></ol>
-<p>It checks once a day when you open a project, and in each new cloud chat. Run <code>/wire:check</code> any time.</p></div>
-<div><h3>Only on one computer</h3><p>Run these in Claude Code there.</p>${copy('/plugin marketplace add Syntropex/wire', 'the first command')}${copy('/plugin install wire@syntropex-wire', 'the second command')}
-<h3 class="next">Any other agent</h3><p>Give it this, or put it in a scheduled task.</p>${copy(ASK, 'the request')}</div></div></section>
+<p>It checks once a day when you open a project, and in each new cloud chat. Run <code>/wire:check</code> any time.</p>
+<p>To add it on one computer only, run these in Claude Code there:</p>${copy('/plugin marketplace add Syntropex/wire', 'the first command')}${copy('/plugin install wire@syntropex-wire', 'the second command')}</div></details>
+<details name="agent"><summary><h3>OpenAI Codex</h3></summary><div>
+<ol class="steps"><li><p>Run these in your terminal:</p>${copy('codex plugin marketplace add Syntropex/wire', 'the first Codex command')}${copy('codex plugin add wire@syntropex-wire', 'the second Codex command')}</li>
+<li><p>For the daily check, type <code>/hooks</code> in Codex and trust Wire’s.</p></li></ol>
+<p>Ask for a Wire check any time. If Codex asks to let it go online, that is to fetch Wire’s public list.</p></div></details>
+<details name="agent"><summary><h3>Google Antigravity</h3></summary><div>
+<p>Run this in your terminal:</p>${copy('agy plugin install https://github.com/Syntropex/wire', 'the Antigravity command')}
+<p>Then ask for a Wire check any time. It is also set to check once a day, when you start a chat.</p></div></details>
+<details name="agent"><summary><h3>Gemini CLI, Cursor, Copilot and others</h3></summary><div>
+<p>Run this in your terminal, then ask for a Wire check:</p>${copy('npx skills add Syntropex/wire', 'the command for other agents')}
+<p>That installer is made by Vercel, and counts installs.</p>
+<p>For a daily check, give this to your agent’s scheduled tasks:</p>${copy(ASK, 'the request')}</div></details>
+</div></section>
 ${section('security', 'Security', `Covers ${tools.filter((t) => t.npm.length + t.pypi.length).length} well-known AI tools and ${servers.toLocaleString('en-US')} published MCP packages.`, security, 3)}
 ${section('shutdowns', 'Model shutdowns', 'Dates from OpenAI, Anthropic and Google, and tools their makers have dropped.', of('shutdowns'), 3)}
 ${section('releases', 'Releases', 'New versions of the covered tools, leaving out small fixes.', of('releases'), 6, true)}

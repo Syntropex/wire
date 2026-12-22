@@ -10,13 +10,17 @@ what affects you, with the fix, and sends nothing about your project.
 
 ## What it says
 
-<p><picture><source media="(max-width: 600px)" srcset="docs/pictures/check-phone.png"><img src="docs/pictures/check.png" width="100%" alt="The answer to /wire:check. Three things affect this project: litellm 1.82.8 has malicious code in it, found in requirements.txt. The model gpt-4o shuts down on January 14, 2027, used in src/chat.py line 2. The MCP server server-filesystem 2025.3.28 has 2 known security problems, found in .mcp.json."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="docs/pictures/check-phone.png"><img src="docs/pictures/check.png" width="100%" alt="What a Wire check answers. Three things affect this project: litellm 1.82.8 has malicious code in it, found in requirements.txt. The model gpt-4o shuts down on January 14, 2027, used in src/chat.py line 2. The MCP server server-filesystem 2025.3.28 has 2 known security problems, found in .mcp.json."></picture></p>
 
 A real answer, from a small made-up project. When nothing new affects you, it says nothing.
 
 ## Add it
 
-**Claude Code, on your computer and in the cloud.** Add it to your Claude account once:
+It works with the assistant you already use.
+
+### Claude Code
+
+On your computer and in the cloud, added to your Claude account once:
 
 1. Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**.
 2. Enter `Syntropex/wire`.
@@ -25,7 +29,10 @@ A real answer, from a small made-up project. When nothing new affects you, it sa
 It checks once a day when a session starts. Ask at any time with `/wire:check`. On a Team or Enterprise
 plan an owner may have to allow it.
 
-**Only on one computer.** In Claude Code there:
+<details>
+<summary>Or only on one computer</summary>
+
+In Claude Code there:
 
 ```
 /plugin marketplace add Syntropex/wire
@@ -35,7 +42,41 @@ plan an owner may have to allow it.
 /plugin install wire@syntropex-wire
 ```
 
-**Without Claude Code.** With Node 18 or later, from a copy of this repository:
+</details>
+
+### OpenAI Codex
+
+```
+codex plugin marketplace add Syntropex/wire
+```
+
+```
+codex plugin add wire@syntropex-wire
+```
+
+For the daily check, type `/hooks` in Codex and trust Wire's. Or ask for a Wire check at any time. If Codex
+asks to let it go online, that is to fetch Wire's public list.
+
+### Google Antigravity
+
+```
+agy plugin install https://github.com/Syntropex/wire
+```
+
+Then ask for a Wire check at any time. It is also set to check once a day, when a chat starts.
+
+### Gemini CLI, Cursor, GitHub Copilot and others
+
+```
+npx skills add Syntropex/wire
+```
+
+Then ask for a Wire check. That installer is made by Vercel, and counts installs. For a daily check, put
+"run a Wire check on this project" in your agent's scheduled tasks.
+
+### No assistant
+
+With Node 18 or later, from a copy of this repository:
 
 ```
 node plugin/skills/check/check.mjs path/to/your/project

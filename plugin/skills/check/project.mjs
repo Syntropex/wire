@@ -89,17 +89,38 @@ function pyproject(s) {
   });
 }
 
+/** The MCP servers in Codex's config.toml: only each one's command and args are looked at. */
+export function codexServers(s) {
+  const out = [];
+  let at = null, listing = false;
+  for (const line of s.split('\n')) {
+    if (line.length > 5000) continue;
+    const table = listing ? null : /^\s*\[/.test(line) && (/^\s*\[mcp_servers\.(?:"([^"]+)"|'([^']+)'|([\w-]+))\]/.exec(line) ?? []);
+    if (table) { at = table[0] ? { command: '', args: [] } : null; if (at) out.push([table[1] ?? table[2] ?? table[3], at]); continue; }
+    const key = listing ? 'args' : /^\s*(command|args)\s*=/.exec(line)?.[1];
+    if (!at || !key) continue;
+    // One pass over the line: a string, the end of the list, or a comment, which ends the line.
+    for (const [whole, a, b] of (listing ? line : line.slice(line.indexOf('=') + 1)).matchAll(/"((?:\\.|[^"\\])*)"|'([^']*)'|[[\]]|#.*$/g)) {
+      if (whole[0] === '#') break;
+      if (whole === '[') listing = true; else if (whole === ']') { listing = false; break; } else if (key === 'command') { at.command = a ?? b; break; } else at.args.push(a ?? b);
+    }
+  }
+  return out;
+}
+
 const serversIn = (j) => Object.entries({ ...j?.mcpServers, ...j?.servers, ...j?.mcp?.servers });
 
 function mcp(root, files, home) {
   const out = [];
   const add = (file, list) => { for (const [label, server] of list) { const p = serverPackage(server); if (p) out.push({ eco: p[0], name: p[1], version: p[2], where: file, server: String(label).slice(0, 60) }); } };
-  for (const f of files) if (/(^|\/)(\.mcp\.json|\.(cursor|vscode|gemini|roo|kiro)\/(mcp|settings)\.json|opencode\.json|claude_desktop_config\.json)$/.test(f.replace(/\\/g, '/'))) add(path.relative(root, f), serversIn(loose(text(f, 1e6) ?? '')));
+  for (const f of files) if (/(^|\/)(\.mcp\.json|\.(cursor|vscode|gemini|roo|kiro)\/(mcp|settings)\.json|\.agents\/mcp_config\.json|opencode\.json|claude_desktop_config\.json)$/.test(f.replace(/\\/g, '/'))) add(path.relative(root, f), serversIn(loose(text(f, 1e6) ?? '')));
+  for (const f of files) if (/(^|\/)\.codex\/config\.toml$/.test(f.replace(/\\/g, '/'))) add(path.relative(root, f), codexServers(text(f, 1e6) ?? ''));
   if (home) {
+    add('~/.codex/config.toml', codexServers(text(path.join(home, '.codex/config.toml'), 1e6) ?? ''));
     const own = json(text(path.join(home, '.claude.json'), 50e6) ?? '');
     add('~/.claude.json', serversIn(own));
     add('~/.claude.json', serversIn(own?.projects?.[root]));
-    for (const f of ['.cursor/mcp.json', '.gemini/settings.json', '.codeium/windsurf/mcp_config.json']) add(`~/${f}`, serversIn(loose(text(path.join(home, f), 1e6) ?? '')));
+    for (const f of ['.cursor/mcp.json', '.gemini/settings.json', '.gemini/config/mcp_config.json', '.codeium/windsurf/mcp_config.json']) add(`~/${f}`, serversIn(loose(text(path.join(home, f), 1e6) ?? '')));
   }
   return out;
 }

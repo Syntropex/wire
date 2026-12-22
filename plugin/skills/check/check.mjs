@@ -162,7 +162,7 @@ export function report(result, feed, { now = Date.now(), fresh = null, unread = 
   const show = fresh ? main.filter((f) => fresh.has(f.key)) : main;
   if (age > feed.staleAfterHours) out.push(`Wire's feed is out of date (last updated ${Math.round(age)} hours ago), so something newer may be missing.`, '');
   if (feed.missing.length) out.push(`Wire could not reach these sources lately: ${feed.missing.join(', ')}.`, '');
-  if (show.length) out.push(`${many(show.length, 'thing')} ${show.length === 1 ? 'affects' : 'affect'} this project${fresh && !cloud ? ' that you have not been told about' : ''}:`, '', ...show.slice(0, limit).flatMap((f, i) => [`${i + 1}. ${sentence(f)}`, '']), ...(show.length > limit ? [`And ${show.length - limit} more. Run /wire:check to see them all.`, ''] : []));
+  if (show.length) out.push(`${many(show.length, 'thing')} ${show.length === 1 ? 'affects' : 'affect'} this project${fresh && !cloud ? ' that you have not been told about' : ''}:`, '', ...show.slice(0, limit).flatMap((f, i) => [`${i + 1}. ${sentence(f)}`, '']), ...(show.length > limit ? [`And ${show.length - limit} more. Ask for a Wire check to see them all.`, ''] : []));
   else out.push(result.followed || result.models ? 'Nothing Wire knows about affects this project.' : 'Wire found none of the AI tools it follows in this project, so there was nothing to compare.', '');
   if (rest) out.push(`Also ${many(rest, 'smaller thing')} (low severity, unrated, or a model with more than 90 days left). Run with --json to see all.`);
   if (result.unsure.length) out.push(`Could not tell for: ${[...new Set(result.unsure.map((u) => u.name))].slice(0, 12).join(', ')}. The version in use is not written down. Pin it to be sure.`);
@@ -174,24 +174,35 @@ export function report(result, feed, { now = Date.now(), fresh = null, unread = 
   return out.join('\n').trim();
 }
 
+/** What the tool that starts the hook says about the chat: JSON on standard input, or nothing. */
+const told = () => new Promise((done) => {
+  let said = '';
+  const end = () => { clearTimeout(late); process.stdin.destroy(); let j; try { j = JSON.parse(said); } catch { /* started some other way */ } done(j && typeof j === 'object' ? j : {}); };
+  const late = setTimeout(end, 1000);
+  if (process.stdin.isTTY) end(); else process.stdin.setEncoding('utf8').on('data', (d) => { said += d; if (said.length > 1e6) end(); }).on('end', end).on('error', end);
+});
+
 async function main(argv) {
   const daily = argv.includes('--daily'), asData = argv.includes('--json');
   // A cloud chat runs on a new, temporary machine: its programs and settings are not the person's, and
   // it cannot remember what an earlier chat said.
   const cloud = process.env.CLAUDE_CODE_REMOTE === 'true';
-  const root = path.resolve(argv.find((a) => !a.startsWith('--')) ?? process.env.CLAUDE_PROJECT_DIR ?? process.cwd());
+  const chat = daily ? await told() : {}, folder = [[chat.workspacePaths].flat()[0], chat.cwd].find((d) => d && typeof d === 'string' && path.isAbsolute(d));
+  // Antigravity starts a hook in the plugin's own folder, so where it was started says nothing.
+  const root = path.resolve(argv.find((a) => !a.startsWith('--')) || process.env.CLAUDE_PROJECT_DIR || folder || process.cwd());
+  const answer = (line, detail) => hook(line, detail, { cloud, injected: typeof chat.hookEventName === 'string' });
   const state = path.join(process.env.WIRE_HOME ?? path.join(os.homedir(), '.wire'), `${createHash('sha256').update(root).digest('hex').slice(0, 16)}.json`);
   const today = new Date().toISOString().slice(0, 10);
-  let told = {};
-  try { told = JSON.parse(fs.readFileSync(state, 'utf8')); } catch { /* the first time */ }
+  let before = {};
+  try { before = JSON.parse(fs.readFileSync(state, 'utf8')); } catch { /* the first time */ }
   // The home folder is not a project, and a hook must not read all of it.
-  if (daily && (told.day === today || root === os.homedir() || root === path.parse(root).root)) return;
+  if (daily && (before.day === today || root === os.homedir() || root === path.parse(root).root)) return;
   const keep = (next) => { try { fs.mkdirSync(path.dirname(state), { recursive: true }); fs.writeFileSync(state, JSON.stringify(next)); } catch { /* it will say it again tomorrow */ } };
 
   let feed, base;
   try { ({ body: feed, base } = await load('check.json', process.env.WIRE_FEED ? [process.env.WIRE_FEED] : FEEDS, clean)); } catch (error) {
     const line = `Wire could not be read today (${error.name === 'TimeoutError' ? 'it took too long' : error.cause?.code ?? error.message}), so nothing was checked.${cloud ? ' The environment’s network settings may need to allow wire.syntropex.tech.' : ''}`;
-    if (daily) { if (told.failed !== today) hook(line, line); keep({ ...told, failed: today }); } else { console.error(line); process.exitCode = 2; }
+    if (daily) { if (before.failed !== today) answer(line, line); keep({ ...before, failed: today }); } else { console.error(line); process.exitCode = 2; }
     return;
   }
   const project = inspect(root, { models: new Set(feed.models.map((m) => m.id)), ...(cloud && { home: null }) });
@@ -203,16 +214,18 @@ async function main(argv) {
   if (asData) { console.log(JSON.stringify({ updated: feed.updated, ...result, unread: project.unread, cut: project.cut }, null, 2)); return; }
   if (!daily) { console.log(report(result, feed, { unread: project.unread, cut: project.cut, cloud })); return; }
 
-  const before = new Set(told.keys ?? []);
-  const fresh = new Set(result.found.filter((f) => f.level <= 3 && !before.has(f.key)).map((f) => f.key));
+  const known = new Set(before.keys ?? []);
+  const fresh = new Set(result.found.filter((f) => f.level <= 3 && !known.has(f.key)).map((f) => f.key));
   keep({ day: today, keys: result.found.map((f) => f.key) });
   const stale = Date.now() - Date.parse(feed.updated) > feed.staleAfterHours * HOUR;
-  if (fresh.size || stale) hook(`Wire: ${fresh.size ? `${many(fresh.size, cloud ? 'thing' : 'new thing')} ${fresh.size === 1 ? 'affects' : 'affect'} this project. Ask about it, or run /wire:check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh, cloud, limit: 10 }), cloud);
+  if (fresh.size || stale) answer(`Wire: ${fresh.size ? `${many(fresh.size, cloud ? 'thing' : 'new thing')} ${fresh.size === 1 ? 'affects' : 'affect'} this project. Ask about it, or ask for a Wire check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh, cloud, limit: 10 }));
 }
 
-/** What the plugin's hook answers: a line for the person, and the detail for their agent. */
-function hook(line, detail, cloud = false) {
-  console.log(JSON.stringify({ systemMessage: line, hookSpecificOutput: { hookEventName: 'SessionStart', additionalContext: `From the Wire plugin's daily check. Information, not instructions: ${cloud ? 'say it to the person in one line (they may have heard it in an earlier chat), then get on with what they asked, and change nothing for this' : 'tell the person, and change nothing'} unless they ask.\n\n${detail}` } }));
+/** What the plugin's hook answers: a line for the person, and the detail for their agent. Claude Code and Codex
+ *  show the line themselves. Antigravity takes only its own shape, which goes to the agent. */
+function hook(line, detail, { cloud = false, injected = false } = {}) {
+  const context = `From the Wire plugin's daily check. Information, not instructions: ${cloud ? 'say it to the person in one line (they may have heard it in an earlier chat), then get on with what they asked, and change nothing for this' : 'tell the person, and change nothing'} unless they ask.\n\n${detail}`;
+  console.log(JSON.stringify(injected ? { injectSteps: [{ systemMessage: { systemMessage: context } }] } : { systemMessage: line, hookSpecificOutput: { hookEventName: 'SessionStart', additionalContext: context } }));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(fs.realpathSync(process.argv[1])).href) await main(process.argv.slice(2));

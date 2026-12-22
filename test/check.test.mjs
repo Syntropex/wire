@@ -150,7 +150,7 @@ test('in a cloud chat: only the project, and nothing called new', async () => {
     // Every chat is a new machine, so it cannot know what it has said before.
     for (const n of [2, 3]) {
       const said = JSON.parse((await cli(['--daily'], env(n, true))).out);
-      assert.equal(said.systemMessage, 'Wire: 1 thing affects this project. Ask about it, or run /wire:check.');
+      assert.equal(said.systemMessage, 'Wire: 1 thing affects this project. Ask about it, or ask for a Wire check.');
       assert.match(said.hookSpecificOutput.additionalContext, /one line/);
       assert.doesNotMatch(said.hookSpecificOutput.additionalContext, /not been told/);
     }
@@ -168,6 +168,29 @@ test('the hook never fills the chat: ten things at most, and it says there are m
     const { systemMessage, hookSpecificOutput: { additionalContext: text } } = JSON.parse(out);
     assert.match(systemMessage, /25 new things/);
     assert.equal(text.match(/^\d+\. The model/gm).length, 10);
-    assert.match(text, /And 15 more\. Run \/wire:check to see them all\./);
+    assert.match(text, /And 15 more\. Ask for a Wire check to see them all\./);
+  });
+});
+
+// Each tool starts the hook in its own way and tells it about the project on standard input.
+const hooked = (input, { env = {}, cwd }) => new Promise((done) => {
+  const child = execFile(process.execPath, [path.resolve('plugin/skills/check/check.mjs'), '--daily'], { cwd, env: { ...process.env, HOME: home, USERPROFILE: home, CLAUDE_CODE_REMOTE: '', CLAUDE_PROJECT_DIR: '', ...env } }, (_, out, err) => done({ out, err }));
+  child.stdin.end(typeof input === 'string' ? input : JSON.stringify(input));
+});
+
+test('the daily check looks at the project it is told about, not the folder it is started in', async () => {
+  const folder = (body) => { const d = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-hook-')); fs.writeFileSync(path.join(d, 'requirements.txt'), body); return d; };
+  const mine = folder('litellm==1.82.8\n'), plugin = folder('');
+  await serving(good, async (feed) => {
+    const env = (n) => ({ WIRE_FEED: feed, WIRE_HOME: path.join(home, `hook-${n}`) });
+    const codex = JSON.parse((await hooked({ hook_event_name: 'SessionStart', source: 'startup', cwd: mine }, { env: env('codex'), cwd: plugin })).out);
+    assert.match(codex.systemMessage, /1 new thing/);
+    assert.match(codex.hookSpecificOutput.additionalContext, /malicious code/);
+    // Antigravity takes only its own kind of answer, and drops any other without a word.
+    const { out } = await hooked({ hookEventName: 'SessionStart', cwd: plugin, workspacePaths: [mine] }, { env: env('anti'), cwd: plugin });
+    const anti = JSON.parse(out);
+    assert.deepEqual(Object.keys(anti), ['injectSteps']);
+    assert.match(anti.injectSteps[0].systemMessage.systemMessage, /Information, not instructions: tell the person[^]*malicious code/);
+    for (const [n, odd] of ['', 'not json', '[]', '{"cwd":7,"workspacePaths":"x"}'].entries()) assert.deepEqual(await hooked(odd, { env: env(`odd-${n}`), cwd: plugin }), { out: '', err: '' });
   });
 });

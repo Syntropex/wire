@@ -51,7 +51,19 @@ Agreed December 21, 2026. People should add Wire once and have it everywhere, cl
   cannot remember earlier chats, so nothing is called new and the agent says it in one line.
 
 Left for later: a checker on the site that reads a file in the browser, and a GitHub job for people
-who do not use Claude.
+who use no assistant.
+
+## In other assistants
+
+Asked for by the owner on December 22, 2026: Wire is not only for Claude. There is one plugin folder, and
+each tool reads it as it is, so there is nothing to keep in step.
+
+- **Codex** (0.179) reads the same marketplace file and hook. It runs a plugin's hook only after the person
+  trusts it.
+- **Antigravity** (1.6) turns the plugin into its own kind when it is installed. It starts the hook in the
+  plugin's folder and takes only its own shape of answer, so the check reads where the project is from
+  standard input and answers in the shape it was asked in. With several folders open it looks at the first.
+- **Everything else** takes the skill alone, through `npx skills`, which has no daily check.
 
 ## What starts the update
 
