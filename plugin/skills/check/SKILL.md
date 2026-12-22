@@ -12,7 +12,8 @@ node <this skill's folder>/check.mjs <project folder>
 ```
 
 It downloads Wire's public feed and compares it **on this computer** with the versions in the lock
-files, the packages the MCP settings run, the assistants installed with npm, and the model names in
+files, the packages the code imports by address, the install commands in Dockerfiles, workflows,
+scripts and notebooks (read, never run), the packages the MCP settings run, the assistants installed with npm, and the model names in
 the code. It sends nothing about the project. It needs Node 18 or later.
 
 In a cloud chat it looks at the project only and says so: the person's own computer, and the MCP

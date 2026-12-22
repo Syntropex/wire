@@ -72,3 +72,53 @@ test('.env files and installed code are never opened', () => {
 test('a broken lock file is said, not skipped', () => {
   assert.deepEqual(inspect(project({ 'package-lock.json': '{ broken' }), { home: none }).unread, ['package-lock.json']);
 });
+
+test('packages imported by address in the code, as Deno and web pages do', () => {
+  assert.deepEqual(seen({ 'supabase/functions/a/index.ts': 'import A from "npm:@anthropic-ai/sdk@1.8.0";\nimport { z } from \'npm:zod@4.6.7/v4\';\nconst x = await import("https://esm.sh/v135/openai@5.1.0?target=deno");\n' }), ['npm:@anthropic-ai/sdk@1.8.0', 'npm:openai@5.1.0', 'npm:zod@4.6.7']);
+  assert.deepEqual(seen({ 'deno.json': '{ // tasks\n "imports": { "ai": "npm:/ai@5.0.1", "ai/": "npm:/ai@5.0.1/" } }' }), ['npm:ai@5.0.1']);
+  assert.deepEqual(seen({ 'index.html': '<script src="https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2/dist/t.js"></script>\n<script type="module">import a from "https://unpkg.com/marked@12.0.0"</script>' }), ['npm:@xenova/transformers@2.17.2', 'npm:marked@12.0.0']);
+});
+
+test('an address in a comment, or for something that is not an npm package, is not a use', () => {
+  assert.deepEqual(seen({ 'a.ts': '// import x from "npm:openai@5.1.0"\n * "npm:openai@5.1.0"\nimport "jsr:@std/assert@1";\nimport "https://esm.sh/gh/user/repo@1.0.0";\nimport "https://esm.sh/jsr/@std/fs@1.0.0";\nconst u = "https://unpkg.com/";\n' }), []);
+});
+
+test('deno.lock says which version an import without one gets', () => {
+  assert.deepEqual(seen({ 'deno.lock': { version: '5', npm: { '@anthropic-ai/sdk@1.8.0_zod@4.6.7': {}, 'zod@4.6.7': {} } }, 'fn/a.ts': 'import A from "npm:@anthropic-ai/sdk@^1";' }), ['npm:@anthropic-ai/sdk@1.8.0', 'npm:zod@4.6.7']);
+  assert.deepEqual(seen({ 'deno.lock': { version: '3', packages: { npm: { 'openai@5.1.0': {} } } } }), ['npm:openai@5.1.0']);
+  // The lock file of the functions says nothing about the app beside them.
+  assert.deepEqual(seen({ 'deno.lock': { version: '5', npm: {} }, 'package.json': { dependencies: { ai: '5.0.1' } }, 'pyproject.toml': '[project]\ndependencies = ["mcp==1.2.0"]\n' }), ['PyPI:mcp@1.2.0', 'npm:ai@5.0.1']);
+});
+
+test('install commands in Dockerfiles', () => {
+  assert.deepEqual(seen({ Dockerfile: 'FROM python:3.12\n# RUN pip install old==1.0\nRUN apt-get install -y python3-pip npm && \\\n  # tools\n  pip3 install --no-cache-dir -r requirements.txt "litellm[proxy]==1.82.8" \'mcp>=1.2\' ./local && npm i -g @anthropic-ai/claude-code@2.0.1\nRUN ["pip", "install", "vllm==0.6.0"]\nCMD ["npx", "-y", "foo-mcp@1.0.0"]\n' }), ['PyPI:litellm@1.82.8', 'PyPI:mcp@null', 'PyPI:vllm@0.6.0', 'npm:@anthropic-ai/claude-code@2.0.1', 'npm:foo-mcp@1.0.0']);
+  for (const name of ['Dockerfile.prod', 'api.Dockerfile', 'Containerfile']) assert.deepEqual(seen({ [name]: 'RUN python -m pip install ray==2.9.0' }), ['PyPI:ray@2.9.0'], name);
+});
+
+test('install commands in GitHub workflows and scripts', () => {
+  assert.deepEqual(seen({ '.github/workflows/a.yml': 'jobs:\n  a:\n    steps:\n      - name: pip install openai==1.0.0\n      - run: pip install litellm==1.82.8 # why\n      - run: "uv tool install aider-chat==0.50.0"\n      - run: |\n          npm --prefix web install --registry https://r.example openai@5.1.0\n          pnpm add ai@5.0.1; yarn global add marked@12.0.0 | cat\n          uvx --from mcp-server-git==2025.1.1 mcp-server-git\n' }), ['PyPI:aider-chat@0.50.0', 'PyPI:litellm@1.82.8', 'PyPI:mcp-server-git@2025.1.1', 'npm:ai@5.0.1', 'npm:marked@12.0.0', 'npm:openai@5.1.0']);
+  assert.deepEqual(seen({ 'setup.sh': 'set -e\nsudo pip install "langchain==0.3.1" > /dev/null 2>&1\necho "pip install nothing==1.0.0"\nbash -c "pip install ray==2.9.0"\nnpm install\nnpm ci\npip install $PKG litellm==$V\n' }), ['PyPI:langchain@0.3.1', 'PyPI:litellm@null', 'PyPI:ray@2.9.0']);
+  // Other YAML is not commands.
+  assert.deepEqual(seen({ 'docs/a.yml': 'text: pip install litellm==1.82.8' }), []);
+  assert.deepEqual(seen({ '.github/ISSUE_TEMPLATE/bug.yml': 'placeholder: Did you pip install or uvx it?' }), []);
+});
+
+test('install commands in notebooks', () => {
+  const cell = (cell_type, ...source) => ({ cell_type, source });
+  assert.deepEqual(seen({ 'a.ipynb': { cells: [cell('markdown', '!pip install no==1.0.0'), cell('code', '!pip install -q litellm==1.82.8\n', '%pip install openai==1.2.3\n', 'x = 1')] } }), ['PyPI:litellm@1.82.8', 'PyPI:openai@1.2.3']);
+});
+
+test('npx runs the copy the project has, so its lock file answers', () => {
+  assert.deepEqual(seen({ 'package-lock.json': { packages: { 'node_modules/openai': { version: '5.1.0' } } }, 'a.sh': 'npx openai migrate' }), ['npm:openai@5.1.0']);
+  // A plain install takes the newest, whatever the lock file elsewhere says.
+  assert.deepEqual(seen({ 'package-lock.json': { packages: { 'node_modules/openai': { version: '5.1.0' } } }, Dockerfile: 'RUN npm i -g openai' }), ['npm:openai@5.1.0', 'npm:openai@null']);
+});
+
+test('requirements files by their other usual names', () => {
+  assert.deepEqual(seen({ 'requirements/prod.txt': 'mcp==1.2.0', 'dev-requirements.txt': 'ray==2.9.0', 'notes.txt': 'litellm==1.82.8' }), ['PyPI:mcp@1.2.0', 'PyPI:ray@2.9.0']);
+});
+
+test('a part of an npm version is a range, not a version', () => {
+  assert.deepEqual(serverPackage({ command: 'npx', args: ['foo-mcp@1'] }), ['npm', 'foo-mcp', null]);
+  assert.deepEqual(seen({ 'package.json': { dependencies: { ai: '5', openai: '5.1' } }, 'a.ts': 'import "npm:zod@4"' }), ['npm:ai@null', 'npm:openai@null', 'npm:zod@null']);
+});
