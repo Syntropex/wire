@@ -2,23 +2,23 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 171,
+  "votes": 173,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
  {
-  "id": "2612.12272",
-  "title": "Demystifying Thinking With Images",
-  "votes": 149,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.12272"
- },
- {
   "id": "2612.18102",
   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "votes": 149,
+  "votes": 154,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.18102"
+ },
+ {
+  "id": "2612.12272",
+  "title": "Demystifying Thinking With Images",
+  "votes": 150,
+  "date": "2026-12-21T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.12272"
  },
  {
   "id": "2612.23279",
@@ -44,7 +44,7 @@
  {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-  "votes": 76,
+  "votes": 77,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
  },
@@ -121,21 +121,21 @@
  {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 43,
+  "votes": 44,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
-  "votes": 38,
+  "votes": 39,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35234"
  },
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 37,
+  "votes": 38,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -156,7 +156,7 @@
  {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-  "votes": 34,
+  "votes": 35,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
  },
@@ -217,6 +217,13 @@
   "url": "https://arxiv.org/abs/2612.29037"
  },
  {
+  "id": "2612.35428",
+  "title": "Intellect-4",
+  "votes": 22,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35428"
+ },
+ {
   "id": "2612.28879",
   "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
   "votes": 21,
@@ -243,13 +250,6 @@
   "votes": 21,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.22854"
- },
- {
-  "id": "2612.35428",
-  "title": "Intellect-4",
-  "votes": 21,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35428"
  },
  {
   "id": "2612.30448",
