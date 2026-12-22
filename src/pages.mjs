@@ -8,6 +8,7 @@ const short = (iso) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'UT
 const time = (iso) => `<time datetime="${h(iso)}">${h(longDay(iso))}, ${h(iso.slice(11, 16))} UTC</time>`;
 
 const REPO = 'https://github.com/Syntropex/wire';
+const CARD = 'Wire by Syntropex: does anything today affect your project? Beside it, a real warning about a malicious release, under cut-paper art.';
 const ASK = 'Every morning, read wire.syntropex.tech/llms.txt and check this project against it, here on my computer. Tell me only what affects it, and change nothing without asking.';
 
 const shell = ({ title, description, path, site, index, body }) => `<!doctype html>
@@ -20,6 +21,7 @@ const shell = ({ title, description, path, site, index, body }) => `<!doctype ht
 ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" content="noindex">'}
 <meta name="theme-color" content="#0C0D10">
 <meta property="og:title" content="${h(title)}"><meta property="og:description" content="${h(description)}"><meta property="og:url" content="${site}${path}"><meta property="og:type" content="website">
+<meta property="og:image" content="${site}/card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${h(CARD)}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Wire" href="/feed.xml">
 <link rel="preload" href="/fonts/host-grotesk.woff2" as="font" type="font/woff2" crossorigin>
@@ -28,7 +30,7 @@ ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" 
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-<header class="bar"><a class="name" href="/">Wire</a>
+<header class="bar"><div class="names"><a class="lab" href="https://syntropex.tech/"><picture><source media="(max-width: 800px)" srcset="/favicon.svg" width="28" height="28"><img src="/brand/lockup-dark.svg" alt="Syntropex home page" width="110" height="28"></picture></a><a class="name" href="/">Wire</a></div>
 <nav aria-label="Main"><a href="/#security">Latest</a><a href="/unconfirmed">Unconfirmed</a><a href="/feed.xml">RSS</a><a href="${REPO}">GitHub</a></nav></header>
 <main id="main">
 ${body}

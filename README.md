@@ -1,18 +1,31 @@
+<p align="center"><a href="https://wire.syntropex.tech"><picture><source media="(max-width: 600px)" srcset="docs/pictures/banner-phone.png"><img src="docs/pictures/banner.png" width="100%" alt="Wire by Syntropex. Does anything today affect your project? A free daily check for the AI tools you build with. Beside it, a real warning: litellm 1.82.8 is a release with malicious code in it."></picture></a></p>
+
 # Wire
 
-What changed in AI tools, and whether it affects your project. Made by Syntropex.
+**A free daily check for the AI tools your project depends on.** It looks for security holes, malicious
+releases, MCP servers nobody maintains any more, and models about to be shut down. It tells you only
+what affects you, with the fix, and sends nothing about your project.
 
-Security holes, malicious releases, MCP servers nobody maintains any more, and models about to be
-shut down: Wire gathers them every hour from the official sources, and a small check on your own
-computer compares them with what your project uses. It says only what affects you, with the fix.
+[**See today's news**](https://wire.syntropex.tech) · [Add the check](#add-it) · [What it sends](#what-it-reads-and-what-it-sends) · [RSS](https://wire.syntropex.tech/feed.xml) · [For agents](https://wire.syntropex.tech/llms.txt)
 
-## The check
+## What it says
 
-For Claude Code on your computer and in the cloud, add it to your Claude account once: open
-[Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**, enter
-`Syntropex/wire`, and add Wire. On a Team or Enterprise plan an owner may have to allow it.
+<p><picture><source media="(max-width: 600px)" srcset="docs/pictures/check-phone.png"><img src="docs/pictures/check.png" width="100%" alt="The answer to /wire:check. Three things affect this project: litellm 1.82.8 has malicious code in it, found in requirements.txt. The model gpt-4o shuts down on January 14, 2027, used in src/chat.py line 2. The MCP server server-filesystem 2025.3.28 has 2 known security problems, found in .mcp.json."></picture></p>
 
-Or only on one computer, in Claude Code there:
+A real answer, from a small made-up project. When nothing new affects you, it says nothing.
+
+## Add it
+
+**Claude Code, on your computer and in the cloud.** Add it to your Claude account once:
+
+1. Open [Plugins](https://claude.ai/customize/plugins), choose **Add**, then **Add marketplace**.
+2. Enter `Syntropex/wire`.
+3. Add Wire, then start a new chat.
+
+It checks once a day when a session starts. Ask at any time with `/wire:check`. On a Team or Enterprise
+plan an owner may have to allow it.
+
+**Only on one computer.** In Claude Code there:
 
 ```
 /plugin marketplace add Syntropex/wire
@@ -22,38 +35,63 @@ Or only on one computer, in Claude Code there:
 /plugin install wire@syntropex-wire
 ```
 
-It runs once a day when a session starts, and says nothing when nothing new affects you. Ask for it
-at any time with `/wire:check`.
-
-A cloud chat runs on a new, temporary machine each time. There it looks at the project only, not at
-that machine, and it cannot remember what an earlier chat said, so it may say the same thing again in
-one line. If the environment cannot reach wire.syntropex.tech, it reads the same files from this
-repository's `feed` branch, which is replaced every hour.
-
-Without Claude Code, with Node 18 or later, from a copy of this repository:
+**Without Claude Code.** With Node 18 or later, from a copy of this repository:
 
 ```
 node plugin/skills/check/check.mjs path/to/your/project
 ```
 
-It reads lock files (npm, pnpm, Yarn, Bun, uv, Poetry, PDM, Pipenv), `requirements.txt`, MCP
-settings, the npm programs on your computer, and the model names in your code. It never opens `.env`
-files. **It sends nothing about your project**: it downloads one public file and compares it where
-it is. It has no dependencies, so all of it can be read in `plugin/skills/check/`.
+## What it follows
 
-It can only know what is public and what it can read. A version that is not written down, or a
-server Wire does not follow, is said to be unknown, never fine.
+<p>
+<img src="docs/pictures/security.png" width="23%" alt="Cut-paper art: a wall with a piece gone from it">
+<img src="docs/pictures/shutdowns.png" width="23%" alt="Cut-paper art: the sun going down">
+<img src="docs/pictures/releases.png" width="23%" alt="Cut-paper art: new shoots, each taller than the last">
+<img src="docs/pictures/research.png" width="23%" alt="Cut-paper art: something far off, looked at closely">
+</p>
 
-## The feed
+- **Security.** Holes and malicious releases in well-known AI tools and published MCP servers.
+- **Shutdowns.** The day a model stops working, and what its maker suggests instead.
+- **Releases.** New versions of the tools it follows, leaving out small fixes.
+- **Research.** The papers most people voted for lately.
 
-[wire.syntropex.tech](https://wire.syntropex.tech) has the same news as a page, as RSS, and as JSON
-for agents (`/llms.txt` says how). No account, no key.
+The check uses the first two. All four are on the page, as RSS, and as JSON for agents. No account, no key.
 
-- **Confirmed** comes only from OSV, CISA, the npm and PyPI registries, the MCP registry and the
-  model makers' own pages. The words are Wire's own, built from fixed fields, so nothing written in
-  an advisory can reach your agent as an instruction.
-- **Unconfirmed** is what people are saying on Hacker News, Bluesky and Mastodon. It has its own
-  address, never tells anyone to act, and is marked confirmed or "never confirmed" afterwards.
+<a href="https://wire.syntropex.tech"><img src="docs/pictures/news.png" width="100%" alt="The Security and Model shutdowns parts of wire.syntropex.tech, each item with what to do and its date"></a>
+
+## What it reads, and what it sends
+
+**It sends nothing about your project.** It downloads public files, the same for everyone, and compares
+them where your project is. It has no dependencies, so you can read all of it in
+[`plugin/skills/check/`](plugin/skills/check/).
+
+- **Reads:** lock files (npm, pnpm, Yarn, Bun, uv, Poetry, PDM, Pipenv), `requirements.txt`, MCP settings,
+  the npm programs on your computer, and the model names in your code.
+- **Never opens** `.env` files.
+- **Never says "all clear" when it does not know.** It can only know what is public and what it can read. A
+  version that is not written down, or a server it does not follow, is said to be unknown.
+
+<details>
+<summary><b>In a cloud chat</b></summary>
+
+A cloud chat runs on a new, temporary machine each time. There it looks at the project only, not at that
+machine, and it cannot remember what an earlier chat said, so it may say the same thing again in one line.
+If the environment cannot reach wire.syntropex.tech, it reads the same files from this repository's `feed`
+branch.
+
+</details>
+
+## Where the news comes from
+
+- **Confirmed** comes only from OSV, CISA, the npm and PyPI registries, the MCP registry and the model
+  makers' own pages. The words are Wire's own, built from fixed fields, so nothing written in an advisory
+  can reach your agent as an instruction.
+- **[Unconfirmed](https://wire.syntropex.tech/unconfirmed)** is what people are saying on Hacker News,
+  Bluesky and Mastodon. It has its own address, never tells anyone to act, and is marked confirmed or
+  "never confirmed" afterwards.
+
+No AI writes or sorts any of it. Wire is made by [Syntropex](https://syntropex.tech), a small lab that builds tools
+for people and their agents.
 
 ## Working on it
 
