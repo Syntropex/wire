@@ -2,16 +2,23 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 170,
+  "votes": 171,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
  {
   "id": "2612.12272",
   "title": "Demystifying Thinking With Images",
-  "votes": 148,
+  "votes": 149,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.12272"
+ },
+ {
+  "id": "2612.18102",
+  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+  "votes": 149,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.18102"
  },
  {
   "id": "2612.23279",
@@ -19,13 +26,6 @@
   "votes": 137,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.23279"
- },
- {
-  "id": "2612.18102",
-  "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "votes": 136,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.18102"
  },
  {
   "id": "2612.28817",
@@ -128,7 +128,7 @@
  {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
-  "votes": 37,
+  "votes": 38,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35234"
  },
@@ -177,7 +177,7 @@
  {
   "id": "2612.31362",
   "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-  "votes": 28,
+  "votes": 29,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31362"
  },
@@ -243,6 +243,13 @@
   "votes": 21,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.22854"
+ },
+ {
+  "id": "2612.35428",
+  "title": "Intellect-4",
+  "votes": 21,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35428"
  },
  {
   "id": "2612.30448",
