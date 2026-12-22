@@ -9,14 +9,14 @@
  {
   "id": "2612.18102",
   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-  "votes": 162,
+  "votes": 167,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.18102"
  },
  {
   "id": "2612.12272",
   "title": "Demystifying Thinking With Images",
-  "votes": 150,
+  "votes": 151,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.12272"
  },
@@ -37,7 +37,7 @@
  {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-  "votes": 83,
+  "votes": 84,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
  },
@@ -49,18 +49,18 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
+  "id": "2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "votes": 74,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33656"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
- },
- {
-  "id": "2612.33656",
-  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 71,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.33656"
  },
  {
   "id": "2612.19990",
@@ -135,16 +135,23 @@
  {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
-  "votes": 39,
+  "votes": 40,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35234"
  },
  {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-  "votes": 39,
+  "votes": 40,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
+ },
+ {
+  "id": "2612.34071",
+  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+  "votes": 37,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34071"
  },
  {
   "id": "2612.29491",
@@ -152,13 +159,6 @@
   "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
- },
- {
-  "id": "2612.34071",
-  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-  "votes": 36,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34071"
  },
  {
   "id": "2612.29342",
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.29130"
  },
  {
+  "id": "2612.35428",
+  "title": "Intellect-4",
+  "votes": 25,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35428"
+ },
+ {
   "id": "2612.25872",
   "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
   "votes": 24,
@@ -201,13 +208,6 @@
   "votes": 23,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.30758"
- },
- {
-  "id": "2612.35428",
-  "title": "Intellect-4",
-  "votes": 23,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35428"
  },
  {
   "id": "2612.28590",
