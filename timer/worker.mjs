@@ -1,6 +1,9 @@
-// Starts Wire's update on GitHub every hour. GitHub's own schedule is not dependable: it never fired in this
-// repository's first hours. This does nothing else, has no address, and holds one key, GITHUB_KEY, which can
-// only run this repository's actions. A failure is thrown so that Cloudflare counts it and shows it in the log.
+// Starts Wire's update on GitHub every hour, and writes to the owner when something stopped (watch.mjs).
+// GitHub's own schedule is not dependable: it never fired in this repository's first hours. This has no address,
+// and holds one key, GITHUB_KEY, which can only run this repository's actions, and the owner's address, WARN_TO.
+// A failure is thrown so that Cloudflare counts it and shows it in the log.
+import { letter, problems, status } from './watch.mjs';
+
 const URL = 'https://api.github.com/repos/Syntropex/wire/actions/workflows/feed.yml/dispatches';
 
 export async function start(key, { send = fetch, wait = 5000 } = {}) {
@@ -14,7 +17,8 @@ export async function start(key, { send = fetch, wait = 5000 } = {}) {
         body: JSON.stringify({ ref: 'main' }),
         signal: AbortSignal.timeout(20000),
       });
-      if (r.ok) return r.status;
+      // GitHub sends this for a key that has an end, as "2027-01-20 00:00:00 UTC".
+      if (r.ok) return { status: r.status, expires: r.headers.get('github-authentication-token-expiration') };
       said = `GitHub answered ${r.status}`;
       // A refusal will not change in five seconds; trouble at GitHub might.
       if (r.status < 500) last = true;
@@ -24,8 +28,22 @@ export async function start(key, { send = fetch, wait = 5000 } = {}) {
   }
 }
 
+export async function hourly(now, env, how) {
+  const started = await start(env.GITHUB_KEY, how).catch((error) => ({ error }));
+  const site = await status({ ...how, now });
+  const list = problems({ site, refused: started.error?.message, expires: started.expires, now });
+  if (list.length) {
+    if (!env.WARN_TO) throw new Error(`WARN_TO is not set, so nobody heard this: ${list.join(' ')}`);
+    await env.EMAIL.send({ from: { email: 'wire@syntropex.tech', name: 'Wire' }, to: env.WARN_TO, ...letter(list) });
+  }
+  if (started.error) throw started.error;
+  if (!env.WARN_TO) throw new Error('WARN_TO is not set');
+  return { message: 'update started', status: started.status, keyEnds: started.expires, updated: site.updated ?? null, site: site.error, warned: list.length };
+}
+
 export default {
-  async scheduled(_event, env) {
-    console.log(JSON.stringify({ message: 'update started', status: await start(env.GITHUB_KEY) }));
+  async scheduled(event, env) {
+    // The hour it was due, not the second it ran, so that two runs are always an hour apart.
+    console.log(JSON.stringify(await hourly(event.scheduledTime, env)));
   },
 };

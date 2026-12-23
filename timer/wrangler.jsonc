@@ -7,5 +7,7 @@
   "workers_dev": false,
   "preview_urls": false,
   "triggers": { "crons": ["13 * * * *"] },
+  // Free on every plan, because it only writes to an address the account has confirmed: the secret WARN_TO.
+  "send_email": [{ "name": "EMAIL", "allowed_sender_addresses": ["wire@syntropex.tech"] }],
   "observability": { "enabled": true, "traces": { "enabled": true } }
 }

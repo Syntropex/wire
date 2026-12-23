@@ -59,6 +59,8 @@ const check = {
 };
 json('check', check);
 json('servers', { wire: 1, packages: registry.packages });
+// What the timer watches: when Wire last updated, and when each source last answered.
+json('status', { ...head, sources: status.sources });
 
 // The page's example is the real check run on a made-up project, so it can never claim what the
 // check would not say.

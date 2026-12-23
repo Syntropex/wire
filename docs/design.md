@@ -73,6 +73,14 @@ GitHub to run it at 13 minutes past every hour. It has no address and holds one 
 repository's actions. GitHub's schedule is left on as a second chance; two updates in an hour do no harm. If
 both stop, the page and the check say the news is out of date after 6 hours.
 
+The same timer writes to the owner when something stops (`timer/watch.mjs`), because GitHub cannot say that it
+did not run. Every hour it reads `/v1/status.json` from the live site and sends an email when the news is more
+than 6 hours old (then once a day), when one source has not answered for a day (then once a week), when the
+site cannot be read, when GitHub refuses the key, and when the key is about to run out. It keeps no record of
+what it sent: each warning is due at set ages of the problem, so it goes out once. The address is the secret
+`WARN_TO`, never in this repository. If the timer itself stops, nothing writes; the page and the check still
+say that the news is old.
+
 ## Approaches considered
 
 - **Static files from GitHub Actions (picked).** Static files are free and unlimited on Cloudflare.
