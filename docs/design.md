@@ -81,6 +81,17 @@ what it sent: each warning is due at set ages of the problem, so it goes out onc
 `WARN_TO`, never in this repository. If the timer itself stops, nothing writes; the page and the check still
 say that the news is old.
 
+## Counting visits
+
+Asked for by the owner on December 23, 2026, to see whether people come and from where. When a page opens, it
+sends one line to `/seen`: which of the two pages, the name of the site that linked here, and a `?ref=` tag if
+the link had one. A small Worker of its own (`visits/`, `wire-visits`) adds one to that day's total in the
+lab's existing count for its sites. No cookie, no address, no browser, no identifier, and the Worker keeps no
+log of requests. The check, the RSS and the data files are not counted.
+
+The count is kept apart on purpose: the pages stay plain files, so if the counter breaks or runs out of its
+free allowance, only the count is lost. It is the one thing about Wire that a database holds.
+
 ## Approaches considered
 
 - **Static files from GitHub Actions (picked).** Static files are free and unlimited on Cloudflare.

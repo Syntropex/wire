@@ -1,0 +1,13 @@
+// The visit counter. Put live by hand, only when it changes: npx wrangler deploy -c visits/wrangler.jsonc
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "wire-visits",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-22",
+  "workers_dev": false,
+  "preview_urls": false,
+  // One address only. Every other address on the site is a plain file and never reaches a Worker.
+  "routes": [{ "pattern": "wire.syntropex.tech/seen", "zone_name": "syntropex.tech" }],
+  // Its own errors are logged, never the requests, which carry a visitor's address and browser.
+  "observability": { "enabled": true, "logs": { "enabled": true, "invocation_logs": false }, "traces": { "enabled": false } }
+}
