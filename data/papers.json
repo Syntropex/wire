@@ -30,7 +30,7 @@
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 96,
+  "votes": 97,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -58,7 +58,7 @@
  {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 79,
+  "votes": 80,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
  },
@@ -212,7 +212,7 @@
  {
   "id": "2612.37744",
   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 33,
+  "votes": 35,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37744"
  },
@@ -224,18 +224,18 @@
   "url": "https://arxiv.org/abs/2612.36998"
  },
  {
+  "id": "2612.35410",
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+  "votes": 33,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35410"
+ },
+ {
   "id": "2612.31262",
   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
   "votes": 32,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31262"
- },
- {
-  "id": "2612.35410",
-  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 32,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35410"
  },
  {
   "id": "2612.29130",

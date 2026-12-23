@@ -38,5 +38,47 @@
   ],
   "people": 16,
   "last": "2026-12-23T10:35:04.946Z"
+ },
+ {
+  "id": "milvus-security-2026-12-22",
+  "slug": "milvus",
+  "kind": "security",
+  "state": "confirmed",
+  "first": "2026-12-22T09:24:07.446Z",
+  "links": [
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:n6f3j47vjucu5ijwdmow7n2w/post/3n5aq6locu22t",
+    "weight": 8
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:4yqgtnam2yrzcnnnf3kayg4c/post/3n5araxx6c72g",
+    "weight": 1
+   },
+   {
+    "place": "Mastodon",
+    "url": "https://infosec.exchange/@noctis/117835819218441374",
+    "weight": 1
+   },
+   {
+    "place": "Mastodon",
+    "url": "https://infosec.exchange/@cloud/117833373231586490",
+    "weight": 1
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:xevyatcnwhujcd5rpjj4qjo3/post/3n5dk4nuz6oc2",
+    "weight": 0
+   }
+  ],
+  "places": [
+   "Bluesky",
+   "Mastodon"
+  ],
+  "people": 10,
+  "last": "2026-12-23T13:18:29.000Z",
+  "closed": "2026-12-23T14:14:17.475Z",
+  "proof": "https://osv.dev/vulnerability/MAL-2026-22228"
  }
 ]
