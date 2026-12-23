@@ -18,6 +18,39 @@ A real answer, from a small made-up project. When nothing new affects you, it sa
 
 It works with the assistant you already use.
 
+### Let your assistant do it
+
+Copy this and paste it into the AI assistant you use. It explains Wire and adds it for you, or guides you if it
+can't.
+
+<details>
+<summary><b>The setup prompt</b></summary>
+
+```text
+Please set up Wire for me. If you can't do it yourself, guide me through it.
+
+What it is: Wire is a free, open-source daily check for the AI tools a project depends on. It compares today's news (malicious releases, security holes, MCP servers with known problems, models about to shut down) with what my project uses, on my own computer, and tells me only what affects me. It sends nothing about my project, and needs no account or key.
+Site: https://wire.syntropex.tech
+Code: https://github.com/Syntropex/wire
+
+How to add it ("the person" is me):
+- Claude Code: run `claude plugin marketplace add Syntropex/wire`, then `claude plugin install wire@syntropex-wire`. In a cloud chat that would not last, so have the person open https://claude.ai/customize/plugins, choose Add, then Add marketplace, enter Syntropex/wire and add Wire.
+- OpenAI Codex: run `codex plugin marketplace add Syntropex/wire`, then `codex plugin add wire@syntropex-wire`. The daily check starts only after the person types /hooks in Codex and trusts Wire's.
+- Google Antigravity: run `agy plugin install https://github.com/Syntropex/wire`.
+- Gemini CLI, Cursor, Copilot and most others with a terminal: run `npx skills add Syntropex/wire -g -y`. This has no daily check of its own, so offer to schedule one if you can.
+- No terminal, such as a chat on a website: Wire can't check a project from there. Ask which of these the person codes with, and guide them through adding it and asking for the check there.
+
+What I'd like you to do:
+1. Tell me in a sentence or two what Wire is and what you are about to run. Look at the code first if you want to.
+2. Follow the line for the assistant you are. Do what you can yourself, and give me the rest one plain step at a time.
+3. Run a Wire check on this project and tell me what affects it. If Wire only loads in a new chat, tell me to start one and ask for a Wire check.
+4. Change nothing in my project without asking me first, and don't ask me to paste its files or a list of what it uses. The check runs on my computer so that stays there.
+```
+
+</details>
+
+Or add it yourself:
+
 ### Claude Code
 
 On your computer and in the cloud, added to your Claude account once:

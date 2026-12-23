@@ -1,6 +1,7 @@
 // The two pages, as plain HTML. Every value that came from outside goes through `h`.
 import { longDay } from './items.mjs';
 import { sentence } from '../plugin/skills/check/check.mjs';
+import { ADD, PROMPT } from './setup.mjs';
 
 const h = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (url) => { if (!/^https:\/\//.test(url)) throw new Error(`not a web address: ${url}`); return h(url); };
@@ -91,20 +92,25 @@ export function home({ all, status, missing, example, tools, servers, site }) {
 <div class="proof"><img src="/brand/hero.svg" alt="" width="540" height="216">${answer(example[0])}<p class="note">A real answer, from a made-up project. Most days it says nothing.</p></div></section>
 <section class="add" id="add" aria-labelledby="add-title"><div class="head"><div><h2 id="add-title">Add it once</h2><p>Free. Nothing to sign up for, and no key.</p></div></div>
 <div class="ways">
-<details name="agent" open><summary><h3>Claude Code</h3></summary><div>
+<div class="ask"><h3>Let your assistant do it</h3>
+<p>Copy this prompt and paste it into the AI assistant you use. It explains Wire and adds it for you, or guides you if it can’t.</p>
+<button type="button" class="btn silver" data-copy-from="setup">Copy the setup prompt</button>
+<details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details></div>
+<h3 class="self">Or add it yourself</h3>
+<details name="agent"><summary><h4>Claude Code</h4></summary><div>
 <ol class="steps"><li><p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace.</p></li>
 <li><p>Enter this:</p>${copy('Syntropex/wire', 'the marketplace')}</li>
 <li><p>Add Wire, then start a new chat.</p></li></ol>
 <p>It checks once a day when you open a project, and in each new cloud chat. Run <code>/wire:check</code> any time.</p>
 <p>To add it on one computer only, run these in Claude Code there:</p>${copy('/plugin marketplace add Syntropex/wire', 'the first command')}${copy('/plugin install wire@syntropex-wire', 'the second command')}</div></details>
-<details name="agent"><summary><h3>OpenAI Codex</h3></summary><div>
-<ol class="steps"><li><p>Run these in your terminal:</p>${copy('codex plugin marketplace add Syntropex/wire', 'the first Codex command')}${copy('codex plugin add wire@syntropex-wire', 'the second Codex command')}</li>
+<details name="agent"><summary><h4>OpenAI Codex</h4></summary><div>
+<ol class="steps"><li><p>Run these in your terminal:</p>${copy(ADD.codex[0], 'the first Codex command')}${copy(ADD.codex[1], 'the second Codex command')}</li>
 <li><p>For the daily check, type <code>/hooks</code> in Codex and trust Wire’s.</p></li></ol>
 <p>Ask for a Wire check any time. If Codex asks to let it go online, that is to fetch Wire’s public list.</p></div></details>
-<details name="agent"><summary><h3>Google Antigravity</h3></summary><div>
-<p>Run this in your terminal:</p>${copy('agy plugin install https://github.com/Syntropex/wire', 'the Antigravity command')}
+<details name="agent"><summary><h4>Google Antigravity</h4></summary><div>
+<p>Run this in your terminal:</p>${copy(ADD.antigravity[0], 'the Antigravity command')}
 <p>Then ask for a Wire check any time. It is also set to check once a day, when you start a chat.</p></div></details>
-<details name="agent"><summary><h3>Gemini CLI, Cursor, Copilot and others</h3></summary><div>
+<details name="agent"><summary><h4>Gemini CLI, Cursor, Copilot and others</h4></summary><div>
 <p>Run this in your terminal, then ask for a Wire check:</p>${copy('npx skills add Syntropex/wire', 'the command for other agents')}
 <p>That installer is made by Vercel, and counts installs.</p>
 <p>For a daily check, give this to your agent’s scheduled tasks:</p>${copy(ASK, 'the request')}</div></details>
