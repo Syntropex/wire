@@ -36,7 +36,7 @@ ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" 
 ${body}
 </main>
 <footer><a class="made" href="https://syntropex.tech/">Made by <img src="/brand/lockup-dark.svg" alt="Syntropex" width="94" height="24"></a>
-<p>Wire gathers facts from the sources it links to and can miss things. It does not replace a security review.</p></footer>
+<p>Wire gathers facts from the sources it links to and can miss things. It does not replace a security review. This page counts visits, without cookies and without keeping anything about you.</p></footer>
 </body>
 </html>
 `;
