@@ -30,7 +30,7 @@
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 99,
+  "votes": 100,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -72,7 +72,7 @@
  {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-  "votes": 74,
+  "votes": 75,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
  },
@@ -114,7 +114,7 @@
  {
   "id": "2612.30173",
   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 53,
+  "votes": 54,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.30173"
  },
@@ -196,6 +196,13 @@
   "url": "https://arxiv.org/abs/2612.29491"
  },
  {
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "votes": 36,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37744"
+ },
+ {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
   "votes": 35,
@@ -210,13 +217,6 @@
   "url": "https://arxiv.org/abs/2612.35428"
  },
  {
-  "id": "2612.37744",
-  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 35,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37744"
- },
- {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
   "votes": 35,
@@ -226,7 +226,7 @@
  {
   "id": "2612.35410",
   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 33,
+  "votes": 34,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35410"
  },
@@ -240,7 +240,7 @@
  {
   "id": "2612.37602",
   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-  "votes": 27,
+  "votes": 28,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37602"
  },
