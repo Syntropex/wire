@@ -4,6 +4,7 @@ import { items, talk } from './items.mjs';
 import { home, unconfirmed } from './pages.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
 import { packageUrl } from './sources/talk.mjs';
+import { STEPS } from './setup.mjs';
 
 export const SITE = 'https://wire.syntropex.tech';
 const DIR = process.env.WIRE_DATA ?? 'data', OUT = process.env.WIRE_OUT ?? 'dist';
@@ -81,6 +82,10 @@ put('llms.txt', `# Wire
 > What changed in AI tools, and whether it affects a project. Facts from official sources, gathered every hour. Made by Syntropex. No key, no account.
 
 If you were asked to check a project: read ${SITE}/v1/check.json and compare it, on the person's own computer, with the versions in the project's lock files, the packages its MCP settings run, and the model names in its code. Report only exact matches, say what you could not tell, and never send anyone a list of what the project uses. Tell the person; change nothing unless they ask. The script that does this is at https://github.com/Syntropex/wire (plugin/skills/check).
+
+If a person asked you to set Wire up: tell them what you are about to run, do the line for the assistant you are, and guide them through what you cannot do yourself. Then run a Wire check on their project, or tell them to ask for one in a new chat.
+
+${STEPS}
 
 Every file has "updated" and "staleAfterHours". If it is older than that, say the feed is out of date rather than that all is well.
 

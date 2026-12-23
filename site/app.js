@@ -1,12 +1,14 @@
 // Three small things: the copy buttons, saying so when this page is out of date, and counting the visit.
 for (const note of document.querySelectorAll('.stale[data-updated]')) note.hidden = Date.now() - Date.parse(note.dataset.updated) < 6 * 3600e3;
-for (const button of document.querySelectorAll('[data-copy]')) {
+for (const button of document.querySelectorAll('[data-copy], [data-copy-from]')) {
+  const label = button.textContent, from = document.getElementById(button.dataset.copyFrom);
   button.addEventListener('click', async () => {
-    try { await navigator.clipboard.writeText(button.dataset.copy); button.textContent = 'Copied'; } catch {
-      getSelection().selectAllChildren(button.previousElementSibling);
+    try { await navigator.clipboard.writeText(from?.textContent ?? button.dataset.copy); button.textContent = from ? 'Copied. Now paste it.' : 'Copied'; } catch {
+      from?.closest('details').setAttribute('open', '');
+      getSelection().selectAllChildren(from ?? button.previousElementSibling);
       button.textContent = 'Selected';
     }
-    setTimeout(() => { button.textContent = 'Copy'; }, 1600);
+    setTimeout(() => { button.textContent = label; }, from ? 4000 : 1600);
   });
 }
 

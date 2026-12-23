@@ -65,6 +65,14 @@ each tool reads it as it is, so there is nothing to keep in step.
   standard input and answers in the shape it was asked in. With several folders open it looks at the first.
 - **Everything else** takes the skill alone, through `npx skills`, which has no daily check.
 
+## The setup prompt
+
+Asked for by the owner on December 23, 2026. The page and the README lead with one prompt to paste into any
+assistant: what Wire is, how to add it to each assistant, and to guide the person where it cannot. It carries
+the steps itself, so it works in an assistant that cannot open the site. It asks the assistant to say what it
+will run first and to change nothing in the project unasked. `src/setup.mjs` holds it for the page, the README
+and `llms.txt`.
+
 ## What starts the update
 
 GitHub's own schedule never fired in the first hours, on two different times, though the same update ran

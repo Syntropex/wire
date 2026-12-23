@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { home, left } from '../src/pages.mjs';
+import { ADD, PROMPT } from '../src/setup.mjs';
 
 test('the countdown', () => {
   const now = Date.parse('2026-12-21T23:59:00Z');
@@ -35,4 +36,13 @@ test('every picture and file the README points to is there', () => {
   assert.ok(local.length > 6);
   for (const file of local) assert.ok(fs.existsSync(new URL(file, root)), file);
   assert.doesNotMatch(readme, /<img(?![^>]*alt="[^"]+")/);
+});
+
+test('the setup prompt is whole on the page and in the README, and names every way to add Wire', () => {
+  const plain = page([]).match(/<pre id="setup"[^>]*>([^]*?)<\/pre>/)[1].replace(/&#(\d+);/g, (_, n) => String.fromCharCode(n));
+  assert.equal(plain, PROMPT);
+  assert.ok(fs.readFileSync(new URL('../README.md', import.meta.url), 'utf8').includes(`\n${PROMPT}\n`));
+  for (const command of Object.values(ADD).flat()) assert.ok(PROMPT.includes(`\`${command}\``), command);
+  assert.match(PROMPT, /Change nothing in my project without asking/);
+  assert.match(PROMPT, /don't ask me to paste its files/);
 });

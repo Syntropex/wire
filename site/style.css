@@ -49,10 +49,19 @@ h3 { font-weight: 560; font-size: 16px; line-height: 1.4; }
 
 .where { margin-top: 6px; font: 400 12.5px/1.5 var(--kit-mono); color: var(--kit-quiet); overflow-wrap: anywhere; }
 
+.ask { padding: 22px 24px 8px; border: 1px solid var(--kit-line-strong); border-radius: var(--kit-r-l); background: var(--kit-panel); }
+.ask > h3 { font-size: 18px; font-weight: 600; }
+.ask > p { max-width: 36em; }
+.ask .btn { min-width: 214px; margin-top: 16px; }
+.ways .ask details, .ways .ask details:last-child { margin-top: 8px; border: 0; }
+.ways .ask summary { width: fit-content; padding-block: 12px; font-size: 15px; color: var(--kit-soft); }
+.ask pre { max-height: 320px; margin-bottom: 16px; padding: 14px; overflow: auto; border: 1px solid var(--kit-line); border-radius: var(--kit-r); background: var(--kit-stage); font: 400 14px/1.55 var(--kit-sans); color: var(--kit-soft); white-space: pre-wrap; overflow-wrap: anywhere; }
+.self { margin: 32px 0 12px; }
 .ways details { border-top: 1px solid var(--kit-line-soft); }
 .ways details:last-child { border-bottom: 1px solid var(--kit-line-soft); }
-.ways summary h3 { display: inline; }
-.ways summary:hover h3 { color: var(--kit-bright); }
+h4 { margin: 0; font-weight: 560; font-size: 16px; line-height: 1.4; }
+.ways summary h4 { display: inline; }
+.ways summary:hover h4 { color: var(--kit-bright); }
 .ways details > div { max-width: 620px; padding: 0 0 24px 18px; }
 .ways p { margin-top: 4px; font-size: 15px; color: var(--kit-soft); }
 .ways .copy + p { margin-top: 16px; }
@@ -116,5 +125,7 @@ footer p { max-width: 36em; }
 @media (max-width: 800px) {
   .ways summary { padding-block: 14px; }
   .ways details > div { padding-left: 0; }
+  .ask { padding: 18px 16px 4px; }
+  .ask .btn { width: 100%; }
 }
 @media (max-width: 360px) { .copy .whole { white-space: normal; } }
