@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 181,
+  "votes": 185,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -16,7 +16,7 @@
  {
   "id": "2612.12272",
   "title": "Demystifying Thinking With Images",
-  "votes": 151,
+  "votes": 152,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.12272"
  },
@@ -121,7 +121,7 @@
  {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 46,
+  "votes": 47,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34550"
  },
@@ -131,6 +131,13 @@
   "votes": 44,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29005"
+ },
+ {
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "votes": 44,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35593"
  },
  {
   "id": "2612.34577",
@@ -182,16 +189,9 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
-  "id": "2612.35593",
-  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 31,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35593"
- },
- {
   "id": "2612.35428",
   "title": "Intellect-4",
-  "votes": 29,
+  "votes": 30,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35428"
  },
