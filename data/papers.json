@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 198,
+  "votes": 200,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -30,7 +30,7 @@
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 94,
+  "votes": 96,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -44,7 +44,7 @@
  {
   "id": "2612.36899",
   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 87,
+  "votes": 90,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36899"
  },
@@ -54,6 +54,13 @@
   "votes": 85,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
+ },
+ {
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "votes": 79,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35593"
  },
  {
   "id": "2612.10994",
@@ -68,13 +75,6 @@
   "votes": 74,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
- },
- {
-  "id": "2612.35593",
-  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 72,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35593"
  },
  {
   "id": "2612.29160",
@@ -112,18 +112,25 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.34550",
+  "title": "Ichnia: From General to Medical Deep Research",
+  "votes": 52,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34550"
+ },
+ {
+  "id": "2612.30173",
+  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "votes": 52,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30173"
+ },
+ {
   "id": "2612.27404",
   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
   "votes": 51,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.27404"
- },
- {
-  "id": "2612.34550",
-  "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 51,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.29408",
@@ -145,13 +152,6 @@
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.30173",
-  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 45,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.30173"
  },
  {
   "id": "2612.29005",
@@ -210,6 +210,20 @@
   "url": "https://arxiv.org/abs/2612.35428"
  },
  {
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "votes": 33,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37744"
+ },
+ {
+  "id": "2612.36998",
+  "title": "Looping Can Improve LLM Self-Assessment",
+  "votes": 33,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36998"
+ },
+ {
   "id": "2612.31262",
   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
   "votes": 32,
@@ -217,23 +231,9 @@
   "url": "https://arxiv.org/abs/2612.31262"
  },
  {
-  "id": "2612.37744",
-  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 31,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37744"
- },
- {
-  "id": "2612.36998",
-  "title": "Looping Can Improve LLM Self-Assessment",
-  "votes": 30,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36998"
- },
- {
   "id": "2612.35410",
   "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 26,
+  "votes": 32,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35410"
  },
@@ -250,6 +250,13 @@
   "votes": 25,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33998"
+ },
+ {
+  "id": "2612.36271",
+  "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+  "votes": 25,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36271"
  },
  {
   "id": "2612.25872",
@@ -271,12 +278,5 @@
   "votes": 22,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28590"
- },
- {
-  "id": "2612.29037",
-  "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-  "votes": 22,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29037"
  }
 ]
