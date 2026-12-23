@@ -1,1 +1,42 @@
-[]
+[
+ {
+  "id": "gemini-cli-security-2026-12-21",
+  "slug": "gemini-cli",
+  "kind": "security",
+  "state": "open",
+  "first": "2026-12-21T10:19:46.545Z",
+  "links": [
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:75tia22pokafff6dqzunqf3g/post/3n5be564vpar2",
+    "weight": 1
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:pcievrygrnjjg5ni7mjfgctb/post/3n5764x6svs22",
+    "weight": 1
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:q5m4pspc6zmqru6b4dpg65yv/post/3n575zzfc642y",
+    "weight": 1
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:5a6hynih522u5huf5oa4tofw/post/3n56nmxgmhx2g",
+    "weight": 1
+   },
+   {
+    "place": "Bluesky",
+    "url": "https://bsky.app/profile/did:plc:p464uedvuxtzckhrm4pfwxa5/post/3n56nbsmugj26",
+    "weight": 1
+   }
+  ],
+  "places": [
+   "Bluesky",
+   "Mastodon"
+  ],
+  "people": 14,
+  "last": "2026-12-23T07:06:10.000Z"
+ }
+]
