@@ -28,18 +28,18 @@
   "url": "https://arxiv.org/abs/2612.23279"
  },
  {
+  "id": "2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "votes": 91,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33656"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.33656",
-  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 87,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.33656"
  },
  {
   "id": "2612.31363",
@@ -51,7 +51,7 @@
  {
   "id": "2612.36899",
   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 79,
+  "votes": 85,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36899"
  },
@@ -63,6 +63,13 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
+  "id": "2612.35514",
+  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+  "votes": 74,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35514"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
@@ -70,16 +77,9 @@
   "url": "https://arxiv.org/abs/2612.29160"
  },
  {
-  "id": "2612.35514",
-  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-  "votes": 65,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35514"
- },
- {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 64,
+  "votes": 65,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
  },
@@ -119,18 +119,18 @@
   "url": "https://arxiv.org/abs/2612.27404"
  },
  {
+  "id": "2612.34550",
+  "title": "Ichnia: From General to Medical Deep Research",
+  "votes": 51,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34550"
+ },
+ {
   "id": "2612.29408",
   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
   "votes": 50,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29408"
- },
- {
-  "id": "2612.34550",
-  "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 50,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.29072",
@@ -168,6 +168,13 @@
   "url": "https://arxiv.org/abs/2612.35234"
  },
  {
+  "id": "2612.30173",
+  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "votes": 41,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30173"
+ },
+ {
   "id": "2612.34071",
   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
   "votes": 39,
@@ -180,13 +187,6 @@
   "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
- },
- {
-  "id": "2612.30173",
-  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 36,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.30173"
  },
  {
   "id": "2612.29342",
@@ -205,7 +205,7 @@
  {
   "id": "2612.35428",
   "title": "Intellect-4",
-  "votes": 33,
+  "votes": 34,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35428"
  },
@@ -219,9 +219,16 @@
  {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
-  "votes": 27,
+  "votes": 29,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36998"
+ },
+ {
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "votes": 28,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37744"
  },
  {
   "id": "2612.29130",
@@ -231,11 +238,18 @@
   "url": "https://arxiv.org/abs/2612.29130"
  },
  {
-  "id": "2612.37744",
-  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "id": "2612.35410",
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
   "votes": 25,
   "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37744"
+  "url": "https://arxiv.org/abs/2612.35410"
+ },
+ {
+  "id": "2612.33998",
+  "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+  "votes": 25,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33998"
  },
  {
   "id": "2612.25872",
@@ -243,20 +257,6 @@
   "votes": 24,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25872"
- },
- {
-  "id": "2612.35410",
-  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 24,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35410"
- },
- {
-  "id": "2612.33998",
-  "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-  "votes": 24,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.33998"
  },
  {
   "id": "2612.30758",
