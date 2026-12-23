@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 187,
+  "votes": 190,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -37,14 +37,14 @@
  {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-  "votes": 84,
+  "votes": 85,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 78,
+  "votes": 80,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -91,6 +91,13 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "votes": 53,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35593"
+ },
+ {
   "id": "2612.27404",
   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
   "votes": 51,
@@ -112,11 +119,11 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
-  "id": "2612.35593",
-  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 48,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35593"
+  "id": "2612.34550",
+  "title": "Ichnia: From General to Medical Deep Research",
+  "votes": 49,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.28863",
@@ -124,13 +131,6 @@
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.34550",
-  "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 47,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34550"
  },
  {
   "id": "2612.29005",
@@ -142,7 +142,7 @@
  {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-  "votes": 42,
+  "votes": 43,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
  },
@@ -156,7 +156,7 @@
  {
   "id": "2612.34071",
   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-  "votes": 37,
+  "votes": 39,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34071"
  },
@@ -170,9 +170,23 @@
  {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-  "votes": 33,
+  "votes": 34,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29342"
+ },
+ {
+  "id": "2612.31362",
+  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "votes": 34,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31362"
+ },
+ {
+  "id": "2612.35514",
+  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+  "votes": 34,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35514"
  },
  {
   "id": "2612.31262",
@@ -182,25 +196,11 @@
   "url": "https://arxiv.org/abs/2612.31262"
  },
  {
-  "id": "2612.31362",
-  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-  "votes": 32,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31362"
- },
- {
   "id": "2612.35428",
   "title": "Intellect-4",
   "votes": 31,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35428"
- },
- {
-  "id": "2612.35514",
-  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-  "votes": 27,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35514"
  },
  {
   "id": "2612.29130",
