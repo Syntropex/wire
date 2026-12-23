@@ -35,18 +35,18 @@
   "url": "https://arxiv.org/abs/2612.33656"
  },
  {
+  "id": "2612.36899",
+  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+  "votes": 92,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36899"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.36899",
-  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 90,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36899"
  },
  {
   "id": "2612.31363",
@@ -112,18 +112,18 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.30173",
+  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "votes": 53,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30173"
+ },
+ {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
   "votes": 52,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34550"
- },
- {
-  "id": "2612.30173",
-  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 52,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.30173"
  },
  {
   "id": "2612.27404",
@@ -154,18 +154,18 @@
   "url": "https://arxiv.org/abs/2612.28863"
  },
  {
+  "id": "2612.34577",
+  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+  "votes": 45,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34577"
+ },
+ {
   "id": "2612.29005",
   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
   "votes": 44,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29005"
- },
- {
-  "id": "2612.34577",
-  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-  "votes": 44,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34577"
  },
  {
   "id": "2612.35234",
@@ -219,7 +219,7 @@
  {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
-  "votes": 33,
+  "votes": 34,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36998"
  },
@@ -236,6 +236,13 @@
   "votes": 32,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31262"
+ },
+ {
+  "id": "2612.37602",
+  "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+  "votes": 26,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37602"
  },
  {
   "id": "2612.29130",
@@ -271,12 +278,5 @@
   "votes": 23,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.30758"
- },
- {
-  "id": "2612.28590",
-  "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-  "votes": 22,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.28590"
  }
 ]
