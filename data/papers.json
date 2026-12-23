@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 197,
+  "votes": 198,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -42,18 +42,18 @@
   "url": "https://arxiv.org/abs/2612.28817"
  },
  {
+  "id": "2612.36899",
+  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+  "votes": 86,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36899"
+ },
+ {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
   "votes": 85,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
- },
- {
-  "id": "2612.36899",
-  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 85,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36899"
  },
  {
   "id": "2612.10994",
@@ -79,7 +79,7 @@
  {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 65,
+  "votes": 67,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
  },
@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.34577"
  },
  {
+  "id": "2612.30173",
+  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "votes": 44,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30173"
+ },
+ {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
   "votes": 43,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35234"
- },
- {
-  "id": "2612.30173",
-  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 41,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.30173"
  },
  {
   "id": "2612.34071",
@@ -205,7 +205,7 @@
  {
   "id": "2612.35428",
   "title": "Intellect-4",
-  "votes": 34,
+  "votes": 35,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35428"
  },
@@ -217,18 +217,25 @@
   "url": "https://arxiv.org/abs/2612.31262"
  },
  {
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "votes": 31,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37744"
+ },
+ {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
-  "votes": 29,
+  "votes": 30,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36998"
  },
  {
-  "id": "2612.37744",
-  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 28,
+  "id": "2612.35410",
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+  "votes": 26,
   "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37744"
+  "url": "https://arxiv.org/abs/2612.35410"
  },
  {
   "id": "2612.29130",
@@ -236,13 +243,6 @@
   "votes": 25,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29130"
- },
- {
-  "id": "2612.35410",
-  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 25,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35410"
  },
  {
   "id": "2612.33998",
