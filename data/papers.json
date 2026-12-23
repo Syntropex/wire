@@ -2,7 +2,7 @@
  {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-  "votes": 193,
+  "votes": 197,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
  },
@@ -35,18 +35,18 @@
   "url": "https://arxiv.org/abs/2612.28817"
  },
  {
+  "id": "2612.33656",
+  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+  "votes": 86,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33656"
+ },
+ {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
   "votes": 85,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
- },
- {
-  "id": "2612.33656",
-  "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 82,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.33656"
  },
  {
   "id": "2612.10994",
@@ -63,11 +63,25 @@
   "url": "https://arxiv.org/abs/2612.29160"
  },
  {
+  "id": "2612.36899",
+  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+  "votes": 71,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36899"
+ },
+ {
   "id": "2612.19990",
   "title": "Can Video Generation Models Really Learn to Reason?",
   "votes": 63,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.19990"
+ },
+ {
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "votes": 62,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35593"
  },
  {
   "id": "2612.29238",
@@ -84,18 +98,18 @@
   "url": "https://arxiv.org/abs/2612.29132"
  },
  {
-  "id": "2612.35593",
-  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 58,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35593"
- },
- {
   "id": "2612.25628",
   "title": "FEAL: The First Exam for Agentic Laboratories",
   "votes": 55,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25628"
+ },
+ {
+  "id": "2612.35514",
+  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+  "votes": 53,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35514"
  },
  {
   "id": "2612.27404",
@@ -112,6 +126,13 @@
   "url": "https://arxiv.org/abs/2612.29408"
  },
  {
+  "id": "2612.34550",
+  "title": "Ichnia: From General to Medical Deep Research",
+  "votes": 50,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34550"
+ },
+ {
   "id": "2612.29072",
   "title": "PEAR-Go: Learning to Use Robots Efficiently",
   "votes": 49,
@@ -119,25 +140,11 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
-  "id": "2612.34550",
-  "title": "Ichnia: From General to Medical Deep Research",
-  "votes": 49,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34550"
- },
- {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.36899",
-  "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 46,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36899"
  },
  {
   "id": "2612.29005",
@@ -156,16 +163,9 @@
  {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
-  "votes": 41,
+  "votes": 43,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35234"
- },
- {
-  "id": "2612.35514",
-  "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-  "votes": 40,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35514"
  },
  {
   "id": "2612.34071",
@@ -205,7 +205,7 @@
  {
   "id": "2612.35428",
   "title": "Intellect-4",
-  "votes": 31,
+  "votes": 32,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35428"
  },
@@ -222,6 +222,34 @@
   "votes": 24,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25872"
+ },
+ {
+  "id": "2612.36998",
+  "title": "Looping Can Improve LLM Self-Assessment",
+  "votes": 24,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36998"
+ },
+ {
+  "id": "2612.35410",
+  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
+  "votes": 24,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35410"
+ },
+ {
+  "id": "2612.30173",
+  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
+  "votes": 24,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.30173"
+ },
+ {
+  "id": "2612.33998",
+  "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+  "votes": 24,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.33998"
  },
  {
   "id": "2612.30758",
@@ -245,38 +273,10 @@
   "url": "https://arxiv.org/abs/2612.29037"
  },
  {
-  "id": "2612.36998",
-  "title": "Looping Can Improve LLM Self-Assessment",
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
   "votes": 22,
   "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36998"
- },
- {
-  "id": "2612.28879",
-  "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-  "votes": 21,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.28879"
- },
- {
-  "id": "2612.26210",
-  "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-  "votes": 21,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.26210"
- },
- {
-  "id": "2612.25928",
-  "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-  "votes": 21,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.25928"
- },
- {
-  "id": "2612.22854",
-  "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-  "votes": 21,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.22854"
+  "url": "https://arxiv.org/abs/2612.37744"
  }
 ]
