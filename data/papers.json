@@ -21,18 +21,18 @@
   "url": "https://arxiv.org/abs/2612.12272"
  },
  {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 142,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
+ },
+ {
   "id": "2612.23279",
   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
   "votes": 137,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.23279"
- },
- {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 131,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.33656",
@@ -49,18 +49,18 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.35593",
+  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+  "votes": 91,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35593"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.35593",
-  "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 90,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35593"
  },
  {
   "id": "2612.31363",
@@ -72,7 +72,7 @@
  {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 83,
+  "votes": 82,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
  },
@@ -82,6 +82,13 @@
   "votes": 79,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
+ },
+ {
+  "id": "2612.39766",
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "votes": 79,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39766"
  },
  {
   "id": "2612.10994",
@@ -121,7 +128,7 @@
  {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 60,
+  "votes": 61,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
  },
@@ -133,18 +140,18 @@
   "url": "https://arxiv.org/abs/2612.29132"
  },
  {
+  "id": "2612.35112",
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "votes": 57,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35112"
+ },
+ {
   "id": "2612.30173",
   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
   "votes": 56,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.30173"
- },
- {
-  "id": "2612.35112",
-  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-  "votes": 56,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35112"
  },
  {
   "id": "2612.25628",
@@ -264,13 +271,6 @@
   "votes": 35,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29342"
- },
- {
-  "id": "2612.39766",
-  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 33,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39766"
  },
  {
   "id": "2612.31262",
