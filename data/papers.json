@@ -30,7 +30,7 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 122,
+  "votes": 128,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -70,6 +70,13 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.37079",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "votes": 81,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37079"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 79,
@@ -82,13 +89,6 @@
   "votes": 77,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
- },
- {
-  "id": "2612.37079",
-  "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 74,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.29160",
@@ -119,6 +119,13 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.32044",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "votes": 60,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32044"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
@@ -138,13 +145,6 @@
   "votes": 55,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25628"
- },
- {
-  "id": "2612.32044",
-  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 54,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.34550",
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.28863"
  },
  {
+  "id": "2612.35112",
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "votes": 47,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35112"
+ },
+ {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
   "votes": 46,
@@ -222,13 +229,6 @@
   "votes": 40,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34071"
- },
- {
-  "id": "2612.35112",
-  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-  "votes": 39,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35112"
  },
  {
   "id": "2612.36998",
