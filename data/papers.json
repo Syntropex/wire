@@ -28,6 +28,13 @@
   "url": "https://arxiv.org/abs/2612.23279"
  },
  {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 106,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
+ },
+ {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
   "votes": 101,
@@ -37,7 +44,7 @@
  {
   "id": "2612.36899",
   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-  "votes": 97,
+  "votes": 98,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36899"
  },
@@ -51,7 +58,7 @@
  {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 88,
+  "votes": 90,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
  },
@@ -63,16 +70,9 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 85,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
- },
- {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-  "votes": 78,
+  "votes": 79,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
  },
@@ -89,6 +89,13 @@
   "votes": 71,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
+ },
+ {
+  "id": "2612.37079",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "votes": 65,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.19990",
@@ -147,6 +154,13 @@
   "url": "https://arxiv.org/abs/2612.27404"
  },
  {
+  "id": "2612.39625",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "votes": 51,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39625"
+ },
+ {
   "id": "2612.29408",
   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
   "votes": 50,
@@ -166,13 +180,6 @@
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.39625",
-  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 47,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39625"
  },
  {
   "id": "2612.34577",
@@ -198,9 +205,16 @@
  {
   "id": "2612.37744",
   "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 41,
+  "votes": 42,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37744"
+ },
+ {
+  "id": "2612.32044",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "votes": 42,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.34071",
@@ -210,11 +224,11 @@
   "url": "https://arxiv.org/abs/2612.34071"
  },
  {
-  "id": "2612.32044",
-  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "id": "2612.35112",
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
   "votes": 39,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32044"
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35112"
  },
  {
   "id": "2612.36998",
@@ -245,25 +259,11 @@
   "url": "https://arxiv.org/abs/2612.35410"
  },
  {
-  "id": "2612.35112",
-  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-  "votes": 36,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35112"
- },
- {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
   "votes": 35,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29342"
- },
- {
-  "id": "2612.37079",
-  "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 33,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.31262",
@@ -273,10 +273,10 @@
   "url": "https://arxiv.org/abs/2612.31262"
  },
  {
-  "id": "2612.37602",
-  "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-  "votes": 30,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37602"
+  "id": "2612.37032",
+  "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+  "votes": 31,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37032"
  }
 ]
