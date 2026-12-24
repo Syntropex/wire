@@ -29,6 +29,8 @@ servers set up there, were not checked.
   comes before everything.
 - What it could not tell (a version that is not written down, a server Wire does not follow, a feed
   that is out of date). Never turn "could not tell" into "you are fine".
+- Models named only in tests, docs or examples, or only in long lists of models, are summed up in a line. Say it
+  that briefly too. If they ask where, run it again with `--all`.
 - If nothing affects them, say so in one line and stop.
 
 Change nothing unless they ask. If they ask for a fix, update only what was named, to the version

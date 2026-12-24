@@ -14,6 +14,9 @@ const LOCKS = /(^|[-.])lock(\.|$)|^package-lock\.json$|^npm-shrinkwrap\.json$|^p
 const SHELL = /^(Dockerfile|Containerfile)([.-].+)?$|\.(Dockerfile|sh|bash)$|^\.gitlab-ci\.yml$/i;
 const WORKFLOW = /(^|\/)(\.github\/(workflows|actions)|\.circleci)\/.*\.ya?ml$/;
 const REQUIREMENTS = /(^|\/)requirements\/[^/]+\.(txt|in)$|(^|[/._-])requirements[^/]*\.(txt|in)$/i;
+// Files beside the app: its tests, documents and examples, and the forms people fill in on GitHub.
+const BESIDE = /(^|\/)(tests?|__tests__|testdata|fixtures?|specs?|e2e|docs?|examples?|samples?|ISSUE_TEMPLATE)\/|(^|\/)(test_[^/]*|conftest)\.py$|[._](test|spec)\.\w+$/i;
+export const beside = (file) => BESIDE.test(file.replace(/\\/g, '/'));
 const LIMIT = { files: 8000, depth: 8, code: 512 * 1024, lock: 40 * 1024 * 1024 };
 
 export function walk(root) {

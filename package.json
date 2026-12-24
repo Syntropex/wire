@@ -1,8 +1,13 @@
 {
   "name": "wire",
+  "version": "0.5.0",
   "private": true,
+  "description": "Does anything today affect your project? A daily check of the AI tools it depends on.",
+  "license": "MIT",
   "type": "module",
-  "engines": { "node": ">=20" },
+  "bin": { "wire": "plugin/skills/check/check.mjs" },
+  "files": ["plugin"],
+  "engines": { "node": ">=18" },
   "scripts": {
     "gather": "node src/gather.mjs",
     "build": "node src/build.mjs",

@@ -1,7 +1,7 @@
 // The two pages, as plain HTML. Every value that came from outside goes through `h`.
 import { longDay } from './items.mjs';
 import { sentence } from '../plugin/skills/check/check.mjs';
-import { ADD, PROMPT } from './setup.mjs';
+import { ADD, PROMPT, TRY } from './setup.mjs';
 
 const h = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const link = (url) => { if (!/^https:\/\//.test(url)) throw new Error(`not a web address: ${url}`); return h(url); };
@@ -96,6 +96,8 @@ export function home({ all, status, missing, example, tools, servers, site }) {
 <p>Copy this prompt and paste it into the AI assistant you use. It explains Wire and adds it for you, or guides you if it can’t.</p>
 <button type="button" class="btn silver" data-copy-from="setup">Copy the setup prompt</button>
 <details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details></div>
+<h3 class="self">Or try it once first</h3>
+<p class="once">Run this in your project’s folder. It adds nothing to your project, and needs Node 18 or later and Git.</p>${copy(TRY, 'the command to try it once')}
 <h3 class="self">Or add it yourself</h3>
 <details name="agent"><summary><h4>Claude Code</h4></summary><div>
 <ol class="steps"><li><p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace.</p></li>
@@ -119,6 +121,11 @@ ${section('security', 'Security', `Covers ${tools.filter((t) => t.npm.length + t
 ${section('shutdowns', 'Model shutdowns', 'Dates from OpenAI, Anthropic and Google, and tools their makers have dropped.', of('shutdowns'), 3)}
 ${section('releases', 'Releases', 'New versions of the covered tools, leaving out small fixes.', of('releases'), 6, true)}
 ${section('research', 'Research', 'The papers most people voted for on Hugging Face in the last two weeks.', of('research'), 3)}
+<section class="how" aria-labelledby="beside-title"><div class="head"><div><h2 id="beside-title">Already use Dependabot?</h2><p>Keep it. Dependabot, npm audit and OSV-Scanner check all your packages. Wire is for the AI parts of a project.</p></div></div>
+<ul class="facts"><li><h3>Models about to shut down</h3><p>The file and line that names one, the date it stops, and what its maker suggests instead.</p></li>
+<li><h3>MCP servers</h3><p>The ones in your assistant’s settings, and whether they have known problems or were abandoned.</p></li>
+<li><h3>AI tools outside your lock file</h3><p>Installed by a Dockerfile, a script, a notebook or a workflow.</p></li>
+<li><h3>What it leaves to them</h3><p>Every package that is not an AI tool, and opening the pull request that fixes one.</p></li></ul></section>
 <section class="how" aria-labelledby="how-title"><div class="head"><div><h2 id="how-title">Why you can trust it</h2></div>${art('trust')}</div>
 <ul class="facts"><li><h3>Official sources</h3><p>Every item links to its source: OSV, CISA, the model makers, npm and PyPI.</p></li>
 <li><h3>Nothing for your agent to obey</h3><p>Warnings are written from checked facts, never copied from a stranger’s text.</p></li>

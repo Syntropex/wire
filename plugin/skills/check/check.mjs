@@ -3,6 +3,7 @@
 // computer, and says so. Sends nothing about the project.
 //
 //   node check.mjs [folder]          the full answer
+//   node check.mjs --all [folder]    the same, with every place a model is named, tests and docs too
 //   node check.mjs --daily [folder]  at most once a day, and only what is new (the plugin's hook)
 //   node check.mjs --json [folder]   the same answer as data
 import fs from 'node:fs';
@@ -12,12 +13,14 @@ import { createHash } from 'node:crypto';
 import { execFile } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { affects, compare, normal } from './versions.mjs';
-import { inspect } from './project.mjs';
+import { beside, inspect } from './project.mjs';
 
 // The site, then a copy of the same files on GitHub: many cloud chats and offices only reach a short
 // list of sites, and GitHub is usually on it.
 export const FEEDS = ['https://wire.syntropex.tech/v1', 'https://raw.githubusercontent.com/Syntropex/wire/feed/v1'];
 const HOUR = 3_600_000;
+const LIST = 8;      // a file naming this many ending models lists models, more than it uses them
+const MOST = 15;     // models told one by one; the rest are named in one line
 const RANK = { critical: 0, high: 1, medium: 2, unrated: 3, low: 4 };
 
 // The feed is ours, but it is still text from the internet that an agent will read, so only fields
@@ -131,12 +134,20 @@ export function compareAll(feed, project, { servers = null, now = Date.now() } =
 
   const models = new Map(feed.models.map((m) => [m.id, m]));
   const used = new Map();
-  for (const u of project.models) if (models.has(u.id)) used.set(u.id, [...(used.get(u.id) ?? []), `${u.where}:${u.line}`]);
-  for (const [id, where] of used) {
-    const m = models.get(id), left = days(m.date, now);
-    found.push({ key: `model:${id}:${m.date}${left < 0 ? ':gone' : left <= 30 ? ':soon' : ''}`, type: 'model', level: left < 0 ? 1 : left <= 30 ? 1 : left <= 90 ? 2 : 4, id, provider: m.provider, date: m.date, left, replacements: m.replacements ?? [], where, url: m.url });
+  const inFile = new Map();
+  for (const u of project.models) if (models.has(u.id)) {
+    used.set(u.id, [...(used.get(u.id) ?? []), u]);
+    inFile.set(u.where, (inFile.get(u.where) ?? new Set()).add(u.id));
   }
-  found.sort((a, b) => a.level - b.level || String(a.name ?? a.id).localeCompare(String(b.name ?? b.id)));
+  // The app's own code first, then lists of models, then tests and the like. What is only in the last two is still found, and marked.
+  const kind = (file) => (beside(file) ? 2 : inFile.get(file).size >= LIST ? 1 : 0);
+  for (const [id, uses] of used) {
+    const m = models.get(id), left = days(m.date, now), best = Math.min(...uses.map((u) => kind(u.where)));
+    const where = [...new Set([...uses].sort((a, b) => kind(a.where) - kind(b.where)).map((u) => `${u.where}:${u.line}`))];
+    found.push({ key: `model:${id}:${m.date}${left < 0 ? ':gone' : left <= 30 ? ':soon' : ''}${['', ':list', ':beside'][best]}`, ...(best && { only: ['', 'lists', 'beside'][best] }), files: new Set(uses.filter((u) => kind(u.where) === best).map((u) => u.where)).size, type: 'model', level: left < 0 ? 1 : left <= 30 ? 1 : left <= 90 ? 2 : 4, id, provider: m.provider, date: m.date, left, replacements: m.replacements ?? [], where, url: m.url });
+  }
+  // The worst first. Among the equally bad: security, then the model in the most of the app's files.
+  found.sort((a, b) => a.level - b.level || (a.type === 'model') - (b.type === 'model') || (b.type === 'model' ? b.files - a.files : 0) || String(a.name ?? a.id).localeCompare(String(b.name ?? b.id)));
   return { found, unsure, followed: followed.size, outside: servers ? [...new Set(outside)] : [], models: used.size };
 }
 
@@ -145,7 +156,9 @@ export function sentence(f) {
   if (f.type === 'model') {
     const when = f.left < 0 ? `was shut down on ${f.date}` : f.left === 0 ? 'shuts down today' : `shuts down in ${many(f.left, 'day')} (${f.date})`;
     const swap = f.replacements.length ? ` ${f.provider} suggests ${f.replacements.join(' or ')}.` : '';
-    return `The model ${f.id} ${when} on ${f.provider}'s API.${swap}\n   Used in ${f.where.slice(0, 3).join(', ')}${f.where.length > 3 ? ` and ${f.where.length - 3} more` : ''}\n   ${f.url}`;
+    // One place in each file is enough to find the rest.
+    const files = [...new Map([...f.where].reverse().map((w) => [w.replace(/:\d+$/, ''), w])).values()].reverse();
+    return `The model ${f.id} ${when} on ${f.provider}'s API.${swap}\n   Used in ${files.slice(0, 3).join(', ')}${files.length > 3 ? ` and ${many(files.length - 3, 'more file')}` : ''}\n   ${f.url}`;
   }
   if (f.type === 'dropped') return `${f.name} is no longer maintained; its makers marked it so. It will get no security fixes. Look for a replacement.\n   Found in ${f.where}\n   ${f.url}`;
   const what = `${f.mcp ? 'The MCP server ' : ''}${f.name}${f.version ? ` ${f.version}` : ''}`;
@@ -156,14 +169,30 @@ export function sentence(f) {
   return `${what} ${count}.${f.exploited ? ' Attackers are using it now.' : ''}${act}\n   Found in ${f.where}\n   ${f.url}`;
 }
 
-export function report(result, feed, { now = Date.now(), fresh = null, unread = [], cut = false, cloud = false, limit = Infinity } = {}) {
+const few = (list, n = 8) => list.slice(0, n).join(', ') + (list.length > n ? ` and ${list.length - n} more` : '');
+
+/** What is told one by one, and what is summed up: models only in long lists, and models only in tests, docs or examples. */
+function parts(found, { fresh = null, all = false } = {}) {
+  const told = found.filter((f) => f.level <= 3 && (!fresh || fresh.has(f.key)));
+  const main = told.filter((f) => all || !f.only), lists = told.filter((f) => !all && f.only === 'lists'), aside = told.filter((f) => !all && f.only === 'beside');
+  return { main, lists, aside, count: main.length + (lists.length ? 1 : 0) };
+}
+
+export function report(result, feed, { now = Date.now(), fresh = null, unread = [], cut = false, cloud = false, limit = Infinity, all = false } = {}) {
   const age = (now - Date.parse(feed.updated)) / HOUR, out = [];
-  const main = result.found.filter((f) => f.level <= 3), rest = result.found.length - main.length;
-  const show = fresh ? main.filter((f) => fresh.has(f.key)) : main;
+  const { main, lists, aside, count } = parts(result.found, { fresh, all }), rest = result.found.filter((f) => f.level > 3).length;
+  const models = main.filter((f) => f.type === 'model'), named = fresh || all ? [] : models.slice(MOST), show = main.filter((f) => !named.includes(f));
   if (age > feed.staleAfterHours) out.push(`Wire's feed is out of date (last updated ${Math.round(age)} hours ago), so something newer may be missing.`, '');
   if (feed.missing.length) out.push(`Wire could not reach these sources lately: ${feed.missing.join(', ')}.`, '');
-  if (show.length) out.push(`${many(show.length, 'thing')} ${show.length === 1 ? 'affects' : 'affect'} this project${fresh && !cloud ? ' that you have not been told about' : ''}:`, '', ...show.slice(0, limit).flatMap((f, i) => [`${i + 1}. ${sentence(f)}`, '']), ...(show.length > limit ? [`And ${show.length - limit} more. Ask for a Wire check to see them all.`, ''] : []));
-  else out.push(result.followed || result.models ? 'Nothing Wire knows about affects this project.' : 'Wire found none of the AI tools it follows in this project, so there was nothing to compare.', '');
+  if (count) {
+    const lines = show.slice(0, limit).map(sentence);
+    if (lists.length && show.length <= limit) lines.push(`${many(lists.length, 'more ending model')} ${lists.length === 1 ? 'is' : 'are'} in long lists of models. If people can pick from these, take them out: ${few(lists.map((f) => f.id))}.\n   Listed in ${few([...new Set(lists.flatMap((f) => f.where.map((w) => w.replace(/:\d+$/, ''))).filter((f) => !beside(f)))], 3)}`);
+    if (named.length) lines.push(`And ${many(named.length, 'more model', 'more models')}: ${few(named.map((f) => f.id), 40)}. Add --all to see where.`);
+    let n = 0;
+    out.push(`${many(count, 'thing')} ${count === 1 ? 'affects' : 'affect'} this project${fresh && !cloud ? ' that you have not been told about' : ''}:`, '', ...lines.flatMap((l) => [l.startsWith('And ') ? l : `${++n}. ${l}`, '']));
+    if (show.length > limit) out.push(`And ${count - limit} more. Ask for a Wire check to see them all.`, '');
+  } else out.push(!result.followed && !result.models ? 'Wire found none of the AI tools it follows in this project, so there was nothing to compare.' : `Nothing Wire knows about affects this project${aside.length ? '’s own code' : ''}.`, '');
+  if (aside.length && !fresh) out.push(`${many(aside.length, 'more ending model')} ${aside.length === 1 ? 'is' : 'are'} named only in tests, docs or examples: ${few(aside.map((f) => f.id))}. Add --all to see where.`);
   if (rest) out.push(`Also ${many(rest, 'smaller thing')} (low severity, unrated, or a model with more than 90 days left). Run with --json to see all.`);
   if (result.unsure.length) out.push(`Could not tell for: ${[...new Set(result.unsure.map((u) => u.name))].slice(0, 12).join(', ')}. The version in use is not written down. Pin it to be sure.`);
   if (result.outside.length) out.push(`Not followed by Wire: ${result.outside.slice(0, 12).join(', ')}.`);
@@ -182,7 +211,17 @@ const told = () => new Promise((done) => {
   if (process.stdin.isTTY) end(); else process.stdin.setEncoding('utf8').on('data', (d) => { said += d; if (said.length > 1e6) end(); }).on('end', end).on('error', end);
 });
 
+const HELP = `Wire: does anything today affect this project?
+
+  check.mjs [folder]    compare the project in this folder (or the one named) with Wire's feed
+  --all                 every place a model is named, in tests, docs and long lists too
+  --json                the answer as data
+
+It downloads Wire's public feed and compares it on this computer. It sends nothing about the project.
+https://github.com/Syntropex/wire`;
+
 async function main(argv) {
+  if (argv.includes('--help') || argv.includes('-h')) { console.log(HELP); return; }
   const daily = argv.includes('--daily'), asData = argv.includes('--json');
   // A cloud chat runs on a new, temporary machine: its programs and settings are not the person's, and
   // it cannot remember what an earlier chat said.
@@ -190,6 +229,7 @@ async function main(argv) {
   const chat = daily ? await told() : {}, folder = [[chat.workspacePaths].flat()[0], chat.cwd].find((d) => d && typeof d === 'string' && path.isAbsolute(d));
   // Antigravity starts a hook in the plugin's own folder, so where it was started says nothing.
   const root = path.resolve(argv.find((a) => !a.startsWith('--')) || process.env.CLAUDE_PROJECT_DIR || folder || process.cwd());
+  if (!daily && !fs.statSync(root, { throwIfNoEntry: false })?.isDirectory()) { console.error(`There is no folder at ${root}, so nothing was checked.`); process.exitCode = 2; return; }
   const answer = (line, detail) => hook(line, detail, { cloud, injected: typeof chat.hookEventName === 'string' });
   const state = path.join(process.env.WIRE_HOME ?? path.join(os.homedir(), '.wire'), `${createHash('sha256').update(root).digest('hex').slice(0, 16)}.json`);
   const today = new Date().toISOString().slice(0, 10);
@@ -212,13 +252,15 @@ async function main(argv) {
   const result = compareAll(feed, project, { servers });
 
   if (asData) { console.log(JSON.stringify({ updated: feed.updated, ...result, unread: project.unread, cut: project.cut }, null, 2)); return; }
-  if (!daily) { console.log(report(result, feed, { unread: project.unread, cut: project.cut, cloud })); return; }
+  if (!daily) { console.log(report(result, feed, { unread: project.unread, cut: project.cut, cloud, all: argv.includes('--all') })); return; }
 
   const known = new Set(before.keys ?? []);
-  const fresh = new Set(result.found.filter((f) => f.level <= 3 && !known.has(f.key)).map((f) => f.key));
+  // What is only in tests and the like is for when someone asks. A list was told under its plain key before 0.5.
+  const fresh = new Set(result.found.filter((f) => f.level <= 3 && f.only !== 'beside' && !known.has(f.key) && !known.has(f.key.replace(/:list$/, ''))).map((f) => f.key));
+  const { count } = parts(result.found, { fresh });
   keep({ day: today, keys: result.found.map((f) => f.key) });
   const stale = Date.now() - Date.parse(feed.updated) > feed.staleAfterHours * HOUR;
-  if (fresh.size || stale) answer(`Wire: ${fresh.size ? `${many(fresh.size, cloud ? 'thing' : 'new thing')} ${fresh.size === 1 ? 'affects' : 'affect'} this project. Ask about it, or ask for a Wire check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh, cloud, limit: 10 }));
+  if (fresh.size || stale) answer(`Wire: ${fresh.size ? `${many(count, cloud ? 'thing' : 'new thing')} ${count === 1 ? 'affects' : 'affect'} this project. Ask about it, or ask for a Wire check.` : 'the feed is out of date, so nothing new could be checked.'}`, report(result, feed, { unread: project.unread, cut: project.cut, fresh, cloud, limit: 10 }));
 }
 
 /** What the plugin's hook answers: a line for the person, and the detail for their agent. Claude Code and Codex

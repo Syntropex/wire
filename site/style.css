@@ -57,6 +57,7 @@ h3 { font-weight: 560; font-size: 16px; line-height: 1.4; }
 .ways .ask summary { width: fit-content; padding-block: 12px; font-size: 15px; color: var(--kit-soft); }
 .ask pre { max-height: 320px; margin-bottom: 16px; padding: 14px; overflow: auto; border: 1px solid var(--kit-line); border-radius: var(--kit-r); background: var(--kit-stage); font: 400 14px/1.55 var(--kit-sans); color: var(--kit-soft); white-space: pre-wrap; overflow-wrap: anywhere; }
 .self { margin: 32px 0 12px; }
+.ways .once { margin: -6px 0 0; }
 .ways details { border-top: 1px solid var(--kit-line-soft); }
 .ways details:last-child { border-bottom: 1px solid var(--kit-line-soft); }
 h4 { margin: 0; font-weight: 560; font-size: 16px; line-height: 1.4; }
