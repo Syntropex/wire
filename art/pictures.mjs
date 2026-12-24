@@ -59,7 +59,7 @@ const first = async (file, width, height, scale, more = '') => {
   const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: scale, reducedMotion: 'reduce' });
   await page.route(`${at}/`, async (route) => { const r = await route.fetch(); await route.fulfill({ response: r, headers: { 'content-type': 'text/html' }, body: (await r.text()).replace(/data-line="[^"]*"/, () => `data-line="${h(JSON.stringify(HUNG))}"`) }); });
   await page.goto(`${at}/`);
-  await page.addStyleTag({ content: `.bar nav, .start, .ctl, .stale, .urgent, .add, .news, .asks { display: none !important; } h1 { font-size: ${width > 600 ? 84 : 54}px !important; max-width: 1000px; } .say > p { max-width: 760px !important; } .toy { height: 330px !important; } ${more}` });
+  await page.addStyleTag({ content: `.bar nav, .start, .ctl, .stale, .urgent, .add, .news, #trust { display: none !important; } h1 { font-size: ${width > 600 ? 84 : 54}px !important; max-width: 1000px; } .say > p { max-width: 760px !important; } .toy { height: 330px !important; } ${more}` });
   await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(900);
   await page.screenshot({ path: file });
   await page.close();

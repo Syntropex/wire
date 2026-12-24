@@ -31,14 +31,14 @@ ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" 
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="bar"><div class="names"><a class="lab" href="https://syntropex.tech/"><picture><source media="(max-width: 900px)" srcset="/favicon.svg" width="30" height="30"><img src="/brand/syntropex.svg" alt="Syntropex home page" width="110" height="28"></picture></a><a class="name" href="/">Wire</a></div>
-<nav aria-label="Main"><a href="/#check">Check</a><a href="/#urgent">Urgent</a><a href="/#add">Set up</a><a class="wide" href="/#news">News</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a class="wide" href="${REPO}">GitHub</a></nav></header>
+<nav aria-label="Main"><a href="/#check">Check</a><a href="/#urgent">Urgent</a><a href="/#add">Set up</a><a class="wide" href="/#news">News</a><a class="wide" href="/#trust">Trust</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a class="wide" href="${REPO}">GitHub</a></nav></header>
 <main id="main">
 ${body}
 </main>
 <footer>
 <p><a href="/feed.xml">RSS</a><a href="/llms.txt">For agents</a><a href="/unconfirmed">Unconfirmed talk</a><a href="${REPO}">Code, MIT license</a></p>
 <p class="made"><a href="https://syntropex.tech/">Made by <img src="/brand/syntropex.svg" alt="Syntropex" width="110" height="28"></a></p>
-<p class="small">Wire gathers facts from the sources it links to and can miss things. It does not replace a security review. This page counts visits, without cookies and without keeping anything about you.</p>
+${home ? '' : `<p class="small">Wire gathers facts from the sources it links to and can miss things. It does not replace a security review. This page counts visits, without cookies and without keeping anything about you.</p>`}
 </footer>
 </body>
 </html>
@@ -81,7 +81,6 @@ ${more.length ? `<details><summary>Show ${more.length} more</summary><ul class="
 
 const copy = (text, label) => `<div class="cp"><code>${h(text)}</code><button type="button" data-copy="${h(text)}" aria-label="Copy ${h(label)}">Copy</button></div>`;
 
-const ask = (q, a) => `<details name="ask"><summary>${q}</summary>${a}</details>`;
 
 export function home({ all, status, missing, urgent, security = all.filter((i) => i.section === 'security'), line, tools, servers, site }) {
   const of = (s) => all.filter((i) => i.section === s);
@@ -143,13 +142,17 @@ ${section('releases', 'New versions', 'Leaving out small fixes.', of('releases')
 ${section('research', 'Research', 'The papers most people voted for on Hugging Face in the last two weeks.', of('research'), 3)}
 </div></section>
 
-<section class="asks" aria-labelledby="asks-t"><h2 id="asks-t">Good to know</h2><div>
-${ask('What does it read?', '<p>Lock files, package.json, pyproject.toml, requirements files, MCP settings, the npm programs on your computer, and the model names in your code. It never opens .env files.</p>')}
-${ask('What does it send?', '<p>Nothing about your project. It downloads Wire’s public files, the same for everyone, and compares them where your project is.</p>')}
-${ask('Where do the facts come from?', '<p>OSV, CISA, npm, PyPI, the MCP registry and the model makers’ own pages. Every item links to its source. Warnings are written from checked facts, never copied from a stranger’s text, so there is nothing in them for your agent to obey. <a href="/unconfirmed">Unconfirmed talk</a> has its own page.</p>')}
-${ask('What if it finds nothing?', '<p>Then nothing Wire knows about matches what you use. That is not a promise that it is safe. It says what it could not check, and never says “all clear” when it does not know.</p>')}
-${ask('Already use Dependabot?', '<p>Keep it. Dependabot, npm audit and OSV-Scanner check all your packages. Wire is for the AI parts of a project: the file and line that names a model about to shut down, the MCP servers in your assistant’s settings, and AI tools installed by a Dockerfile, a script, a notebook or a workflow.</p>')}
-</div></section>`,
+<section id="trust" aria-labelledby="trust-t"><h2 id="trust-t">Security and trust</h2><p class="lede">You should be able to check a tool that checks your project.</p>
+<div class="facts">
+<div><h3>Your project stays with you</h3><p>The check runs where your project is. It downloads public lists, the same for everyone, and compares them there. It sends nothing about your project, and there is no account and no key. The check on this page works the same way, in your browser.</p></div>
+<div><h3>It only reads</h3><p>It changes nothing in your project. It reads package and lock files, MCP settings, the npm programs on your computer, and your code for install commands and model names. It never opens .env files. It keeps one small note per project in your home folder, so it does not tell you the same thing twice.</p></div>
+<div><h3>Every warning has a source</h3><p>The facts come from OSV, CISA, npm, PyPI, the MCP registry and the model makers’ own pages, and each one links to where it came from. Warnings are written from checked facts, never copied from a stranger’s text, so there is nothing in them for your agent to obey.</p></div>
+<div><h3>You can look inside</h3><p>All of the code is public. The check brings in no other packages. The npm package carries a signed record of the public code it was built from.</p><p class="links"><a href="${REPO}/tree/main/plugin/skills/check">Read the check’s code</a><a href="https://www.npmjs.com/package/@syntropex/wire#provenance">See the npm record</a></p></div>
+<div><h3>It says what it does not know</h3><p>Wire can miss things, so finding nothing is not a promise that you are safe. It tells you what it could not check, and when its list is more than 6 hours old.</p></div>
+<div><h3>No tracking</h3><p>This page counts visits: which page was opened and which site linked to it. It uses no cookies and keeps nothing about you. The daily check and the feeds are not counted.</p></div>
+</div>
+<div class="report"><p><b>Already use Dependabot?</b> Keep it. It checks all your packages. Wire is for the AI parts: models about to shut down, MCP servers, and AI tools installed by a Dockerfile, a script, a notebook or a workflow.</p>
+<p><b>Found a security problem in Wire?</b> Email <a href="mailto:contact@syntropex.tech">contact@syntropex.tech</a>. Please do not open a public issue for it.</p></div></section>`,
   });
 }
 

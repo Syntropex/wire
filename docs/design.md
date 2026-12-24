@@ -89,7 +89,7 @@ wrong**.
 - **Urgent and useful first** (the owner, December 24, 2026, of the first version: "a bit messy and most of the
   important and urgent stuff and ease of access stuff is at the very bottom"). The first screen has the setup prompt, the
   wire with the controls for checking your own files, and the start of "Urgent now". Then having it checked every day,
-  all the news, and the questions. Keep the page short, straight and in that order.
+  all the news, and security and trust. Keep the page short, straight and in that order.
 - **The wire is the check** (the owner, the same day: "make the wire function better or more logical"). It hangs in one
   place, and what falls off it is always explained right under it. At first the red things on it are exactly the "Urgent
   now" cards (`urgent` and `hang` in `src/line.mjs`): the newest malicious release, the newest serious hole and the next
@@ -106,6 +106,9 @@ wrong**.
   range in `package.json`. It does not look at programs installed on the computer, settings in the home folder, or
   Codex's settings, which the daily check does. Tests hold the two to the same answers. It says what it could not tell,
   and when the list is old, as the check does.
+- **Security and trust is one area of its own, last** (the owner, the same day). It took the place of the short answers, so
+  nothing is said twice. Every line in it is a promise about the code: change one only with the other. A test holds the
+  page to the ones that can be tested (no other packages, one note written, `.env` never opened, nothing sent).
 - **Several holes in one package are one row** in the security news (`grouped`), with each of them inside. The feeds and
   the data still have them one by one.
 - The content security policy allows no script, style or font from anywhere else, and none written into the page.
