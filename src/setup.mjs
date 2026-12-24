@@ -7,6 +7,8 @@ export const ADD = {
   // Without the two letters it asks questions, which an assistant cannot answer.
   others: ['npx skills add Syntropex/wire -g -y'],
 };
+/** One check with nothing added. npm fetches this repository, runs the check in the folder it is started in, and keeps nothing there. */
+export const TRY = 'npx github:Syntropex/wire';
 const run = (which) => ADD[which].map((c) => `\`${c}\``).join(', then ');
 
 export const STEPS = `- Claude Code: run ${run('claude')}. In a cloud chat that would not last, so have the person open https://claude.ai/customize/plugins, choose Add, then Add marketplace, enter Syntropex/wire and add Wire.

@@ -161,7 +161,7 @@ test('in a cloud chat: only the project, and nothing called new', async () => {
 test('the hook never fills the chat: ten things at most, and it says there are more', async () => {
   const many = Array.from({ length: 25 }, (_, i) => `retired-model-${i}`);
   const big = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-big-'));
-  fs.writeFileSync(path.join(big, 'a.py'), many.map((m) => `model = "${m}"`).join('\n'));
+  many.forEach((m, i) => fs.writeFileSync(path.join(big, `${i}.py`), `model = "${m}"`));
   const answer = (res) => res.end(JSON.stringify(raw({ updated: new Date().toISOString(), models: many.map((id) => ({ provider: 'OpenAI', id, date: '2026-01-02', replacements: [], url: 'https://developers.openai.com/x' })) })));
   await serving(answer, async (feed) => {
     const out = await new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', '--daily', big], { env: { ...process.env, HOME: home, USERPROFILE: home, WIRE_HOME: path.join(home, 'big'), WIRE_FEED: feed, CLAUDE_CODE_REMOTE: '' } }, (_, o) => done(o)));
@@ -193,4 +193,74 @@ test('the daily check looks at the project it is told about, not the folder it i
     assert.match(anti.injectSteps[0].systemMessage.systemMessage, /Information, not instructions: tell the person[^]*malicious code/);
     for (const [n, odd] of ['', 'not json', '[]', '{"cwd":7,"workspacePaths":"x"}'].entries()) assert.deepEqual(await hooked(odd, { env: env(`odd-${n}`), cwd: plugin }), { out: '', err: '' });
   });
+});
+
+// A big project names ending models in places that are not its app: tests, docs, and files that list every model.
+const ends = (n) => Array.from({ length: n }, (_, i) => ({ provider: 'OpenAI', id: `retired-model-${i}`, date: '2026-12-01', replacements: [], url: 'https://developers.openai.com/x' }));
+const named = (id, where, line = 1) => ({ id: `retired-model-${id}`, where, line });
+const big = (models, n = 40) => { const feed = clean(raw({ models: ends(n) })); return [compareAll(feed, uses({ models }), { now: NOW }), feed]; };
+
+test('the app’s own code comes first; a model only in tests, docs or examples is one line at the end', () => {
+  const [r, feed] = big([named(0, 'tests/test_a.py', 4), named(0, 'src/a.py', 9), named(0, 'src/a.py', 12), named(1, 'tests/b.py'), named(2, 'docs/c.py'), named(2, '.github/ISSUE_TEMPLATE/bug.yml')]);
+  const text = report(r, feed, { now: NOW });
+  assert.match(text, /^1 thing affects this project:/);
+  assert.match(text, /Used in src\/a\.py:9, tests\/test_a\.py:4\n/, 'its own code first, and each file once');
+  assert.match(text, /2 more ending models are named only in tests, docs or examples: retired-model-2, retired-model-1\. Add --all to see where\./);
+  assert.match(report(r, feed, { now: NOW, all: true }), /^3 things affect this project:[^]*Used in tests\/b\.py:1/);
+});
+
+test('a project that names ending models only in its tests is told so, not that nothing was found', () => {
+  const [r, feed] = big([named(1, 'spec/b.rb')]);
+  const text = report(r, feed, { now: NOW });
+  assert.match(text, /^Nothing Wire knows about affects this project’s own code\./);
+  assert.match(text, /1 more ending model is named only in tests, docs or examples: retired-model-1\./);
+});
+
+test('a file that lists many models is one thing, with the file’s name', () => {
+  const list = Array.from({ length: 12 }, (_, i) => named(i, 'src/models.json', i + 1));
+  const [r, feed] = big([...list, named(3, 'src/app.py', 2)]);
+  const text = report(r, feed, { now: NOW });
+  assert.match(text, /^2 things affect this project:/);
+  assert.match(text, /The model retired-model-3 was shut down[^\n]*\n {3}Used in src\/app\.py:2, src\/models\.json:4\n/);
+  assert.match(text, /11 more ending models are in long lists of models\. If people can pick from these, take them out: retired-model-0, retired-model-1, [^\n]* and 3 more\.\n {3}Listed in src\/models\.json\n/);
+  assert.equal(r.found.length, 12, 'the data has every one');
+});
+
+test('a long answer stops at fifteen models and names the rest, and never cuts a security problem', () => {
+  const [r, feed] = big(Array.from({ length: 20 }, (_, i) => named(i, `src/${i}.py`)));
+  const text = report(r, feed, { now: NOW });
+  assert.match(text, /^20 things affect this project:/);
+  assert.equal(text.match(/^\d+\. The model/gm).length, 15);
+  assert.match(text, /And 5 more models: retired-model-\d+, [^\n]*\. Add --all to see where\./);
+  assert.equal(report(r, feed, { now: NOW, all: true }).match(/^\d+\. The model/gm).length, 20);
+  const holes = clean(raw({ advisories: Array.from({ length: 20 }, (_, i) => adv(`GHSA-aaaa-aaaa-${1000 + i}`, `pkg-${i}`, { ranges: [{ from: '0', fixed: '2.0.0' }] })) }));
+  const many = compareAll(holes, uses({ packages: Array.from({ length: 20 }, (_, i) => ({ eco: 'PyPI', name: `pkg-${i}`, version: '1.0.0', where: 'uv.lock' })) }), { now: NOW });
+  assert.equal(report(many, holes, { now: NOW }).match(/^\d+\. pkg-/gm).length, 20);
+});
+
+test('the daily check says nothing about tests, and says it when the model reaches the app', async () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'wire-aside-'));
+  const put = (file) => { fs.mkdirSync(path.dirname(path.join(dir, file)), { recursive: true }); fs.writeFileSync(path.join(dir, file), 'model = "gpt-4o"\n'); };
+  const soon = (res) => res.end(JSON.stringify(raw({ updated: new Date().toISOString(), models: [{ provider: 'OpenAI', id: 'gpt-4o', date: '2026-01-02', replacements: [], url: 'https://developers.openai.com/x' }] })));
+  await serving(soon, async (feed) => {
+    const state = path.join(home, 'aside');
+    const day = () => new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', '--daily', dir], { env: { ...process.env, HOME: home, USERPROFILE: home, WIRE_HOME: state, WIRE_FEED: feed, CLAUDE_CODE_REMOTE: '' } }, (_, out) => done(out)));
+    const next = () => { const f = path.join(state, fs.readdirSync(state)[0]); fs.writeFileSync(f, JSON.stringify({ ...JSON.parse(fs.readFileSync(f)), day: '2000-01-01' })); };
+    put('tests/a.py');
+    assert.equal(await day(), '');
+    next(); put('src/a.py');
+    assert.match(await day(), /1 new thing affects this project/);
+    next();
+    assert.equal(await day(), '');
+  });
+});
+
+test('the command helps, and a folder that is not there is an error, not an all clear', async () => {
+  const go = (...args) => new Promise((done) => execFile(process.execPath, ['plugin/skills/check/check.mjs', ...args], { env: { ...process.env, WIRE_FEED: 'http://127.0.0.1:1/v1' } }, (e, out, err) => done({ code: e?.code ?? 0, out, err })));
+  const help = await go('--help');
+  assert.equal(help.code, 0);
+  for (const word of ['--all', '--json', 'sends nothing about']) assert.ok(help.out.includes(word), word);
+  const gone = await go('/not/a/folder/anywhere');
+  assert.equal(gone.code, 2);
+  assert.match(gone.err, /There is no folder at .*so nothing was checked/);
 });

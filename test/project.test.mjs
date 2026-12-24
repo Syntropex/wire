@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { codexServers, inspect, requirements, serverPackage, modelsIn } from '../plugin/skills/check/project.mjs';
+import { beside, codexServers, inspect, requirements, serverPackage, modelsIn } from '../plugin/skills/check/project.mjs';
 
 const none = path.join(os.tmpdir(), 'wire-no-home');
 function project(files) {
@@ -134,4 +134,15 @@ test('MCP servers set up in Codex and in Antigravity', () => {
 test('a strange Codex settings file cannot hold the check up', { timeout: 5000 }, () => {
   const top = '[mcp_servers.a]\ncommand = "npx"\nargs = [';
   for (const odd of ['"a'.repeat(20000), '#a\n'.repeat(5000), '"a", '.repeat(5000), "'".repeat(20001), '\n'.repeat(20000), '\\"'.repeat(9000)]) codexServers(top + odd);
+});
+
+test('which files are beside the app: tests, docs, examples and issue templates', () => {
+  for (const f of ['tests/a.py', 'src/__tests__/a.ts', 'a/b.test.ts', 'b.spec.js', 'pkg/test_a.py', 'pkg/a_test.go', 'conftest.py', 'docs/a/b.py', 'examples/a.py', '.github/ISSUE_TEMPLATE/bug.yml', 'src\\tests\\a.py']) assert.equal(beside(f), true, f);
+  for (const f of ['src/latest/a.py', 'contest.py', 'src/attest.ts', '.github/workflows/claude.yml', 'notebooks/a.ipynb', 'evals/run.py', 'src/docs.ts', 'app/greatest_hits.py']) assert.equal(beside(f), false, f);
+});
+
+test('the one-line command runs the check, and brings only the plugin', () => {
+  const pkg = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url)));
+  assert.deepEqual([pkg.bin, pkg.files, pkg.dependencies], [{ wire: 'plugin/skills/check/check.mjs' }, ['plugin'], undefined]);
+  assert.match(fs.readFileSync(new URL('../plugin/skills/check/check.mjs', import.meta.url), 'utf8'), /^#!\/usr\/bin\/env node\n/);
 });

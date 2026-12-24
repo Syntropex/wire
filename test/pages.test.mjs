@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { home, left } from '../src/pages.mjs';
-import { ADD, PROMPT } from '../src/setup.mjs';
+import { ADD, PROMPT, TRY } from '../src/setup.mjs';
 
 test('the countdown', () => {
   const now = Date.parse('2026-12-21T23:59:00Z');
@@ -45,4 +45,11 @@ test('the setup prompt is whole on the page and in the README, and names every w
   for (const command of Object.values(ADD).flat()) assert.ok(PROMPT.includes(`\`${command}\``), command);
   assert.match(PROMPT, /Change nothing in my project without asking/);
   assert.match(PROMPT, /don't ask me to paste its files/);
+});
+
+test('the page and the README give the one-line command, and say how Wire sits beside Dependabot', () => {
+  const readme = fs.readFileSync(new URL('../README.md', import.meta.url), 'utf8');
+  assert.match(page([]), new RegExp(`data-copy="${TRY}"`));
+  assert.ok(readme.includes(`\n${TRY}\n`));
+  for (const text of [page([]), readme]) assert.match(text, /Already use Dependabot\?[^]{0,60}Keep it\./);
 });

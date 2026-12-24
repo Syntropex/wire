@@ -73,6 +73,14 @@ the steps itself, so it works in an assistant that cannot open the site. It asks
 will run first and to change nothing in the project unasked. `src/setup.mjs` holds it for the page, the README
 and `llms.txt`.
 
+## Big projects
+
+Found on December 24, 2026, by running the check on well-known public projects: one got 72 separate answers, and the
+first was a name in a test. So the project's own code comes first, a model named only in tests, docs, examples or
+issue forms is summed up in one line, and so is one found only in files that name eight or more ending models, which
+are lists. The daily check leaves out the first kind. Nothing is dropped: the line gives the names, `--all` and
+`--json` give everything, and a security problem is never summed up.
+
 ## What starts the update
 
 GitHub's own schedule never fired in the first hours, on two different times, though the same update ran

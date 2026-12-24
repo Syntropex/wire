@@ -18,6 +18,17 @@ A real answer, from a small made-up project. When nothing new affects you, it sa
 
 It works with the assistant you already use.
 
+### Try it once
+
+In your project's folder, with Node 18 or later and Git:
+
+```
+npx github:Syntropex/wire
+```
+
+It downloads this repository, checks the folder you are in, and adds nothing to your project. Put a folder after it to
+check that one, or `--help` to see the rest.
+
 ### Let your assistant do it
 
 Copy this and paste it into the AI assistant you use. It explains Wire and adds it for you, or guides you if it
@@ -109,11 +120,27 @@ Then ask for a Wire check. That installer is made by Vercel, and counts installs
 
 ### No assistant
 
-With Node 18 or later, from a copy of this repository:
+Run the [one-line check](#try-it-once) whenever you like, or from a copy of this repository:
 
 ```
 node plugin/skills/check/check.mjs path/to/your/project
 ```
+
+- Models named only in tests, docs or examples, or only in long lists of models, are summed up in a line. `--all`
+  shows every one and where it is.
+- `--json` gives the whole answer as data.
+
+## Already use Dependabot?
+
+Keep it. Dependabot, `npm audit` and OSV-Scanner check all your packages. Wire is for the AI parts of a project, and
+adds what those are not made for:
+
+- **Models about to shut down:** the file and line that names one, the date it stops, and what its maker suggests.
+- **MCP servers** in your assistant's settings: known problems, and ones their makers abandoned.
+- **AI tools outside your lock file:** installed by a Dockerfile, a script, a notebook or a workflow.
+
+It leaves them every package that is not an AI tool, and opening the pull request that fixes one. Much of its security
+data is the same: it comes from [OSV](https://osv.dev), which also carries GitHub's advisories.
 
 ## What it follows
 
