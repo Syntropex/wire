@@ -10,7 +10,7 @@ test('the countdown', () => {
 });
 
 const item = (over) => ({ id: 'x', section: 'research', severity: null, title: 'T', action: null, date: '2026-12-20T00:00:00Z', source: 'https://example.org/', ...over });
-const page = (all) => home({ all, status: { updated: '2026-12-21T22:00:00Z' }, missing: [], tools: [], servers: 1, site: 'https://x.example', example: [{ type: 'hole', eco: 'PyPI', name: 'a', version: '1', where: 'uv.lock', malicious: true, count: 1, kind: 'malicious code', severity: 'critical', fixed: null, avoid: [], url: 'https://osv.dev/' }] });
+const page = (all) => home({ all, status: { updated: '2026-12-21T22:00:00Z' }, missing: [], line: [], tools: [], servers: 1, site: 'https://x.example', example: [{ type: 'hole', eco: 'PyPI', name: 'a', version: '1', where: 'uv.lock', malicious: true, count: 1, kind: 'malicious code', severity: 'critical', fixed: null, avoid: [], url: 'https://osv.dev/' }] });
 
 test('nothing from outside becomes markup, and only web addresses are linked', () => {
   assert.doesNotMatch(page([item({ title: '<script>alert(1)</script>' })]), /<script>alert/);

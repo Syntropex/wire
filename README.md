@@ -1,4 +1,4 @@
-<p align="center"><a href="https://wire.syntropex.tech"><picture><source media="(max-width: 600px)" srcset="docs/pictures/banner-phone.png"><img src="docs/pictures/banner.png" width="100%" alt="Wire by Syntropex. Does anything today affect your project? A free daily check for the AI tools you build with. Beside it, a real warning: litellm 1.82.8 is a release with malicious code in it."></picture></a></p>
+<p align="center"><a href="https://wire.syntropex.tech"><picture><source media="(max-width: 600px)" srcset="docs/pictures/banner-phone.png"><img src="docs/pictures/banner.png" width="100%" alt="Wire by Syntropex: shake out the bad ones. A free daily check for the AI tools your project depends on. Software hangs on a blue wire like washing; the red pieces are litellm 1.82.8, a malicious release, gpt-4o, which ends in 2027, and an openclaw with a known hole."></picture></a></p>
 
 # Wire
 
@@ -28,6 +28,11 @@ npx @syntropex/wire
 
 It downloads the check from [npm](https://www.npmjs.com/package/@syntropex/wire), looks at the folder you are in,
 and adds nothing to your project. Put a folder after it to check that one, or `--help` to see the rest.
+
+### Look without adding anything
+
+[Paste a lock file or a list](https://wire.syntropex.tech/#check) on the page. It is compared in your browser, and
+nothing you paste is sent.
 
 ### Let your assistant do it
 
@@ -144,13 +149,6 @@ data is the same: it comes from [OSV](https://osv.dev), which also carries GitHu
 
 ## What it follows
 
-<p>
-<img src="docs/pictures/security.png" width="23%" alt="Cut-paper art: a wall with a piece gone from it">
-<img src="docs/pictures/shutdowns.png" width="23%" alt="Cut-paper art: the sun going down">
-<img src="docs/pictures/releases.png" width="23%" alt="Cut-paper art: new shoots, each taller than the last">
-<img src="docs/pictures/research.png" width="23%" alt="Cut-paper art: something far off, looked at closely">
-</p>
-
 - **Security.** Holes and malicious releases in well-known AI tools and published MCP servers.
 - **Shutdowns.** The day a model stops working, and what its maker suggests instead.
 - **Releases.** New versions of the tools it follows, leaving out small fixes.
@@ -158,7 +156,7 @@ data is the same: it comes from [OSV](https://osv.dev), which also carries GitHu
 
 The check uses the first two. All four are on the page, as RSS, and as JSON for agents. No account, no key.
 
-<a href="https://wire.syntropex.tech"><img src="docs/pictures/news.png" width="100%" alt="The Security and Model shutdowns parts of wire.syntropex.tech, each item with what to do and its date"></a>
+<a href="https://wire.syntropex.tech"><img src="docs/pictures/news.png" width="100%" alt="The news on wire.syntropex.tech: four warnings pegged to the wire, then the Security and Model shutdowns lists, each item with what to do and its date"></a>
 
 ## What it reads, and what it sends
 

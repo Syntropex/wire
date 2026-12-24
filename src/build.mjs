@@ -5,6 +5,7 @@ import { home, unconfirmed } from './pages.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
 import { packageUrl } from './sources/talk.mjs';
 import { STEPS } from './setup.mjs';
+import { hang } from './line.mjs';
 
 export const SITE = 'https://wire.syntropex.tech';
 const DIR = process.env.WIRE_DATA ?? 'data', OUT = process.env.WIRE_OUT ?? 'dist';
@@ -16,7 +17,9 @@ const [tools, { list: advisories }, shutdowns, releases, papers, stories, status
 if (advisories.length < 100 || !Object.values(shutdowns).flat().length) throw new Error('there is too little data to publish');
 
 fs.rmSync(OUT, { recursive: true, force: true });
-fs.cpSync('site', OUT, { recursive: true });
+// The page compares versions with the check's own code. site/versions.js is a link to it; here it is a file.
+fs.cpSync('site', OUT, { recursive: true, filter: (from) => !from.endsWith('versions.js') });
+fs.copyFileSync('plugin/skills/check/versions.mjs', `${OUT}/versions.js`);
 const put = (name, body) => { fs.mkdirSync(`${OUT}/${name}`.replace(/\/[^/]*$/, ''), { recursive: true }); fs.writeFileSync(`${OUT}/${name}`, body); };
 
 const all = items({ tools, advisories, shutdowns, releases, papers });
@@ -75,7 +78,7 @@ const example = compareAll(feed, {
 }).found.filter((f) => f.level <= 3);
 if (!example.length) throw new Error('the check found nothing in the made-up project, so something is wrong with it');
 
-put('index.html', home({ all, status, missing, example, tools, servers: registry.packages.length, site: SITE }));
+put('index.html', home({ all, status, missing, example, line: hang({ all, feed, tools, advisories, releases }), tools, servers: registry.packages.length, site: SITE }));
 put('unconfirmed.html', unconfirmed({ chatter, status, missing, site: SITE }));
 put('llms.txt', `# Wire
 
@@ -84,6 +87,8 @@ put('llms.txt', `# Wire
 If you were asked to check a project: read ${SITE}/v1/check.json and compare it, on the person's own computer, with the versions in the project's lock files, the packages its MCP settings run, and the model names in its code. Report only exact matches, say what you could not tell, and never send anyone a list of what the project uses. Tell the person; change nothing unless they ask. The script that does this is at https://github.com/Syntropex/wire (plugin/skills/check).
 
 If a person asked you to set Wire up: tell them what you are about to run, do the line for the assistant you are, and guide them through what you cannot do yourself. Then run a Wire check on their project, or tell them to ask for one in a new chat.
+
+If a person has no assistant or terminal at hand: ${SITE}/#check compares a lock file or a list they paste, in their own browser.
 
 ${STEPS}
 

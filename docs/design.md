@@ -50,8 +50,7 @@ Agreed December 21, 2026. People should add Wire once and have it everywhere, cl
 - **The project only.** The machine is temporary, so its programs and settings are left alone. It
   cannot remember earlier chats, so nothing is called new and the agent says it in one line.
 
-Left for later: a checker on the site that reads a file in the browser, and a GitHub job for people
-who use no assistant.
+Left for later: a GitHub job for people who use no assistant.
 
 ## In other assistants
 
@@ -80,6 +79,26 @@ first was a name in a test. So the project's own code comes first, a model named
 issue forms is summed up in one line, and so is one found only in files that name eight or more ending models, which
 are lists. The daily check leaves out the first kind. Nothing is dropped: the line gives the names, `--all` and
 `--json` give everything, and a security problem is never summed up.
+
+## The page
+
+Redesigned on December 24, 2026; the owner picked it from a set of new looks for the lab's sites. It has its own look,
+not the lab's Graphite: white, cobalt and black, in Anybody and Familjen Grotesk, and **red only for something that is
+wrong**.
+
+- **The wire.** One blue line runs from the first screen to the foot of the page. At the top, things from today's feed
+  hang on it like washing. Shake it, or pluck it, and the bad ones fall off; a lineworker hangs up what to use instead.
+  `src/line.mjs` picks them at each build and asks the check about each, so the page never says more than the check
+  would, and a new version with a known hole is never hung up as good. `site/toy.js` moves it: one loop, stopped at
+  rest, off screen and on a hidden tab. Sound is made only after a press. Reduced motion swaps them with no movement,
+  and with no script the same things are a plain list.
+- **Hang yours up.** A pasted list or a lock file is compared in the browser with `/v1/check.json`, the daily check's
+  own list. Nothing pasted is sent. `site/check.js` reads the paste and `site/versions.js` is a link to the check's
+  code for comparing versions. It reads fewer kinds of file than the check. Tests hold the two to the same answers. It
+  says what it could not tell, and when the list is old, as the check does.
+- The content security policy allows no script, style or font from anywhere else, and none written into the page.
+
+`node art/pictures.mjs` retakes the pictures in the README and the card a shared link shows.
 
 ## What starts the update
 
