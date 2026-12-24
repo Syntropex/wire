@@ -30,7 +30,7 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 119,
+  "votes": 122,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -86,7 +86,7 @@
  {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 72,
+  "votes": 74,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
  },
@@ -138,6 +138,13 @@
   "votes": 55,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25628"
+ },
+ {
+  "id": "2612.32044",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "votes": 54,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.34550",
@@ -208,13 +215,6 @@
   "votes": 42,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37744"
- },
- {
-  "id": "2612.32044",
-  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 42,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.34071",
