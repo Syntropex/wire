@@ -23,10 +23,10 @@ jobs:
         with:
           persist-credentials: false
       - run: node --test test/*.test.mjs
-      # Trusted publishing needs npm 11.5.1 or later.
-      - run: npm install -g npm@11 && node --version
+      # Trusted publishing needs npm 11.5.1 or later. It is run without being installed: the machine's own npm
+      # is in a folder the job may not write to.
       - run: |
           if [ -n "$NODE_AUTH_TOKEN" ]; then echo '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > ~/.npmrc; fi
-          npm publish --provenance
+          npx --yes npm@11 publish --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
