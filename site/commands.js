@@ -1,0 +1,1 @@
+../plugin/skills/check/commands.mjs

@@ -5,7 +5,7 @@ import { home, unconfirmed } from './pages.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
 import { packageUrl } from './sources/talk.mjs';
 import { STEPS } from './setup.mjs';
-import { hang, urgent } from './line.mjs';
+import { grouped, hang, inBrowser, urgent } from './line.mjs';
 
 export const SITE = 'https://wire.syntropex.tech';
 const DIR = process.env.WIRE_DATA ?? 'data', OUT = process.env.WIRE_OUT ?? 'dist';
@@ -17,9 +17,11 @@ const [tools, { list: advisories }, shutdowns, releases, papers, stories, status
 if (advisories.length < 100 || !Object.values(shutdowns).flat().length) throw new Error('there is too little data to publish');
 
 fs.rmSync(OUT, { recursive: true, force: true });
-// The page compares versions with the check's own code. site/versions.js is a link to it; here it is a file.
-fs.cpSync('site', OUT, { recursive: true, filter: (from) => !from.endsWith('versions.js') });
-fs.copyFileSync('plugin/skills/check/versions.mjs', `${OUT}/versions.js`);
+// The page uses the check's own code. In site/ the two files are links to it; here they are files, and the one that
+// asks Node for the end of a path gets that from a line of its own.
+const OWN = ['versions', 'commands'];
+fs.cpSync('site', OUT, { recursive: true, filter: (from) => !OWN.some((n) => from.endsWith(`${n}.js`)) });
+for (const n of OWN) fs.writeFileSync(`${OUT}/${n}.js`, inBrowser(fs.readFileSync(`plugin/skills/check/${n}.mjs`, 'utf8')));
 const put = (name, body) => { fs.mkdirSync(`${OUT}/${name}`.replace(/\/[^/]*$/, ''), { recursive: true }); fs.writeFileSync(`${OUT}/${name}`, body); };
 
 const all = items({ tools, advisories, shutdowns, releases, papers });
@@ -77,7 +79,8 @@ const example = compareAll(feed, {
 }).found.filter((f) => f.level <= 3);
 if (!example.length) throw new Error('the check found nothing in the made-up project, so something is wrong with it');
 
-put('index.html', home({ all, status, missing, urgent: urgent({ all, feed, tools }), line: hang({ all, feed, tools, advisories, releases }), tools, servers: registry.packages.length, site: SITE }));
+const first = urgent({ all, feed, tools, releases });
+put('index.html', home({ all, status, missing, urgent: first, security: grouped({ all, feed, tools }), line: hang({ all, feed, urgent: first }), tools, servers: registry.packages.length, site: SITE }));
 put('unconfirmed.html', unconfirmed({ chatter, status, missing, site: SITE }));
 put('llms.txt', `# Wire
 
@@ -87,7 +90,7 @@ If you were asked to check a project: read ${SITE}/v1/check.json and compare it,
 
 If a person asked you to set Wire up: tell them what you are about to run, do the line for the assistant you are, and guide them through what you cannot do yourself. Then run a Wire check on their project, or tell them to ask for one in a new chat.
 
-If a person has no assistant or terminal at hand: ${SITE}/#check compares a lock file or a list they paste, in their own browser.
+If a person has no assistant or terminal at hand: ${SITE}/#check compares lock files, a whole folder or a list they paste, in their own browser.
 
 ${STEPS}
 

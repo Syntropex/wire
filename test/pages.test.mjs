@@ -24,7 +24,7 @@ test('a shutdown says its date once', () => {
 
 test('what is urgent and how to set it up come before the news', () => {
   const html = page([item({})], [{ name: '<b>', what: 'A.', act: 'B.', source: 'https://osv.dev/x', date: '2026-12-20T00:00:00Z' }, { name: 'gpt-4o', what: 'C.', act: 'D.', source: 'https://example.org/', ends: '2099-01-14' }]);
-  const at = ['data-copy-from="setup"', 'id="urgent"', '&#60;b&#62;', 'gpt-4o</b>', 'id="check"', 'id="add"', 'id="news"', 'Already use'].map((s) => html.indexOf(s));
+  const at = ['data-copy-from="setup"', 'id="check"', 'id="urgent"', '&#60;b&#62;', 'gpt-4o</b>', 'id="add"', 'id="news"', 'Already use'].map((s) => html.indexOf(s));
   assert.ok(at.every((n, i) => n > (at[i - 1] ?? 0)), String(at));
   assert.throws(() => page([], [{ name: 'x', what: 'x', act: 'x', source: 'javascript:x', date: '2026-12-20T00:00:00Z' }]), /not a web address/);
 });

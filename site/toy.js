@@ -1,5 +1,7 @@
 // The washing line. A real string: a row of points, each pulled by its neighbours (the wave equation).
 // One loop, stopped at rest, off screen and on a hidden tab.
+import { choose } from './pieces.js';
+
 const NS = 'http://www.w3.org/2000/svg';
 const el = (n, a = {}, kids = []) => { const e = document.createElementNS(NS, n); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); e.append(...kids); return e; };
 const ROOM = { shirt: 102, towel: 104, sock: 66 };
@@ -10,9 +12,9 @@ const SHAPE = {
   towel: { d: 'M-58 0L58 0L58 168L-58 168Z', pegs: [-44, 44], at: [0, 62], w: 58, stripes: true },
   sock: { d: 'M-37 0L37 0L37 92Q38 104 52 110L78 122Q96 132 90 152Q86 168 66 168L0 168Q-37 168 -37 130Z', pegs: [-22, 22], at: [0, 40], w: 37, foot: [26, 148] },
 };
-/** `line` is what hangs on it, from src/line.mjs. */
-export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, still, told, floorPad }) {
-  let W, H, N, dx, y0, sag, scale, endX, y, v, items = [], raf = 0, last = 0, acc = 0, grab = null, seen = true, shaking = 0, worker = null, queue = [], wait = 0, live = false, chatOff = 0;
+/** `hang` puts things on it (site/pieces.js) and says which cards the red ones fall on, in the same order. */
+export function toy({ box, svg, chat, shakeButton, soundButton, still, told }) {
+  let W, H, N, dx, y0, sag, scale, endX, y, v, items = [], raf = 0, last = 0, acc = 0, grab = null, seen = true, shaking = 0, worker = null, queue = [], wait = 0, live = false, chatOff = 0, all = [], cards = () => [], end = '';
   const path = el('path', { fill: 'none', stroke: C.wire, 'stroke-linecap': 'butt' }), hit = el('path', { fill: 'none', stroke: 'transparent', 'stroke-width': 90, 'pointer-events': 'stroke' }), back = el('g'), front = el('g'), crew = el('g', { visibility: 'hidden' });
   svg.append(back, hit, path, front, crew);
 
@@ -25,10 +27,10 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
   function dress(item, look) {
     const s = SHAPE[item.s], ink = look.c === 'white' ? C.ink : C.white, small = [look.t].flat();
     item.g.replaceChildren(el('path', { d: s.d, fill: C[look.c], stroke: look.c === 'white' ? C.ink : C[look.c], 'stroke-width': 5, 'stroke-linejoin': 'round' }));
-    if (s.stripes) item.g.append(el('path', { d: 'M-58 146L58 146M-58 156L58 156', stroke: ink, 'stroke-width': 4 }));
+    if (s.stripes && look.n.length < 3) item.g.append(el('path', { d: 'M-58 146L58 146M-58 156L58 156', stroke: ink, 'stroke-width': 4 }));
     if (item.s === 'sock') item.g.append(el('path', { d: 'M-34 14L34 14', stroke: ink, 'stroke-width': 4 }));
     look.n.forEach((line, i) => { const t = el('text', { x: s.at[0], y: s.at[1] + i * 19, fill: ink, 'text-anchor': 'middle', 'font-size': item.s === 'shirt' ? 17 : 16.5, class: line.length > 10 ? 'slim' : 'mid' }); t.textContent = line; item.g.append(t); fit(t, ROOM[item.s]); });
-    small.forEach((line, i) => { const [x, yy] = s.foot ?? [0, s.at[1] + 48]; const t = el('text', { x, y: yy + i * 16, fill: ink, 'text-anchor': 'middle', 'font-size': 13.5, class: 'small' }); t.textContent = line; item.g.append(t); fit(t, s.foot ? 96 : ROOM[item.s]); });
+    (look.n.length > 2 && !s.foot ? [small.join(' ')] : small).forEach((line, i) => { const [x, yy] = s.foot ?? [0, s.at[1] + Math.max(48, look.n.length * 19 + 8)]; const t = el('text', { x, y: yy + i * 16, fill: ink, 'text-anchor': 'middle', 'font-size': 13.5, class: 'small' }); t.textContent = line; item.g.append(t); fit(t, s.foot ? 96 : ROOM[item.s]); });
     item.bad = look.c === 'red';
   }
   const pegs = (item) => { item.p.replaceChildren(...SHAPE[item.s].pegs.map((x) => el('rect', { x: x - 6, y: -19, width: 12, height: 40, rx: 3, fill: item.look.c === 'ink' ? '#8b93a8' : C.ink }))); };
@@ -41,9 +43,10 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     y0 = phone ? 56 : 80; sag = phone ? 22 : 36; N = phone ? 44 : 84; dx = (endX + 10) / (N - 1);
     y = new Float32Array(N); v = new Float32Array(N);
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); path.setAttribute('stroke-width', fat);
-    const want = ITEMS.filter((i) => !phone || i.m), old = items; back.replaceChildren(); front.replaceChildren();
+    const want = choose(all, phone ? 3 : W < 1000 ? 5 : 7), old = items; back.replaceChildren(); front.replaceChildren();
     items = want.map((d, k) => {
-      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: endX * ((k + 0.5) / want.length) - (d.s === 'sock' ? 34 * scale : 0), a: 0, w: 0, wear: 0, state: 'up' };
+      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: endX * ((k + 0.5) / want.length) - (d.s === 'sock' ? 34 * scale : 0), a: 0, w: 0, wear: 0, state: was && was.state !== 'up' ? 'gone' : 'up' };
+      if (item.state === 'gone' && d.fix) { item.state = 'up'; was.fixed = true; }
       item.look = was?.fixed ? d.fix : d; item.fixed = was?.fixed; back.append(item.g); front.append(item.p); dress(item, item.look); pegs(item); return item;
     });
     queue = []; worker = null; crew.setAttribute('visibility', 'hidden'); chat.classList.remove('on');
@@ -57,7 +60,8 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     path.setAttribute('d', d); hit.setAttribute('d', d);
     for (const it of items) {
       if (it.state === 'up') { const at = `translate(${it.x.toFixed(1)} ${lineY(it.x).toFixed(1)}) rotate(${(it.a * 57.3).toFixed(2)}) scale(${scale})`; it.g.setAttribute('transform', at); it.p.setAttribute('transform', at); it.p.setAttribute('visibility', 'visible'); it.g.setAttribute('opacity', 1); }
-      else { it.g.setAttribute('transform', `translate(${it.fx.toFixed(1)} ${it.fy.toFixed(1)}) rotate(${(it.r * 57.3).toFixed(1)}) scale(${scale * (it.gone ?? 1)})`); it.p.setAttribute('visibility', 'hidden'); }
+      else if (it.state === 'gone') { it.g.setAttribute('opacity', 0); it.p.setAttribute('visibility', 'hidden'); }
+      else { it.g.setAttribute('transform', `translate(${it.fx.toFixed(1)} ${it.fy.toFixed(1)}) rotate(${(it.r * 57.3).toFixed(1)}) scale(${(scale * it.left).toFixed(3)})`); it.g.setAttribute('opacity', it.left.toFixed(2)); it.p.setAttribute('visibility', 'hidden'); }
     }
     if (worker) person();
   }
@@ -74,10 +78,12 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
   function drop(it) {
     if (it.state !== 'up') return;
     Object.assign(it, { state: 'fall', fx: it.x, fy: lineY(it.x), vy: -120, r: it.a, k: 0 });
-    // They all land in one heap, between the buttons and the caption.
-    const lie = queue.length % 2 ? 1.32 : -1.4; it.lie = lie; it.land = H - (W < 600 ? floorPad() + 34 : 118 * scale) - queue.length * 12 * scale; it.to = (W < 600 ? W * 0.62 : W * 0.48) + Math.sin(lie) * 70 * scale + (queue.length - 1) * 26 * scale;
-    queue.push(it); wait = 1.5; v[node(it.x)] -= 500; box.append(chat);
+    // Each lands on the card that says what to do about it.
+    const card = cards()[all.indexOf(it.d)], b = box.getBoundingClientRect(), c = card?.getBoundingClientRect();
+    Object.assign(it, { card, left: 1, lie: it.x > W / 2 ? 0.5 : -0.5, to: c ? c.left - b.left + c.width / 2 : it.x, land: c ? c.top - b.top - 40 * scale : H + 60 });
+    if (it.fix) queue.push(it); wait = 1.4; v[node(it.x)] -= 500; chat.classList.remove('on');
   }
+  const mark = (card) => { if (!card) return; card.classList.remove('hit'); void card.offsetWidth; card.classList.add('hit'); };
 
   function step(dt) {
     const c = 40000, lap = new Float32Array(N);
@@ -92,8 +98,8 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
         it.w += (-58 * (it.a - slope * 0.55) + v[i] * 0.045 * (i % 2 ? 1 : -1)) * dt; it.w *= 1 - 2.6 * dt; it.a += it.w * dt; it.a = Math.max(-1.1, Math.min(1.1, it.a));
         if (it.bad) { if (Math.abs(v[i]) > 230) it.wear += Math.abs(v[i]) * dt; if (it.wear > 95) drop(it); }
       } else if (it.state === 'fall') {
-        it.vy += 1900 * dt; it.fy += it.vy * dt; it.k += dt; it.fx += (it.to - it.fx) * Math.min(1, 6.5 * dt); it.r += (it.lie - it.r) * Math.min(1, 7 * dt);
-        if (it.fy > it.land) { it.fy = it.land; if (it.vy > 240) it.vy *= -0.25; else if (it.k > 1) it.state = 'down'; }
+        if (it.fy < it.land) { it.vy += 1900 * dt; it.fy += it.vy * dt; it.fx += (it.to - it.fx) * Math.min(1, 7 * dt); it.r += (it.lie - it.r) * Math.min(1, 7 * dt); if (it.fy >= it.land) { mark(it.card); note(it.x, 0.7); } }
+        else { it.fy += 160 * dt; it.left -= dt * 4; if (it.left <= 0) { it.left = 0; it.state = 'gone'; } }
       }
     }
   }
@@ -113,7 +119,8 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
       }
     } else if ((worker.left -= dt) <= 0) { chat.classList.remove('on'); queue.sort((a, b) => a.x - b.x); worker.job = queue.shift() ?? null; worker.mode = 'walk'; }
   }
-  function done() { const left = items.some((i) => i.bad); shakeButton.textContent = left ? 'Shake the wire' : 'Hang them again'; if (!left) told('The bad ones fell off. A lineworker hung up what to use instead.'); }
+  const hanging = () => items.some((i) => i.bad && i.state === 'up');
+  function done() { shakeButton.textContent = hanging() ? 'Shake the wire' : 'Hang them again'; if (!hanging()) told(end); }
 
   function loop(now) {
     raf = 0; const dt = Math.min(0.05, (now - last) / 1000 || 0.016); last = now; acc += dt;
@@ -121,7 +128,7 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     if (shaking < 0) shaking = 0;
     crewStep(dt); draw();
     let e = 0; for (let i = 0; i < N; i++) e += Math.abs(v[i]) + Math.abs(y[i]) * 4; for (const it of items) e += it.state === 'fall' ? 1e4 : it.state === 'up' ? (Math.abs(it.w) + Math.abs(it.a)) * 60 : 0;
-    if (e < 110 && !grab && !worker && !queue.length && !shaking) { y.fill(0); v.fill(0); items.forEach((i) => { i.w = 0; }); live = false; draw(); return; }
+    if (e < 110 && !grab && !worker && !queue.length && !shaking) { if (items.some((i) => i.state === 'gone')) done(); y.fill(0); v.fill(0); items.forEach((i) => { i.w = 0; }); live = false; draw(); return; }
     wake();
   }
   function wake() { live = true; if (!raf && seen && !document.hidden) { raf = requestAnimationFrame(loop); } }
@@ -138,18 +145,20 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.13 * loud, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0006, t + 1.3); low.connect(g).connect(ctx.destination);
     for (const [k, type] of [[1, 'triangle'], [1.004, 'sawtooth']]) { const o = ctx.createOscillator(), m = ctx.createGain(); m.gain.value = type === 'sawtooth' ? 0.22 : 0.9; o.type = type; o.frequency.value = f * k; o.connect(m).connect(low); o.start(t); o.stop(t + 1.35); }
   }
-  shakeButton.hidden = !ITEMS.some((i) => i.fix);
   soundButton.addEventListener('click', () => { on = !on; soundButton.textContent = on ? 'Sound on' : 'Sound off'; soundButton.setAttribute('aria-pressed', on); if (on) { unlock(); note(W / 2); } });
 
-  const swapAll = (fixed) => { for (const it of items) if (it.fix) { it.state = 'up'; it.fixed = fixed; it.look = fixed ? it.fix : it.d; it.wear = 0; dress(it, it.look); pegs(it); it.a = still ? 0 : 0.5; } queue = []; };
+  const swapAll = (fixed) => { for (const it of items) if (it.d.c === 'red') { if (fixed && !it.fix) { it.state = 'gone'; continue; } it.state = 'up'; it.fixed = fixed; it.look = fixed ? it.fix : it.d; it.wear = 0; dress(it, it.look); pegs(it); it.a = still ? 0 : 0.5; } queue = []; };
   shakeButton.addEventListener('click', () => {
     unlock();
     if (worker || queue.length) { shaking = still ? 0 : 0.5; note(W * 0.4); start(); return; }
-    if (!items.some((i) => i.bad)) { swapAll(false); done(); note(W * 0.7); if (still) draw(); else { v[Math.round(N / 2)] = 900; start(); } return; }
+    if (!hanging()) { swapAll(false); done(); note(W * 0.7); if (still) draw(); else { v[Math.round(N / 2)] = 900; start(); } return; }
     if (still) { swapAll(true); draw(); done(); return; }
-    shaking = 0.95; [0.2, 0.45, 0.72].forEach((p, k) => setTimeout(() => note(W * p), k * 110));
-    items.filter((i) => i.bad).forEach((it, k) => setTimeout(() => drop(it), 420 + k * 170)); start();
+    shake();
   });
+  function shake() {
+    shaking = 0.95; [0.2, 0.45, 0.72].forEach((p, k) => setTimeout(() => note(W * p), k * 110));
+    items.filter((i) => i.bad).forEach((it, k) => setTimeout(() => { if (items.includes(it)) drop(it); }, 420 + k * 170)); start();
+  }
 
   if (!still) {
     const at = (e) => { const r = svg.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
@@ -171,8 +180,14 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     });
     const let_go = (e) => {
       if (grab?.id !== e.pointerId) return; const { i, top } = grab, x = i * dx; grab = null; svg.style.cursor = '';
-      if (top < 8) v[i] += 950; note(x, Math.min(1, 0.5 + top / 120));
-      if (top > 45) for (const it of items) if (it.bad && Math.abs(it.x - x) < 150) drop(it);
+      if (top < 8) {
+        v[i] += 950;
+        // A tap says what the thing is, and points to its card.
+        const it = items.find((o) => o.state === 'up' && Math.abs(o.x - was.x) < SHAPE[o.s].w * scale);
+        if (it && !worker && !queue.length) { say(it.fixed ? `${it.fix.n.join(' ')}: ${it.fix.t.join(' ').toLowerCase()}.` : it.say, it.x); clearTimeout(chatOff); chatOff = setTimeout(() => { if (!worker) chat.classList.remove('on'); }, 4200); if (it.bad) mark(cards()[all.indexOf(it.d)]); }
+      }
+      note(x, Math.min(1, 0.5 + top / 120));
+      if (top > 45) for (const it of items) if (it.bad && it.state === 'up' && Math.abs(it.x - x) < 150) drop(it);
       wait = Math.max(wait, 1.2); start();
     };
     for (const n of ['pointerup', 'pointercancel']) svg.addEventListener(n, let_go);
@@ -180,5 +195,13 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     document.addEventListener('visibilitychange', () => { if (!document.hidden && live) { last = performance.now(); wake(); } });
   }
   const hello = () => { if (!still && !live) { v[Math.round(N * 0.3)] = 1100; start(); } };
-  return { size, hello };
+  /** Hangs up something else. `shaken` shakes it once it is up; `words` are read out when the bad ones are gone. */
+  function hang(next, { on, words, shaken = false }) {
+    all = next; cards = on; end = words; items = []; shaking = 0; grab = null; size(); chat.classList.remove('on');
+    shakeButton.hidden = !all.some((i) => i.c === 'red'); shakeButton.textContent = 'Shake the wire';
+    if (still) return;
+    items.forEach((it, k) => { it.a = k % 2 ? 0.5 : -0.5; }); v[Math.round(N / 2)] = 700; start();
+    if (shaken && hanging()) { const mine = items; setTimeout(() => { if (items === mine && !grab) shake(); }, 1100); }
+  }
+  return { size, hello, hang };
 }

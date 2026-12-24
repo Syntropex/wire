@@ -1,5 +1,6 @@
 // The check in the page: compares a pasted list with Wire's feed (/v1/check.json), here in the browser. Pure: no
-// page, no network. versions.js is the daily check's own code for comparing versions.
+// page, no network. versions.js and commands.js are the daily check's own code.
+import { addressed, installs, notebook } from './commands.js';
 import { affects, compare, normal, parse } from './versions.js';
 
 const NAME = /^(@[\w.~-]+\/)?[A-Za-z0-9_][\w.~-]{0,119}$/;
@@ -88,6 +89,64 @@ const project = (t) => t.split(/^(?=\[)/m).flatMap((part) => {
   return want ? [...part.matchAll(/^([\w.-]+)\s*=\s*\[((?:[^\]"']|"[^"\n]*"|'[^'\n]*')*)\]/gm)].filter((m) => want.test(m[1])).flatMap((m) => [...m[2].matchAll(/["']([^"'\n]+)["']/g)].map((d) => d[1])) : [];
 });
 
+/** Model names that code asks for, by the daily check's rule: a whole quoted string, or a whole value in YAML or TOML. */
+export function modelsIn(text, known) {
+  const out = new Map();
+  text.split('\n').forEach((line, i) => {
+    if (line.length > 2000) return;
+    const said = [...line.matchAll(/(["'`])([^"'`\s]{2,100})\1/g)].map((m) => m[2]), value = /^\s*-?\s*[\w.-]*model[\w.-]*\s*[:=]\s*([\w./:-]+)\s*(#.*)?$/i.exec(line);
+    for (const v of value ? [...said, value[1]] : said) {
+      const id = known.has(v) ? v : v.split('/').pop();
+      if (known.has(id) && !out.has(id) && ((id.length >= 6 && /\d/.test(id)) || /model|engine|deployment/i.test(line))) out.set(id, i + 1);
+    }
+  });
+  return out;
+}
+
+const CODE = /\.(m?[jt]sx?|cjs|cts|mts|py|go|rb|java|kt|php|rs|cs|swift|vue|svelte|astro|html?)$/i, SHELL = /^(Dockerfile|Containerfile)([.-].+)?$|\.(Dockerfile|sh|bash)$/i;
+const LOCK = /^(package-lock\.json|npm-shrinkwrap\.json|pnpm-lock\.yaml|yarn\.lock|bun\.lock|deno\.lock|uv\.lock|poetry\.lock|pdm\.lock|Pipfile\.lock)$/;
+const LIST = /^(package\.json|pyproject\.toml|\.?mcp\.json|mcp_config\.json|claude_desktop_config\.json)$|requirements[^/]*\.(txt|in)$/i;
+export const SKIP = new Set(['node_modules', '.git', 'dist', 'build', 'out', 'vendor', 'venv', '.venv', 'env', '__pycache__', '.next', 'target', 'coverage', '.tox', '.cache', 'site-packages']);
+/** Whether a file in a dropped folder is worth opening, and how large it may be. Never a .env file. */
+export function wanted(path) {
+  const base = path.split('/').pop();
+  if (/^\.env/i.test(base)) return 0;
+  if (LOCK.test(base)) return 4e7;
+  return LIST.test(base) || /(^|\/)requirements\/[^/]+\.(txt|in)$/i.test(path) ? 2e6 : CODE.test(base) || SHELL.test(base) || /\.(ipynb|ya?ml|toml|json)$/i.test(base) ? 524288 : 0;
+}
+
+/** Reads one file, by what it is called and what is in it. */
+export function file(path, text, feed) {
+  const base = path.split('/').pop(), t = text.replace(/\r\n?/g, '\n'), named = (list, models = new Map()) => {
+    const packages = list.filter(([, n]) => NAME.test(n)).map(([eco, name, version]) => ({ eco, name, spec: version ?? null, exact: true, where: path }));
+    return { kind: 'code', packages, models: [...models.keys()], at: new Map([...models].map(([id, line]) => [id, `${path}:${line}`])), odd: [] };
+  };
+  if (SHELL.test(base)) return named(installs(t));
+  if (CODE.test(base)) return named(/\.(py|go|rb|java|kt|php|rs|cs|swift)$/i.test(base) ? [] : addressed(t), modelsIn(t, feed.models));
+  if (/\.ipynb$/i.test(base)) return named(notebook(t), modelsIn(t, feed.models));
+  if (/\.ya?ml$/i.test(base) && !LOCK.test(base)) return named(/^\s*(-\s+)?(runs-on|run|script|steps):/m.test(t) ? installs(t) : [], modelsIn(t, feed.models));
+  if (/\.toml$/i.test(base) && base !== 'pyproject.toml') return named([], modelsIn(t, feed.models));
+  const got = read(t, feed);
+  if (got.broken) return got;
+  // Any other JSON file is only looked through for model names, by the rule for code.
+  if (/\.json$/i.test(base) && !LOCK.test(base) && !LIST.test(base) && got.kind === 'json') return named([], modelsIn(t, feed.models));
+  return { ...got, packages: got.packages.map((p) => ({ ...p, where: path })), at: new Map(got.models.map((id) => [id, path])) };
+}
+
+/** Several files as one list. What a lock file says is installed counts, and not the range a package.json asks for. */
+export function join(all) {
+  const locked = new Set(all.filter((r) => r.kind === 'lock').flatMap((r) => r.packages.map((p) => `${p.eco}:${normal(p.eco, p.name)}`)));
+  const packages = new Map(), at = new Map();
+  for (const r of all) {
+    for (const p of r.packages) {
+      const key = `${p.eco}:${normal(p.eco, p.name)}`, one = `${key}@${p.spec ?? ''}`;
+      if (!packages.has(one) && (r.kind === 'lock' || !locked.has(key) || (p.exact && p.spec))) packages.set(one, p);
+    }
+    for (const [id, where] of r.at ?? []) if (!at.has(id)) at.set(id, where);
+  }
+  return { packages: [...packages.values()], models: [...at.keys()], at, odd: all.flatMap((r) => r.odd) };
+}
+
 /** Reads a pasted list into { packages: [{ eco, name, spec, exact }], models: [id], odd: [line], kind }. */
 export function read(text, feed) {
   const packages = new Map(), models = new Set(), odd = [];
@@ -99,11 +158,26 @@ export function read(text, feed) {
     for (const [, name, version] of t.matchAll(lock[2])) add(lock[1], name, version.trim(), true);
     return { kind: 'lock', packages: [...packages.values()], models: [], odd };
   }
+  // A pasted Dockerfile or workflow: what its commands install.
+  if (/^FROM \S+/m.test(t) && /^(RUN|CMD|COPY|ENTRYPOINT|WORKDIR) /m.test(t) || /^\s*runs-on:/m.test(t)) {
+    for (const [eco, name, version] of installs(t)) add(eco, name, version, true);
+    return { kind: 'code', packages: [...packages.values()], models: [...modelsIn(t, feed.models).keys()], odd };
+  }
   if (/^\[(project|build-system|dependency-groups|tool\.[^\]]+)\]/m.test(t)) t = project(t).join('\n');
   else if (/^[{[]/.test(t)) {
     let j;
     try { j = JSON.parse(t); } catch { return { broken: true }; }
     let kind = 'json';
+    const deno = j.npm ?? (j.version && !j.lockfileVersion ? j.packages?.npm : null);
+    if (j.version && deno && typeof deno === 'object' && !j.name) {
+      // A key may end with the packages it was resolved beside: name@1.2.3_other@4.5.6
+      for (const k of Object.keys(deno)) { const m = /^((?:@[^/@]+\/)?[^@/]+)@([^_]+)/.exec(k); if (m) add('npm', m[1], m[2], true); }
+      return { kind: 'lock', packages: [...packages.values()], models: [], odd };
+    }
+    if (Array.isArray(j.cells)) {
+      for (const [eco, name, version] of notebook(t)) add(eco, name, version, true);
+      return { kind: 'code', packages: [...packages.values()], models: [...modelsIn(t, feed.models).keys()], odd };
+    }
     if (j.lockfileVersion || (j.packages && typeof j.packages === 'object' && '' in j.packages)) {
       kind = 'lock';
       for (const [at, p] of Object.entries(j.packages ?? {})) { const i = at.lastIndexOf('node_modules/'); if (i >= 0 && !p?.link) add('npm', p?.name ?? at.slice(i + 13), p?.version, true); }
@@ -165,7 +239,7 @@ export function run(input, feed, now = Date.now()) {
   for (const p of input.packages) {
     const key = `${p.eco}:${normal(p.eco, p.name)}`, all = feed.by.get(key) ?? [];
     if (!feed.known.has(key)) { outside.push(p.name); continue; }
-    if (feed.dropped.has(key)) bad.push({ type: 'dropped', rank: 2.5, name: p.name, eco: p.eco, url: feed.dropped.get(key) });
+    if (feed.dropped.has(key)) bad.push({ type: 'dropped', rank: 2.5, name: p.name, eco: p.eco, where: p.where, url: feed.dropped.get(key) });
     if (!all.length) { if (!feed.dropped.has(key)) clean.push(p.name); continue; }
     const can = p.exact ? (p.spec ? { exact: p.spec } : null) : allows(p.eco, p.spec), version = can?.exact;
     if (version && parse(p.eco, version)) {
@@ -173,16 +247,16 @@ export function run(input, feed, now = Date.now()) {
       if (on.length) {
         const list = on.map((x) => x.a).sort((a, b) => b.malicious - a.malicious || RANK[a.severity] - RANK[b.severity] || b.exploited - a.exploited);
         const top = on.map((x) => x.r.fixed).filter(Boolean).sort((a, b) => compare(p.eco, b, a))[0];
-        bad.push({ type: 'hole', rank: list[0].malicious ? -1 : list.some((a) => a.exploited) ? -0.5 : RANK[list[0].severity], name: p.name, eco: p.eco, version, list, ...safe(p.eco, top ?? null, all) });
-      } else if (hits.some((x) => x.r === null)) maybe.push({ name: p.name, eco: p.eco, spec: p.spec, n: hits.filter((x) => x.r === null).length });
+        bad.push({ type: 'hole', rank: list[0].malicious ? -1 : list.some((a) => a.exploited) ? -0.5 : RANK[list[0].severity], name: p.name, eco: p.eco, version, where: p.where, list, ...safe(p.eco, top ?? null, all) });
+      } else if (hits.some((x) => x.r === null)) maybe.push({ name: p.name, eco: p.eco, where: p.where, spec: p.spec, n: hits.filter((x) => x.r === null).length });
       else clean.push(`${p.name} ${version}`);
       continue;
     }
     const near = can?.spans ? all.filter((a) => can.spans.some((s) => touches(p.eco, a, s))) : all;
-    if (near.length) maybe.push({ name: p.name, eco: p.eco, spec: p.spec, n: near.length, malicious: near.some((a) => a.malicious) }); else clean.push(`${p.name} ${p.spec}`);
+    if (near.length) maybe.push({ name: p.name, eco: p.eco, where: p.where, spec: p.spec, n: near.length, malicious: near.some((a) => a.malicious) }); else clean.push(`${p.name} ${p.spec}`);
   }
   const today = Date.parse(new Date(now).toISOString().slice(0, 10));
-  for (const id of input.models) { const m = feed.models.get(id), left = Math.round((Date.parse(m.date) - today) / 864e5); bad.push({ type: 'model', rank: left < 0 ? 0 : left <= 30 ? 0.5 : left <= 90 ? 2 : 3.5, ...m, left }); }
+  for (const id of input.models) { const m = feed.models.get(id), left = Math.round((Date.parse(m.date) - today) / 864e5); bad.push({ type: 'model', rank: left < 0 ? 0 : left <= 30 ? 0.5 : left <= 90 ? 2 : 3.5, ...m, left, where: input.at?.get(id) }); }
   bad.sort((a, b) => a.rank - b.rank);
   return { bad, maybe, clean, outside: [...new Set(outside)], odd: input.odd };
 }

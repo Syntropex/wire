@@ -31,7 +31,7 @@ ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" 
 <body>
 <a class="skip" href="#main">Skip to the page</a>
 <header class="bar"><div class="names"><a class="lab" href="https://syntropex.tech/"><picture><source media="(max-width: 900px)" srcset="/favicon.svg" width="30" height="30"><img src="/brand/syntropex.svg" alt="Syntropex home page" width="110" height="28"></picture></a><a class="name" href="/">Wire</a></div>
-<nav aria-label="Main"><a href="/#urgent">Urgent</a><a href="/#add">Set it up</a><a href="/#news">News</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a class="wide" href="${REPO}">GitHub</a></nav></header>
+<nav aria-label="Main"><a href="/#check">Check</a><a href="/#urgent">Urgent</a><a href="/#add">Set up</a><a class="wide" href="/#news">News</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a class="wide" href="${REPO}">GitHub</a></nav></header>
 <main id="main">
 ${body}
 </main>
@@ -65,13 +65,17 @@ const title = (i) => (i.ends ? i.title.replace(` on ${longDay(i.ends)}`, '') : i
 const row = (i) => `<li><div><a href="${link(i.source)}">${h(title(i))}</a>${i.exploited ? '<p class="hot">Attackers are using this now.</p>' : ''}${i.action ? `<p>${i.severity ? `<b class="level ${h(i.severity)}">${h(i.severity[0].toUpperCase() + i.severity.slice(1))}.</b> ` : ''}${i.ends ? `${h(longDay(i.ends))}. ` : ''}${h(i.action)}</p>` : ''}</div>
 ${when(i)}</li>`;
 
+/** Several holes in one package are one thing to do, with each of them inside. */
+const group = (i) => `<li class="many"><details><summary><span><b>${h(i.title)}</b><span><b class="level ${h(i.severity)}">${h(i.severity[0].toUpperCase() + i.severity.slice(1))}.</b> ${h(i.action)}</span></span>${when(i)}</summary><ul class="plain">${i.same.map(row).join('')}</ul></details></li>`;
+const rows = (list) => list.map((i) => (i.same ? group(i) : row(i))).join('');
+
 const first = (i) => `<li><b>${h(i.name)}</b><p>${h(i.what)}</p><p class="act">${h(i.act)}</p><p class="d">${when({ ...i, section: i.ends ? 'shutdowns' : 'security' })}<a href="${link(i.source)}">Source<span class="sr"> for ${h(i.name)}</span></a></p></li>`;
 
 function section(id, title, lede, list, most) {
   const first = list.slice(0, most), more = list.slice(most, most + 40);
   return `<section id="${id}" aria-labelledby="${id}-title"><h3 id="${id}-title">${h(title)}</h3><p>${h(lede)}</p>
-${first.length ? `<ul class="plain">${first.map(row).join('')}</ul>` : '<p class="none">Nothing new lately.</p>'}
-${more.length ? `<details><summary>Show ${more.length} more</summary><ul class="plain">${more.map(row).join('')}</ul></details>` : ''}
+${first.length ? `<ul class="plain">${rows(first)}</ul>` : '<p class="none">Nothing new lately.</p>'}
+${more.length ? `<details><summary>Show ${more.length} more</summary><ul class="plain">${rows(more)}</ul></details>` : ''}
 <p class="feeds"><a href="/${id}.xml" aria-label="${h(title)}: RSS">RSS</a><a href="/v1/${id}.json" aria-label="${h(title)}: data">Data</a></p></section>`;
 }
 
@@ -79,43 +83,40 @@ const copy = (text, label) => `<div class="cp"><code>${h(text)}</code><button ty
 
 const ask = (q, a) => `<details name="ask"><summary>${q}</summary>${a}</details>`;
 
-export function home({ all, status, missing, urgent, line, tools, servers, site }) {
+export function home({ all, status, missing, urgent, security = all.filter((i) => i.section === 'security'), line, tools, servers, site }) {
   const of = (s) => all.filter((i) => i.section === s);
-  // The page leads with well-known tools and malicious releases; small servers' holes are in the feed and the check.
-  const security = of('security').sort((a, b) => Boolean(b.tool || b.malicious) - Boolean(a.tool || a.malicious));
   return shell({
     title: 'Wire: shake the bad ones out of your project', path: '/', site, index: true, home: true,
     description: 'A free daily check for the AI tools your project depends on: security holes, malicious releases and model shutdowns. It runs on your computer and sends nothing about your project.',
     body: `${stale(status, missing)}
 <section class="hero"><h1>Shake out the <span class="bad">bad</span> ones</h1>
 <div class="say"><p>Wire is a free daily check for the AI tools your project depends on. It finds security holes, malicious releases and models about to shut down, and tells you the fix.</p>
-<div class="start"><p class="go"><button type="button" class="btn" data-copy-from="setup">Copy the setup prompt</button><a class="link" href="#check">Check a file here</a></p>
+<div class="start"><p class="go"><button type="button" class="btn" data-copy-from="setup">Copy the setup prompt</button></p>
 <p class="hint">Paste the prompt into your AI assistant to set it up.</p></div></div>
-<div class="toy" id="toy" data-line="${h(JSON.stringify(line))}"><svg id="line" aria-hidden="true"></svg><p id="chat" class="chat" aria-hidden="true"></p>
-<ul class="hung">${line.map((i) => `<li>${h(i.say)}</li>`).join('')}</ul>
-<div class="ctl" hidden><button type="button" id="shake" class="btn ink">Shake the wire</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button></div></div>
+<div class="toy" id="toy" data-line="${h(JSON.stringify(line))}"><svg id="line" aria-hidden="true"></svg><p id="chat" class="chat" aria-hidden="true"></p></div>
+<div class="ctl" id="check" hidden><p class="shake"><button type="button" id="shake" class="btn ink">Shake the wire</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button></p>
+<p class="yours"><b id="yours-t">Now hang yours up</b><label class="btn line file">Open files<input type="file" id="file" multiple aria-describedby="yours-d"></label><button class="btn line" type="button" id="write" aria-expanded="false" aria-controls="box">Paste a list</button><button class="link" type="button" id="sample">Try an example</button></p>
+<p class="safe" id="yours-d">Lock files, <code>package.json</code>, <code>requirements.txt</code>, MCP settings or code<span class="mouse">, or drop your whole folder here</span>. It is compared in this page and never sent.</p>
+<form class="box" id="box" novalidate hidden><label for="paste">Package names with versions, or a whole file. One per line works.</label>
+<textarea id="paste" rows="6" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="litellm==1.82.8&#10;openai==3.76.0&#10;gpt-4o"></textarea>
+<p><button class="btn" type="submit">Check it</button></p></form></div>
+<noscript><p class="nojs">Checking your own files here needs JavaScript, because it runs in your browser. The daily check does not.</p></noscript>
 </section>
+
+<section class="mine" id="mine" aria-labelledby="mine-t" hidden></section>
 
 <section class="urgent" id="urgent" aria-labelledby="urgent-t">
 <div class="top"><h2 id="urgent-t">Urgent now</h2><p>Updated ${time(status.updated)}. <a href="#news">See all the news</a></p></div>
 ${urgent.length ? `<ul class="first">${urgent.map(first).join('')}</ul>` : '<p class="none">Nothing urgent right now.</p>'}
 </section>
 
-<section class="check" id="check" aria-labelledby="check-t">
-<h2 id="check-t">Check your project</h2>
-<div class="ways">
-<form class="box" id="box" novalidate><h3>Right now, here</h3>
-<p>Paste or open a lock file, <code>package.json</code>, <code>requirements.txt</code>, MCP settings or model names. It is compared in this page and never sent.</p>
-<label for="paste" class="sr">Your list</label>
-<textarea id="paste" rows="7" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="litellm==1.82.8&#10;openai==3.76.0&#10;gpt-4o"></textarea>
-<div class="acts"><button class="btn" type="submit">Check it</button><label class="link file">Open a file<input type="file" id="file"></label><button class="link" type="button" id="sample">Try an example</button></div>
-<noscript><p>This box needs JavaScript, because the check runs in your browser. The daily check does not.</p></noscript>
-<div id="out" role="status" aria-live="polite"></div></form>
-<div class="add" id="add"><h3>Every day, by itself</h3>
-<p>Free, with no account and no key. It speaks up only when something new affects you.</p>
+<section class="add" id="add" aria-labelledby="add-t">
+<div><h2 id="add-t">Have it checked every day</h2>
+<p>Wire looks at your project once a day, on your computer, and speaks up only when something new affects you. Free, with no account and no key.</p>
 <button type="button" class="btn white" data-copy-from="setup">Copy the setup prompt</button>
-<details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details>
-<p class="or">Or run it once in your project’s folder, with Node 18 or later:</p>${copy(TRY, 'the command to try it once')}
+<p>Paste it into your AI assistant. It explains Wire, adds it, and changes nothing in your project without asking.</p>
+<details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details></div>
+<div><p class="or">Run it once in your project’s folder, with Node 18 or later:</p>${copy(TRY, 'the command to try it once')}
 <p class="or">Or add it yourself:</p>
 <details name="agent"><summary>Claude Code</summary>
 <p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace. Enter this, add Wire, and start a new chat.</p>${copy('Syntropex/wire', 'the marketplace')}
@@ -131,7 +132,7 @@ ${urgent.length ? `<ul class="first">${urgent.map(first).join('')}</ul>` : '<p c
 <p>Run this in your terminal, then ask for a Wire check:</p>${copy('npx skills add Syntropex/wire', 'the command for other agents')}
 <p>That installer is made by Vercel, and counts installs.</p>
 <p>For a daily check, give this to your agent’s scheduled tasks:</p>${copy(ASK, 'the request')}</details></div>
-</div></section>
+</section>
 
 <section class="news" id="news" aria-labelledby="news-t">
 <div class="top"><h2 id="news-t">All the news</h2><p>For ${tools.filter((t) => t.npm.length + t.pypi.length).length} well-known AI tools and ${servers.toLocaleString('en-US')} published MCP packages, every hour.</p></div>

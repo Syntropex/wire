@@ -87,19 +87,27 @@ not the lab's Graphite: white, cobalt and black, in Anybody and Familjen Grotesk
 wrong**.
 
 - **Urgent and useful first** (the owner, December 24, 2026, of the first version: "a bit messy and most of the
-  important and urgent stuff and ease of access stuff is at the very bottom"). The first screen has the setup prompt and
-  the start of "Urgent now": the newest malicious release, the newest serious hole and the next two shutdowns
-  (`urgent` in `src/line.mjs`). Then checking a project, here or every day, side by side. All the news and the
-  questions come after. Keep the page short, straight and in that order.
-- **The wire** is on the first screen only. Things from today's feed hang on it like washing. Shake it, or pluck it, and
-  the bad ones fall off; a lineworker hangs up what to use instead. `src/line.mjs` picks them at each build and asks the
-  check about each, so the page never says more than the check would, and a new version with a known hole is never hung
-  up as good. `site/toy.js` moves it: one loop, stopped at rest, off screen and on a hidden tab. Sound is made only after
-  a press. Reduced motion swaps them with no movement, and with no script the same things are a plain list.
-- **Right now, here.** A pasted list or a lock file is compared in the browser with `/v1/check.json`, the daily check's
-  own list. Nothing pasted is sent. `site/check.js` reads the paste and `site/versions.js` is a link to the check's
-  code for comparing versions. It reads fewer kinds of file than the check. Tests hold the two to the same answers. It
-  says what it could not tell, and when the list is old, as the check does.
+  important and urgent stuff and ease of access stuff is at the very bottom"). The first screen has the setup prompt, the
+  wire with the controls for checking your own files, and the start of "Urgent now". Then having it checked every day,
+  all the news, and the questions. Keep the page short, straight and in that order.
+- **The wire is the check** (the owner, the same day: "make the wire function better or more logical"). It hangs in one
+  place, and what falls off it is always explained right under it. At first the red things on it are exactly the "Urgent
+  now" cards (`urgent` and `hang` in `src/line.mjs`): the newest malicious release, the newest serious hole and the next
+  two shutdowns. When someone opens files, drops a folder or pastes a list, their own packages hang there instead. Shaken,
+  each red thing falls onto its own card, and a lineworker hangs up what to use instead, if there is anything. A tap says
+  what a thing is. `site/pieces.js` turns findings into things to hang, for both. What is said of the news is what the
+  daily check finds, and a new version with a known hole is never hung up as good.
+- `site/toy.js` moves the wire: one loop, stopped at rest, off screen and on a hidden tab. Sound is made only after a
+  press. Reduced motion swaps the things with no movement. With no script the wire is gone, and the cards say it all.
+- **Checking your own files.** `site/check.js` reads them in the browser and compares them with `/v1/check.json`, the daily
+  check's own list. Nothing is sent. `site/versions.js` and `site/commands.js` are links to the check's own code; the
+  build copies them, with the one thing `commands` asks Node for replaced (`inBrowser`), and fails if they ever need more.
+  A folder is read by the check's rules for what to skip, and a `.env` file is never opened. The lock file counts, not the
+  range in `package.json`. It does not look at programs installed on the computer, settings in the home folder, or
+  Codex's settings, which the daily check does. Tests hold the two to the same answers. It says what it could not tell,
+  and when the list is old, as the check does.
+- **Several holes in one package are one row** in the security news (`grouped`), with each of them inside. The feeds and
+  the data still have them one by one.
 - The content security policy allows no script, style or font from anywhere else, and none written into the page.
 
 `node art/pictures.mjs` retakes the pictures in the README and the card a shared link shows.

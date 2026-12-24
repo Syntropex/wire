@@ -31,8 +31,8 @@ and adds nothing to your project. Put a folder after it to check that one, or `-
 
 ### Look without adding anything
 
-[Paste a lock file or a list](https://wire.syntropex.tech/#check) on the page. It is compared in your browser, and
-nothing you paste is sent.
+[Open your files, drop your project's folder or paste a list](https://wire.syntropex.tech/#check) on the page. They
+are compared in your browser, and nothing is sent. It never opens `.env` files.
 
 ### Let your assistant do it
 
