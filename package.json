@@ -1,12 +1,14 @@
 {
-  "name": "wire",
+  "name": "@syntropex/wire",
   "version": "0.5.0",
-  "private": true,
   "description": "Does anything today affect your project? A daily check of the AI tools it depends on.",
+  "homepage": "https://wire.syntropex.tech",
+  "repository": { "type": "git", "url": "git+https://github.com/Syntropex/wire.git" },
   "license": "MIT",
   "type": "module",
   "bin": { "wire": "plugin/skills/check/check.mjs" },
   "files": ["plugin"],
+  "publishConfig": { "access": "public" },
   "engines": { "node": ">=18" },
   "scripts": {
     "gather": "node src/gather.mjs",

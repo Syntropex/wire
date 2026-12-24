@@ -1,0 +1,32 @@
+# Publishes the check to npm as @syntropex/wire, by hand only: Actions, "Publish to npm", Run workflow, on main.
+# It tests first, then publishes the version in package.json (raise it there and in plugin.json together).
+#
+# npm can only trust a workflow for a package that exists, so the first version needs the NPM_TOKEN secret: a
+# short-lived token from the `syntropex` npm account. After that, on npmjs.com: the package, Settings, Trusted
+# Publisher, GitHub Actions, Syntropex / wire / publish.yml; then delete the token and the secret.
+name: Publish to npm
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - run: node --test test/*.test.mjs
+      # Trusted publishing needs npm 11.5.1 or later.
+      - run: npm install -g npm@11 && node --version
+      - run: |
+          if [ -n "$NODE_AUTH_TOKEN" ]; then echo '//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}' > ~/.npmrc; fi
+          npm publish --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

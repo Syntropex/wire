@@ -20,14 +20,14 @@ It works with the assistant you already use.
 
 ### Try it once
 
-In your project's folder, with Node 18 or later and Git:
+In your project's folder, with Node 18 or later:
 
 ```
-npx github:Syntropex/wire
+npx @syntropex/wire
 ```
 
-It downloads this repository, checks the folder you are in, and adds nothing to your project. Put a folder after it to
-check that one, or `--help` to see the rest.
+It downloads the check from [npm](https://www.npmjs.com/package/@syntropex/wire), looks at the folder you are in,
+and adds nothing to your project. Put a folder after it to check that one, or `--help` to see the rest.
 
 ### Let your assistant do it
 

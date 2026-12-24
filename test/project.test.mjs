@@ -144,5 +144,6 @@ test('which files are beside the app: tests, docs, examples and issue templates'
 test('the one-line command runs the check, and brings only the plugin', () => {
   const pkg = JSON.parse(fs.readFileSync(new URL('../package.json', import.meta.url)));
   assert.deepEqual([pkg.bin, pkg.files, pkg.dependencies], [{ wire: 'plugin/skills/check/check.mjs' }, ['plugin'], undefined]);
+  assert.deepEqual([pkg.name, pkg.private, pkg.version], ['@syntropex/wire', undefined, JSON.parse(fs.readFileSync(new URL('../plugin/.claude-plugin/plugin.json', import.meta.url))).version], 'one version in both places');
   assert.match(fs.readFileSync(new URL('../plugin/skills/check/check.mjs', import.meta.url), 'utf8'), /^#!\/usr\/bin\/env node\n/);
 });

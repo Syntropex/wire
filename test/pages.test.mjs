@@ -53,3 +53,8 @@ test('the page and the README give the one-line command, and say how Wire sits b
   assert.ok(readme.includes(`\n${TRY}\n`));
   for (const text of [page([]), readme]) assert.match(text, /Already use Dependabot\?[^]{0,60}Keep it\./);
 });
+
+test('no script is added to the pages on the way', () => {
+  const headers = fs.readFileSync(new URL('../site/_headers', import.meta.url), 'utf8');
+  for (const path of ['/', '/unconfirmed']) assert.match(headers, new RegExp(`^${path}\\n(  .*\\n)*?  Cache-Control: .*no-transform$`, 'm'), path);
+});
