@@ -98,6 +98,20 @@
   "url": "https://arxiv.org/abs/2612.29238"
  },
  {
+  "id": "2612.31362",
+  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+  "votes": 61,
+  "date": "2026-12-22T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31362"
+ },
+ {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 59,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
@@ -147,13 +161,6 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
-  "id": "2612.31362",
-  "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-  "votes": 48,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31362"
- },
- {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
@@ -166,13 +173,6 @@
   "votes": 46,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
- },
- {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 46,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.29005",
@@ -252,6 +252,13 @@
   "url": "https://arxiv.org/abs/2612.37602"
  },
  {
+  "id": "2612.39625",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "votes": 29,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39625"
+ },
+ {
   "id": "2612.36271",
   "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
   "votes": 27,
@@ -259,24 +266,17 @@
   "url": "https://arxiv.org/abs/2612.36271"
  },
  {
+  "id": "2612.34691",
+  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+  "votes": 27,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34691"
+ },
+ {
   "id": "2612.33998",
   "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
   "votes": 26,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33998"
- },
- {
-  "id": "2612.29130",
-  "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-  "votes": 25,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29130"
- },
- {
-  "id": "2612.25872",
-  "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-  "votes": 24,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.25872"
  }
 ]
