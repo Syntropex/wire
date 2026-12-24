@@ -9,9 +9,16 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 192,
+  "votes": 193,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
+ },
+ {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 176,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.18102",
@@ -19,13 +26,6 @@
   "votes": 168,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.18102"
- },
- {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 168,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.12272",
@@ -112,6 +112,13 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
+  "id": "2612.32044",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "votes": 62,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32044"
+ },
+ {
   "id": "2612.29238",
   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
   "votes": 61,
@@ -124,13 +131,6 @@
   "votes": 61,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31362"
- },
- {
-  "id": "2612.32044",
-  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 61,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.35514",
@@ -156,7 +156,7 @@
  {
   "id": "2612.39625",
   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 53,
+  "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
  },
@@ -266,17 +266,17 @@
   "url": "https://arxiv.org/abs/2612.35410"
  },
  {
+  "id": "2612.34004",
+  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+  "votes": 36,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34004"
+ },
+ {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
   "votes": 35,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29342"
- },
- {
-  "id": "2612.34004",
-  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "votes": 35,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34004"
  }
 ]
