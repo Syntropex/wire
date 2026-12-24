@@ -30,7 +30,7 @@
  {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-  "votes": 100,
+  "votes": 101,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.33656"
  },
@@ -51,7 +51,7 @@
  {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-  "votes": 87,
+  "votes": 88,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
  },
@@ -77,18 +77,18 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 74,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
- },
- {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 65,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.19990",
@@ -168,6 +168,13 @@
   "url": "https://arxiv.org/abs/2612.28863"
  },
  {
+  "id": "2612.39625",
+  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+  "votes": 47,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39625"
+ },
+ {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
   "votes": 46,
@@ -201,13 +208,6 @@
   "votes": 40,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37744"
- },
- {
-  "id": "2612.39625",
-  "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 38,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39625"
  },
  {
   "id": "2612.36998",
@@ -245,6 +245,13 @@
   "url": "https://arxiv.org/abs/2612.29342"
  },
  {
+  "id": "2612.35112",
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "votes": 33,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35112"
+ },
+ {
   "id": "2612.31262",
   "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
   "votes": 32,
@@ -252,18 +259,18 @@
   "url": "https://arxiv.org/abs/2612.31262"
  },
  {
-  "id": "2612.35112",
-  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-  "votes": 31,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35112"
- },
- {
   "id": "2612.37602",
   "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-  "votes": 29,
+  "votes": 30,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37602"
+ },
+ {
+  "id": "2612.34691",
+  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+  "votes": 28,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34691"
  },
  {
   "id": "2612.36271",
@@ -271,12 +278,5 @@
   "votes": 27,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36271"
- },
- {
-  "id": "2612.34691",
-  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-  "votes": 27,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34691"
  }
 ]
