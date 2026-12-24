@@ -35,21 +35,19 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
 
   function size() {
     W = box.clientWidth; H = box.clientHeight;
-    const phone = W < 600, pad = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--pad')) || 30, fat = phone ? 9 : 14;
-    const edge = phone ? 10 : Math.max(16, W * 0.031);
-    endX = W - edge - (phone ? 30 : 60);
-    scale = phone ? Math.min(0.92, W / 460) : Math.max(0.78, Math.min(1.34, W / 1200, (H - 185) / 205));
-    y0 = phone ? Math.max(84, H * 0.23) : Math.max(84, H * 0.19); sag = phone ? 26 : 44; N = phone ? 44 : 84; dx = (endX + 10) / (N - 1);
+    const phone = W < 600, fat = phone ? 9 : 14;
+    endX = W + 10;
+    scale = phone ? Math.min(0.92, W / 460) : Math.max(0.78, Math.min(1.2, W / 1200, (H - 165) / 205));
+    y0 = phone ? 56 : 80; sag = phone ? 22 : 36; N = phone ? 44 : 84; dx = (endX + 10) / (N - 1);
     y = new Float32Array(N); v = new Float32Array(N);
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); path.setAttribute('stroke-width', fat);
     const want = ITEMS.filter((i) => !phone || i.m), old = items; back.replaceChildren(); front.replaceChildren();
     items = want.map((d, k) => {
-      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: endX * ((k + 0.62) / (want.length + 0.18)), a: 0, w: 0, wear: 0, state: 'up' };
+      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: endX * ((k + 0.5) / want.length) - (d.s === 'sock' ? 34 * scale : 0), a: 0, w: 0, wear: 0, state: 'up' };
       item.look = was?.fixed ? d.fix : d; item.fixed = was?.fixed; back.append(item.g); front.append(item.p); dress(item, item.look); pegs(item); return item;
     });
     queue = []; worker = null; crew.setAttribute('visibility', 'hidden'); chat.classList.remove('on');
     draw();
-    return { x: endX, y: y0, edge };
   }
 
   function draw() {
@@ -67,7 +65,7 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
   function person() {
     const s = Math.sin(worker.step * 9), walk = worker.mode === 'walk', a = walk ? s * 12 : 5, x = worker.x, yy = lineY(x) - 6;
     const carry = worker.job && walk;
-    crew.setAttribute('visibility', 'visible'); crew.setAttribute('transform', `translate(${x.toFixed(1)} ${yy.toFixed(1)}) scale(${W < 600 ? 0.95 : 1.2})`);
+    crew.setAttribute('visibility', 'visible'); crew.setAttribute('transform', `translate(${x.toFixed(1)} ${yy.toFixed(1)}) scale(${W < 600 ? 0.8 : 1})`);
     crew.innerHTML = `<g stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M0 -26L${a} 0M0 -26L${-a} 0" stroke="#0b0b0c" stroke-width="8"/><path d="M0 -44L0 -28" stroke="#1238e6" stroke-width="18"/><path d="M0 -47L${carry ? 15 : 17} ${carry ? -52 : -24}M0 -47L${carry ? -13 : 9} ${carry ? -34 + s * 3 : -18}" stroke="#0b0b0c" stroke-width="6"/></g><circle cy="-64" r="10" fill="#0b0b0c"/><path d="M-13 -66a13 13 0 0 1 26 0h6v4h-32z" fill="#1238e6"/>${carry ? `<path transform="translate(24 -58) rotate(${8 + s * 5}) scale(.26)" d="${SHAPE[worker.job.s].d}" fill="#1238e6"/>` : ''}`;
   }
 
@@ -77,7 +75,7 @@ export function toy({ line: ITEMS, box, svg, chat, shakeButton, soundButton, sti
     if (it.state !== 'up') return;
     Object.assign(it, { state: 'fall', fx: it.x, fy: lineY(it.x), vy: -120, r: it.a, k: 0 });
     // They all land in one heap, between the buttons and the caption.
-    const lie = queue.length % 2 ? 1.32 : -1.4; it.lie = lie; it.land = H - (W < 600 ? floorPad() + 34 : 104 * scale) - queue.length * 12 * scale; it.to = (W < 600 ? W * 0.62 : W * 0.48) + Math.sin(lie) * 70 * scale + (queue.length - 1) * 26 * scale;
+    const lie = queue.length % 2 ? 1.32 : -1.4; it.lie = lie; it.land = H - (W < 600 ? floorPad() + 34 : 118 * scale) - queue.length * 12 * scale; it.to = (W < 600 ? W * 0.62 : W * 0.48) + Math.sin(lie) * 70 * scale + (queue.length - 1) * 26 * scale;
     queue.push(it); wait = 1.5; v[node(it.x)] -= 500; box.append(chat);
   }
 

@@ -86,13 +86,17 @@ Redesigned on December 24, 2026; the owner picked it from a set of new looks for
 not the lab's Graphite: white, cobalt and black, in Anybody and Familjen Grotesk, and **red only for something that is
 wrong**.
 
-- **The wire.** One blue line runs from the first screen to the foot of the page. At the top, things from today's feed
-  hang on it like washing. Shake it, or pluck it, and the bad ones fall off; a lineworker hangs up what to use instead.
-  `src/line.mjs` picks them at each build and asks the check about each, so the page never says more than the check
-  would, and a new version with a known hole is never hung up as good. `site/toy.js` moves it: one loop, stopped at
-  rest, off screen and on a hidden tab. Sound is made only after a press. Reduced motion swaps them with no movement,
-  and with no script the same things are a plain list.
-- **Hang yours up.** A pasted list or a lock file is compared in the browser with `/v1/check.json`, the daily check's
+- **Urgent and useful first** (the owner, December 24, 2026, of the first version: "a bit messy and most of the
+  important and urgent stuff and ease of access stuff is at the very bottom"). The first screen has the setup prompt and
+  the start of "Urgent now": the newest malicious release, the newest serious hole and the next two shutdowns
+  (`urgent` in `src/line.mjs`). Then checking a project, here or every day, side by side. All the news and the
+  questions come after. Keep the page short, straight and in that order.
+- **The wire** is on the first screen only. Things from today's feed hang on it like washing. Shake it, or pluck it, and
+  the bad ones fall off; a lineworker hangs up what to use instead. `src/line.mjs` picks them at each build and asks the
+  check about each, so the page never says more than the check would, and a new version with a known hole is never hung
+  up as good. `site/toy.js` moves it: one loop, stopped at rest, off screen and on a hidden tab. Sound is made only after
+  a press. Reduced motion swaps them with no movement, and with no script the same things are a plain list.
+- **Right now, here.** A pasted list or a lock file is compared in the browser with `/v1/check.json`, the daily check's
   own list. Nothing pasted is sent. `site/check.js` reads the paste and `site/versions.js` is a link to the check's
   code for comparing versions. It reads fewer kinds of file than the check. Tests hold the two to the same answers. It
   says what it could not tell, and when the list is old, as the check does.

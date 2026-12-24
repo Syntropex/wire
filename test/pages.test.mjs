@@ -10,7 +10,7 @@ test('the countdown', () => {
 });
 
 const item = (over) => ({ id: 'x', section: 'research', severity: null, title: 'T', action: null, date: '2026-12-20T00:00:00Z', source: 'https://example.org/', ...over });
-const page = (all) => home({ all, status: { updated: '2026-12-21T22:00:00Z' }, missing: [], line: [], tools: [], servers: 1, site: 'https://x.example', example: [{ type: 'hole', eco: 'PyPI', name: 'a', version: '1', where: 'uv.lock', malicious: true, count: 1, kind: 'malicious code', severity: 'critical', fixed: null, avoid: [], url: 'https://osv.dev/' }] });
+const page = (all, urgent = []) => home({ all, status: { updated: '2026-12-21T22:00:00Z' }, missing: [], line: [], tools: [], servers: 1, site: 'https://x.example', urgent });
 
 test('nothing from outside becomes markup, and only web addresses are linked', () => {
   assert.doesNotMatch(page([item({ title: '<script>alert(1)</script>' })]), /<script>alert/);
@@ -20,6 +20,13 @@ test('nothing from outside becomes markup, and only web addresses are linked', (
 test('a shutdown says its date once', () => {
   const html = page([item({ section: 'shutdowns', ends: '2099-01-14', title: 'OpenAI shuts down m on January 14, 2099', action: 'OpenAI suggests n.' })]);
   assert.equal(html.split('January 14, 2099').length, 2);
+});
+
+test('what is urgent and how to set it up come before the news', () => {
+  const html = page([item({})], [{ name: '<b>', what: 'A.', act: 'B.', source: 'https://osv.dev/x', date: '2026-12-20T00:00:00Z' }, { name: 'gpt-4o', what: 'C.', act: 'D.', source: 'https://example.org/', ends: '2099-01-14' }]);
+  const at = ['data-copy-from="setup"', 'id="urgent"', '&#60;b&#62;', 'gpt-4o</b>', 'id="check"', 'id="add"', 'id="news"', 'Already use'].map((s) => html.indexOf(s));
+  assert.ok(at.every((n, i) => n > (at[i - 1] ?? 0)), String(at));
+  assert.throws(() => page([], [{ name: 'x', what: 'x', act: 'x', source: 'javascript:x', date: '2026-12-20T00:00:00Z' }]), /not a web address/);
 });
 
 test('the bar leads to Syntropex and to Wire, and a shared link has its picture', () => {

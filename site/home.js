@@ -1,41 +1,17 @@
-// The home page: the wire you can shake, the blue line down the page, and the check of a pasted list.
+// The home page: the wire you can shake, and the check of a pasted list.
 import { toy } from './toy.js';
 import { follow, open, read, run } from './check.js';
 
 const $ = (s) => document.querySelector(s), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const make = (tag, cls, ...kids) => { const e = document.createElement(tag); if (cls) e.className = cls; e.append(...kids); return e; };
 
-/* ---- the toy and the wire down the page ---- */
+/* ---- the toy ---- */
 const told = make('p', 'sr'); told.setAttribute('role', 'status'); $('#toy').append(told); $('.ctl').hidden = false;
 const line = toy({ line: JSON.parse($('#toy').dataset.line), box: $('#toy'), svg: $('#line'), chat: $('#chat'), shakeButton: $('#shake'), soundButton: $('#sound'), still, told: (t) => { told.textContent = t; }, floorPad: () => $('.ctl').offsetHeight + 16 });
 
-// "wire" in one stroke, the way the page ends.
-const WORD = [[-40, 100], [-26, 97], [-10, 72], [4, 34], [14, 78], [32, 101], [52, 84], [62, 40], [70, 80], [88, 101], [108, 84], [118, 36], [134, 48], [152, 62], [166, 36], [170, 80], [184, 101], [204, 84], [220, 42], [226, 24], [236, 40], [254, 41], [257, 78], [272, 101], [292, 88], [318, 62], [326, 38], [310, 25], [294, 44], [297, 84], [320, 102], [350, 86], [372, 58]];
-const curve = (p) => { let d = ''; for (let i = 0; i < p.length - 1; i++) { const a = p[i - 1] ?? p[i], b = p[i], c = p[i + 1], e = p[i + 2] ?? c, t = 0.17; d += `C${[b[0] + (c[0] - a[0]) * t, b[1] + (c[1] - a[1]) * t, c[0] - (e[0] - b[0]) * t, c[1] - (e[1] - b[1]) * t, c[0], c[1]].map((n) => n.toFixed(1)).join(' ')}`; } return d; };
-
-let start;
-function lay() {
-  const W = document.documentElement.clientWidth, top = document.body.getBoundingClientRect().top, fat = W < 900 ? 9 : 14, r = W < 900 ? 24 : 60, L = start.edge, R = W - start.edge;
-  const at = (s) => { const b = $(s).getBoundingClientRect(); return { l: b.left, r: b.right, t: b.top - top, b: b.bottom - top, h: b.height }; };
-  const toyAt = at('#toy'), box = at('#box'), tags = at('.tags'), add = at('#add'), reads = at('.reads'), tail = at('#tail'), h = fat / 2;
-  const y0 = toyAt.t + start.y, addY = add.t + (W < 900 ? 52 : 90), readsY = reads.t + (W < 900 ? 52 : 90);
-  const pts = [[start.x, y0], [R, y0], [R, box.t - h], [box.l - h, box.t - h, 'box'], [box.l - h, box.b + h, 'box'], [R, box.b + h], [R, tags.t - 8], [L, tags.t - 8], [L, addY], [R, addY], [R, readsY], [L, readsY], [L, tail.t + tail.h * 0.8]];
-  const loops = { 8: 0.62, 10: 0.36 }, k = (W - 2 * L) / 412, word = WORD.map(([x, y]) => [L + r + (x + 40) * ((W - 2 * L - r) / 412), tail.t + tail.h * 0.8 + (y - 100) * k * 1.02]);
-  let d = `M${pts[0].join(' ')}`;
-  const last = pts.length - 1, seq = [...pts, word[0]];
-  for (let i = 1; i <= last; i++) {
-    const [px, py] = seq[i - 1], [x, y, kind] = seq[i], [nx, ny] = seq[i + 1], rr = kind ? (W < 600 ? 18 : 26) + h : r, u = [Math.sign(x - px), Math.sign(y - py)], n = i === last ? [1, 0] : [Math.sign(nx - x), Math.sign(ny - y)];
-    if (loops[i - 1]) { const c = px + (x - px) * loops[i - 1], s = W < 900 ? 24 : 46, dir = u[0]; d += `L${c - dir * 1.5 * s} ${y}C${c + dir * 1.1 * s} ${y} ${c + dir * 1.7 * s} ${y - 2.2 * s} ${c} ${y - 2.2 * s}C${c - dir * 1.7 * s} ${y - 2.2 * s} ${c - dir * 1.1 * s} ${y} ${c + dir * 1.5 * s} ${y}`; }
-    d += `L${x - u[0] * rr} ${y - u[1] * rr}Q${x} ${y} ${x + n[0] * rr} ${y + n[1] * rr}`;
-  }
-  d += curve(word);
-  $('#run path').setAttribute('d', d); 
-  let dot = $('#run circle'); if (!dot) { dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); $('#run').append(dot); }
-  const i = word[14]; dot.setAttribute('cx', i[0]); dot.setAttribute('cy', i[1] - 30 * k); dot.setAttribute('r', fat * 0.85); dot.setAttribute('fill', '#1238e6');
-}
-let w = 0, hgt = 0;
-const fit = () => { const b = $('#toy'); if (b.clientWidth !== w || Math.abs(b.clientHeight - hgt) > 1) { w = b.clientWidth; hgt = b.clientHeight; start = line.size(); } lay(); };
-fit(); new ResizeObserver(fit).observe(document.body); document.fonts?.load('800 16px Anybody').catch(() => {}).then(() => { w = 0; fit(); setTimeout(line.hello, 350); });
+let w = 0, tall = 0;
+const fit = () => { const b = $('#toy'); if (b.clientWidth !== w || Math.abs(b.clientHeight - tall) > 1) { w = b.clientWidth; tall = b.clientHeight; line.size(); } };
+fit(); new ResizeObserver(fit).observe($('#toy')); document.fonts?.load('800 16px Anybody').catch(() => {}).then(() => { w = 0; fit(); setTimeout(line.hello, 350); });
 
 /* ---- the check ---- */
 let feed = null, loading = null, servers = null;

@@ -1,6 +1,5 @@
 // The two pages, as plain HTML. Every value that came from outside goes through `h`.
 import { longDay } from './items.mjs';
-import { sentence } from '../plugin/skills/check/check.mjs';
 import { ADD, PROMPT, TRY } from './setup.mjs';
 
 const h = (s) => String(s).replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
@@ -31,8 +30,8 @@ ${index ? `<link rel="canonical" href="${site}${path}">` : '<meta name="robots" 
 </head>
 <body>
 <a class="skip" href="#main">Skip to the page</a>
-${home ? '<svg id="run" aria-hidden="true"><path/></svg>\n' : ''}<header class="bar"><div class="names"><a class="lab" href="https://syntropex.tech/"><picture><source media="(max-width: 900px)" srcset="/favicon.svg" width="30" height="30"><img src="/brand/syntropex.svg" alt="Syntropex home page" width="110" height="28"></picture></a><a class="name" href="/">Wire</a></div>
-<nav aria-label="Main"><a href="/#news">News</a><a href="/#add">Add it</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a href="${REPO}">GitHub</a></nav></header>
+<header class="bar"><div class="names"><a class="lab" href="https://syntropex.tech/"><picture><source media="(max-width: 900px)" srcset="/favicon.svg" width="30" height="30"><img src="/brand/syntropex.svg" alt="Syntropex home page" width="110" height="28"></picture></a><a class="name" href="/">Wire</a></div>
+<nav aria-label="Main"><a href="/#urgent">Urgent</a><a href="/#add">Set it up</a><a href="/#news">News</a><a class="wide" href="/unconfirmed">Unconfirmed</a><a class="wide" href="/feed.xml">RSS</a><a class="wide" href="${REPO}">GitHub</a></nav></header>
 <main id="main">
 ${body}
 </main>
@@ -66,15 +65,7 @@ const title = (i) => (i.ends ? i.title.replace(` on ${longDay(i.ends)}`, '') : i
 const row = (i) => `<li><div><a href="${link(i.source)}">${h(title(i))}</a>${i.exploited ? '<p class="hot">Attackers are using this now.</p>' : ''}${i.action ? `<p>${i.severity ? `<b class="level ${h(i.severity)}">${h(i.severity[0].toUpperCase() + i.severity.slice(1))}.</b> ` : ''}${i.ends ? `${h(longDay(i.ends))}. ` : ''}${h(i.action)}</p>` : ''}</div>
 ${when(i)}</li>`;
 
-/** What leads the news: the newest malicious release, the newest hole in another package, and the next two shutdowns. */
-export function lead(all) {
-  const of = (s) => all.filter((i) => i.section === s), name = (i) => i.packages?.[0]?.name;
-  const security = [...of('security')].sort((a, b) => Boolean(b.tool) - Boolean(a.tool)), first = security.find((i) => i.malicious) ?? security[0];
-  const second = security.find((i) => !i.malicious && name(i) !== name(first));
-  return [...new Set([first, second].filter(Boolean)), ...of('shutdowns').filter((i) => i.ends && left(i.ends).n >= 0).slice(0, 2)];
-}
-const named = (i) => i.models?.[0]?.id ?? i.packages?.[0]?.name ?? title(i);
-const tag = (i) => `<li class="tag"><b>${h(named(i))}</b><p>${h(i.title)}. ${h(i.action ?? '')}</p><p class="d"><a href="${link(i.source)}">Source<span class="sr"> for ${h(named(i))}</span></a>${when(i)}</p></li>`;
+const first = (i) => `<li><b>${h(i.name)}</b><p>${h(i.what)}</p><p class="act">${h(i.act)}</p><p class="d">${when({ ...i, section: i.ends ? 'shutdowns' : 'security' })}<a href="${link(i.source)}">Source<span class="sr"> for ${h(i.name)}</span></a></p></li>`;
 
 function section(id, title, lede, list, most) {
   const first = list.slice(0, most), more = list.slice(most, most + 40);
@@ -84,62 +75,48 @@ ${more.length ? `<details><summary>Show ${more.length} more</summary><ul class="
 <p class="feeds"><a href="/${id}.xml" aria-label="${h(title)}: RSS">RSS</a><a href="/v1/${id}.json" aria-label="${h(title)}: data">Data</a></p></section>`;
 }
 
-// One real answer from the check, as it says it.
-const answer = (f) => { const [what, where] = sentence(f).split('\n'); return `<figure class="answer"><blockquote><p>${h(what)}</p><p class="where">${h(where.trim())}</p></blockquote><figcaption>A real answer, from a made-up project. Most days it says nothing.</figcaption></figure>`; };
 const copy = (text, label) => `<div class="cp"><code>${h(text)}</code><button type="button" data-copy="${h(text)}" aria-label="Copy ${h(label)}">Copy</button></div>`;
 
-export function home({ all, status, missing, example, line, tools, servers, site }) {
-  const led = lead(all), of = (s) => all.filter((i) => i.section === s && !led.includes(i));
+const ask = (q, a) => `<details name="ask"><summary>${q}</summary>${a}</details>`;
+
+export function home({ all, status, missing, urgent, line, tools, servers, site }) {
+  const of = (s) => all.filter((i) => i.section === s);
   // The page leads with well-known tools and malicious releases; small servers' holes are in the feed and the check.
   const security = of('security').sort((a, b) => Boolean(b.tool || b.malicious) - Boolean(a.tool || a.malicious));
   return shell({
     title: 'Wire: shake the bad ones out of your project', path: '/', site, index: true, home: true,
     description: 'A free daily check for the AI tools your project depends on: security holes, malicious releases and model shutdowns. It runs on your computer and sends nothing about your project.',
     body: `${stale(status, missing)}
-<section class="hero">
-<div class="words"><h1>Shake out <br class="wide">the <span class="bad">bad</span>&nbsp;ones</h1>
+<section class="hero"><h1>Shake out the <span class="bad">bad</span> ones</h1>
 <div class="say"><p>Wire is a free daily check for the AI tools your project depends on. It finds security holes, malicious releases and models about to shut down, and tells you the fix.</p>
-<p class="go"><a class="btn" href="#check">Check my project</a><a class="link" href="#add">Add the daily check</a></p></div></div>
+<div class="start"><p class="go"><button type="button" class="btn" data-copy-from="setup">Copy the setup prompt</button><a class="link" href="#check">Check a file here</a></p>
+<p class="hint">Paste the prompt into your AI assistant to set it up.</p></div></div>
 <div class="toy" id="toy" data-line="${h(JSON.stringify(line))}"><svg id="line" aria-hidden="true"></svg><p id="chat" class="chat" aria-hidden="true"></p>
 <ul class="hung">${line.map((i) => `<li>${h(i.say)}</li>`).join('')}</ul>
-<div class="ctl" hidden><button type="button" id="shake" class="btn ink">Shake the wire</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button><p>Real items from Wire’s feed, ${h(longDay(status.updated))}. Pluck the wire, too.</p></div></div>
+<div class="ctl" hidden><button type="button" id="shake" class="btn ink">Shake the wire</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button></div></div>
+</section>
+
+<section class="urgent" id="urgent" aria-labelledby="urgent-t">
+<div class="top"><h2 id="urgent-t">Urgent now</h2><p>Updated ${time(status.updated)}. <a href="#news">See all the news</a></p></div>
+${urgent.length ? `<ul class="first">${urgent.map(first).join('')}</ul>` : '<p class="none">Nothing urgent right now.</p>'}
 </section>
 
 <section class="check" id="check" aria-labelledby="check-t">
-<div class="intro"><h2 id="check-t">Hang yours up</h2>
-<p>Paste a lock file, a <code>package.json</code>, a <code>requirements.txt</code>, your MCP settings or a few model names. It is compared here, in this page. Nothing you paste is sent anywhere.</p></div>
-<form class="box" id="box" novalidate><label for="paste">Your list</label>
-<textarea id="paste" rows="9" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="litellm==1.82.8&#10;openai==3.76.0&#10;gpt-4o"></textarea>
-<div class="acts"><button class="btn" type="submit">Check my project</button><button class="link" type="button" id="sample">Try a made-up one</button><label class="link file">Open a file<input type="file" id="file"></label></div>
-<noscript><p>This box needs JavaScript, because the check runs in your browser. The daily check below does not need this page at all.</p></noscript>
-<div id="out" role="status" aria-live="polite"></div></form>
-<div class="means">
-<div><h3>If it finds something</h3><p>That version, or that model, is on a public list, with a link to it. The fix shown has no hole that Wire knows about.</p></div>
-<div><h3>If it finds nothing</h3><p>Nothing Wire knows about matches what you pasted. That is not a promise that it is safe. A tool Wire does not follow, or a package that is not in your list, will not show.</p></div>
-<div><h3>How fresh it is</h3><p>It uses the same list as the daily check, gathered again every hour. Last updated ${time(status.updated)}.</p></div></div>
-</section>
-
-<section class="news" id="news" aria-labelledby="news-t">
-<div class="top"><h2 id="news-t">On the wire</h2><p>Today’s news for ${tools.filter((t) => t.npm.length + t.pypi.length).length} well-known AI tools and ${servers.toLocaleString('en-US')} published MCP packages. Updated every hour from official sources.</p></div>
-${led.length ? `<ul class="tags">${led.map(tag).join('')}</ul>` : '<p class="tags none">Nothing new lately.</p>'}
-<div class="lists">
-${section('security', 'Security', 'Holes and malicious releases.', security, 4)}
-${section('shutdowns', 'Model shutdowns', 'Dates from OpenAI, Anthropic and Google, and tools their makers have dropped.', of('shutdowns'), 4)}
-${section('releases', 'New versions', 'Of the tools Wire follows, leaving out small fixes.', of('releases'), 6)}
-${section('research', 'Papers people voted for', 'On Hugging Face, in the last two weeks.', of('research'), 5)}
-</div></section>
-
-<section class="add" id="add" aria-labelledby="add-t">
-<div class="top"><h2 id="add-t">Then leave it up</h2><p>Add the check once and it looks every day. Free, with no account and no key. When nothing new affects you, it says nothing.</p></div>
+<h2 id="check-t">Check your project</h2>
 <div class="ways">
-<div><div class="ask"><h3>Let your assistant do it</h3>
-<p>Copy this prompt into the AI assistant you use. It explains Wire and adds it for you, or guides you if it can’t.</p>
+<form class="box" id="box" novalidate><h3>Right now, here</h3>
+<p>Paste or open a lock file, <code>package.json</code>, <code>requirements.txt</code>, MCP settings or model names. It is compared in this page and never sent.</p>
+<label for="paste" class="sr">Your list</label>
+<textarea id="paste" rows="7" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="litellm==1.82.8&#10;openai==3.76.0&#10;gpt-4o"></textarea>
+<div class="acts"><button class="btn" type="submit">Check it</button><label class="link file">Open a file<input type="file" id="file"></label><button class="link" type="button" id="sample">Try an example</button></div>
+<noscript><p>This box needs JavaScript, because the check runs in your browser. The daily check does not.</p></noscript>
+<div id="out" role="status" aria-live="polite"></div></form>
+<div class="add" id="add"><h3>Every day, by itself</h3>
+<p>Free, with no account and no key. It speaks up only when something new affects you.</p>
 <button type="button" class="btn white" data-copy-from="setup">Copy the setup prompt</button>
-<details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details></div>
-${example.length ? answer(example[0]) : ''}</div>
-<div class="own"><h3>Or try it once first</h3>
-<p>Run this in your project’s folder. It adds nothing to your project, and needs Node 18 or later.</p>${copy(TRY, 'the command to try it once')}
-<h3 class="self">Or add it yourself</h3>
+<details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details>
+<p class="or">Or run it once in your project’s folder, with Node 18 or later:</p>${copy(TRY, 'the command to try it once')}
+<p class="or">Or add it yourself:</p>
 <details name="agent"><summary>Claude Code</summary>
 <p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace. Enter this, add Wire, and start a new chat.</p>${copy('Syntropex/wire', 'the marketplace')}
 <p>It checks once a day when you open a project, and in each new cloud chat. Run <code>/wire:check</code> any time.</p>
@@ -156,23 +133,22 @@ ${example.length ? answer(example[0]) : ''}</div>
 <p>For a daily check, give this to your agent’s scheduled tasks:</p>${copy(ASK, 'the request')}</details></div>
 </div></section>
 
-<section class="reads" aria-labelledby="reads-t">
-<h2 id="reads-t">It reads a lot. It sends nothing about your project.</h2>
-<dl>
-<div><dt>Reads</dt><dd>Lock files, package.json, pyproject.toml, requirements files, MCP settings, the npm programs on your computer, and the model names in your code.</dd></div>
-<div><dt>Never opens</dt><dd>.env files.</dd></div>
-<div><dt>Goes online for</dt><dd>Wire’s public files. They are the same for everyone, and compared where your project is.</dd></div>
-<div><dt>Gets its facts from</dt><dd>OSV, CISA, npm, PyPI, the MCP registry and the model makers’ own pages. Every item links to its source.</dd></div>
-<div><dt>Nothing for your agent to obey</dt><dd>Warnings are written from checked facts, never copied from a stranger’s text. <a href="/unconfirmed">Unconfirmed talk</a> has its own page.</dd></div>
-<div><dt>When it can’t tell</dt><dd>It says so. It never says “all clear” when it does not know.</dd></div>
-</dl>
-<div class="beside"><h3>Already use Dependabot?</h3><div><p>Keep it. Dependabot, npm audit and OSV-Scanner check all your packages. Wire is for the AI parts of a project, and adds what those are not made for:</p>
-<ul><li>Models about to shut down: the file and line that names one, and what its maker suggests instead.</li><li>The MCP servers in your assistant’s settings.</li><li>AI tools outside your lock file, installed by a Dockerfile, a script, a notebook or a workflow.</li></ul></div></div>
-</section>
+<section class="news" id="news" aria-labelledby="news-t">
+<div class="top"><h2 id="news-t">All the news</h2><p>For ${tools.filter((t) => t.npm.length + t.pypi.length).length} well-known AI tools and ${servers.toLocaleString('en-US')} published MCP packages, every hour.</p></div>
+<div class="lists">
+${section('security', 'Security', 'Holes and malicious releases.', security, 3)}
+${section('shutdowns', 'Model shutdowns', 'And tools their makers have dropped.', of('shutdowns'), 3)}
+${section('releases', 'New versions', 'Leaving out small fixes.', of('releases'), 5)}
+${section('research', 'Research', 'The papers most people voted for on Hugging Face in the last two weeks.', of('research'), 3)}
+</div></section>
 
-<section class="end"><h2>Go on, give it a shake</h2>
-<p class="go"><a class="btn" href="#check">Check my project</a><a class="link" href="#add">Add the daily check</a></p>
-<div id="tail" aria-hidden="true"></div></section>`,
+<section class="asks" aria-labelledby="asks-t"><h2 id="asks-t">Good to know</h2><div>
+${ask('What does it read?', '<p>Lock files, package.json, pyproject.toml, requirements files, MCP settings, the npm programs on your computer, and the model names in your code. It never opens .env files.</p>')}
+${ask('What does it send?', '<p>Nothing about your project. It downloads Wire’s public files, the same for everyone, and compares them where your project is.</p>')}
+${ask('Where do the facts come from?', '<p>OSV, CISA, npm, PyPI, the MCP registry and the model makers’ own pages. Every item links to its source. Warnings are written from checked facts, never copied from a stranger’s text, so there is nothing in them for your agent to obey. <a href="/unconfirmed">Unconfirmed talk</a> has its own page.</p>')}
+${ask('What if it finds nothing?', '<p>Then nothing Wire knows about matches what you use. That is not a promise that it is safe. It says what it could not check, and never says “all clear” when it does not know.</p>')}
+${ask('Already use Dependabot?', '<p>Keep it. Dependabot, npm audit and OSV-Scanner check all your packages. Wire is for the AI parts of a project: the file and line that names a model about to shut down, the MCP servers in your assistant’s settings, and AI tools installed by a Dockerfile, a script, a notebook or a workflow.</p>')}
+</div></section>`,
   });
 }
 

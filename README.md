@@ -156,7 +156,7 @@ data is the same: it comes from [OSV](https://osv.dev), which also carries GitHu
 
 The check uses the first two. All four are on the page, as RSS, and as JSON for agents. No account, no key.
 
-<a href="https://wire.syntropex.tech"><img src="docs/pictures/news.png" width="100%" alt="The news on wire.syntropex.tech: four warnings pegged to the wire, then the Security and Model shutdowns lists, each item with what to do and its date"></a>
+<a href="https://wire.syntropex.tech"><img src="docs/pictures/news.png" width="100%" alt="The urgent list on wire.syntropex.tech: a malicious release, new holes in one tool and two models about to shut down, each with what to do"></a>
 
 ## What it reads, and what it sends
 

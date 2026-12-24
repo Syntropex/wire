@@ -7,7 +7,7 @@ import path from 'node:path';
 import { follow, open, read, run } from '../site/check.js';
 import { inspect } from '../plugin/skills/check/project.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
-import { hang, wrap } from '../src/line.mjs';
+import { clear, hang, urgent, wrap } from '../src/line.mjs';
 
 const URL_ = 'https://osv.dev/vulnerability/X';
 const raw = {
@@ -98,4 +98,17 @@ test('the wire hangs up what is bad with a fix that nothing is listed for, and n
 
 test('a long model name goes on two lines', () => {
   assert.deepEqual([wrap('gpt-4o'), wrap('claude-opus-5-6'), wrap('abcdefghijklmnop')], [['gpt-4o'], ['claude', '-opus-5-6'], ['abcdefghijklmnop']]);
+});
+
+test('what is urgent: several holes in one package are one thing to do, and the version named has none of them', () => {
+  const hole = (id, fixed, severity) => ({ id, eco: 'npm', name: 'openclaw', severity, kind: 'a security hole', ranges: [{ from: '0', fixed }], url: URL_ });
+  const own = clean({ ...raw, advisories: [hole('GHSA-aaaa-bbbb-ffff', '2.0.0', 'high'), hole('GHSA-aaaa-bbbb-gggg', '2.5.0', 'medium')] });
+  const news = (fixed, severity) => ({ section: 'security', tool: 'openclaw', severity, packages: [{ eco: 'npm', name: 'openclaw' }], title: 'A security hole in OpenClaw', action: `Update to ${fixed} or later.`, date: '2026-12-20', source: URL_ });
+  const all = [news('2.0.0', 'high'), news('2.5.0', 'medium'), { section: 'shutdowns', title: 'gone', ends: '2026-12-20', models: [{ id: 'old' }] }, { section: 'shutdowns', title: 'OpenAI shuts down gpt-4o', ends: '2027-01-14', models: [{ id: 'gpt-4o' }], action: 'x', source: URL_ }];
+  assert.deepEqual(urgent({ all, feed: own, tools }, now).map((i) => [i.name, i.what, i.act]), [
+    ['openclaw', '2 new holes in OpenClaw, the worst rated high.', 'Update to 2.5.0 or later.'], ['gpt-4o', 'OpenAI shuts down gpt-4o.', 'x'],
+  ]);
+  const open_ = clean({ ...raw, advisories: [hole('GHSA-aaaa-bbbb-ffff', '2.0.0', 'high'), { ...hole('GHSA-aaaa-bbbb-gggg', null, 'high'), ranges: [{ from: '0' }] }] });
+  assert.equal(clear(open_, { eco: 'npm', name: 'openclaw' }, '2.0.0', now), null, 'no version is named while one hole has no fix');
+  assert.deepEqual(urgent({ all: [], feed: own, tools }, now), []);
 });

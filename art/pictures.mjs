@@ -59,7 +59,7 @@ const first = async (file, width, height, scale, more = '') => {
   const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: scale, reducedMotion: 'reduce' });
   await page.route(`${at}/`, async (route) => { const r = await route.fetch(); await route.fulfill({ response: r, headers: { 'content-type': 'text/html' }, body: (await r.text()).replace(/data-line="[^"]*"/, () => `data-line="${h(JSON.stringify(HUNG))}"`) }); });
   await page.goto(`${at}/`);
-  await page.addStyleTag({ content: `.bar nav, .go, .ctl, .stale { display: none !important; } .hero { min-height: calc(100svh - 60px) !important; } .toy { min-height: 0 !important; } .say > p:first-child { max-width: 760px !important; } ${more}` });
+  await page.addStyleTag({ content: `.bar nav, .start, .ctl, .stale, .urgent { display: none !important; } h1 { font-size: ${width > 600 ? 84 : 54}px !important; max-width: 1000px; } .say > p { max-width: 760px !important; } .toy { height: 330px !important; } ${more}` });
   await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(900);
   await page.screenshot({ path: file });
   await page.close();
@@ -74,7 +74,7 @@ const draw = async (file, body) => {
 const news = async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1.5 });
   await page.goto(`${at}/`); await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(900);
-  const [top, bottom] = await page.evaluate(() => { document.querySelector('.bar').style.position = 'static'; scrollTo(0, 0); return [document.querySelector('.tags').getBoundingClientRect().top - 50, document.getElementById('shutdowns').getBoundingClientRect().bottom + 16]; });
+  const [top, bottom] = await page.evaluate(() => { document.querySelector('.bar').style.position = 'static'; scrollTo(0, 0); return [document.getElementById('urgent').getBoundingClientRect().top + 8, document.getElementById('urgent').getBoundingClientRect().bottom + 16]; });
   await page.screenshot({ path: path.join(out, 'news.png'), fullPage: true, clip: { x: 0, y: top, width: 1280, height: bottom - top } });
   await page.close();
 };

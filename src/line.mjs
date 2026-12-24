@@ -14,6 +14,35 @@ export function wrap(name, most = 10) {
   return at ? [name.slice(0, at), name.slice(at)] : [name];
 }
 
+/** The first version from this one on that has nothing listed against it, or nothing if there is none yet. */
+export function clear(feed, { eco, name }, version, now = Date.now()) {
+  for (let n = 0; version && n < 20; n++) {
+    const f = compareAll(feed, { packages: [{ eco, name, version, where: 'x' }], servers: [], models: [] }, { now }).found.find((x) => x.type === 'security');
+    if (!f) return version;
+    if (f.unfixed || f.fixed === version) return null;
+    version = f.fixed;
+  }
+  return null;
+}
+
+/** What to look at first: the newest malicious release, the newest serious hole, and the next two shutdowns. One
+ *  package with several new holes is one thing to do, and the version named has none of them. */
+export function urgent({ all, feed, tools }, now = Date.now()) {
+  const names = new Map(tools.map((t) => [t.slug, t.name])), out = [], security = all.filter((i) => i.section === 'security');
+  const bad = security.filter((i) => i.malicious), first = bad.find((i) => i.tool) ?? bad[0];
+  if (first) out.push({ name: first.packages[0].name, what: `${first.title}.`, act: first.action, source: first.source, date: first.date });
+  const holes = security.filter((i) => !i.malicious && ['critical', 'high'].includes(i.severity) && i.packages[0].name !== first?.packages[0].name);
+  const hole = holes.find((i) => i.exploited) ?? holes.find((i) => i.tool) ?? holes[0];
+  if (hole) {
+    const p = hole.packages[0], same = security.filter((i) => !i.malicious && i.packages.some((x) => x.eco === p.eco && x.name === p.name)), more = same.length > 1;
+    const worst = same.some((i) => i.severity === 'critical') ? 'critical' : 'high';
+    const fix = clear(feed, p, /^Update to (\S+) or later/.exec(hole.action)?.[1], now);
+    out.push({ name: p.name, what: `${more ? `${same.length} new holes in ${names.get(hole.tool) ?? p.name}, the worst rated ${worst}` : `${hole.title}, rated ${hole.severity}`}.${same.some((i) => i.exploited) ? ' Attackers are using this now.' : ''}`, act: fix ? `Update to ${fix} or later.` : more ? 'Update to the newest version.' : hole.action, source: hole.source, date: hole.date });
+  }
+  for (const i of all.filter((x) => x.section === 'shutdowns' && x.ends && Date.parse(x.ends) + DAY > now).slice(0, 2)) out.push({ name: i.models[0].id, what: `${i.title}.`, act: i.action, source: i.source, ends: i.ends });
+  return out;
+}
+
 export function hang({ all, feed, tools, advisories, releases }, now = Date.now()) {
   const found = (eco, name, version) => compareAll(feed, { packages: [{ eco, name, version, where: 'x' }], servers: [], models: [] }, { now }).found.find((f) => f.type === 'security');
   const latest = new Map(Object.values(releases).map((r) => [`${r.eco}:${r.name}`, r.latest]));

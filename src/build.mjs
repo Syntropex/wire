@@ -5,7 +5,7 @@ import { home, unconfirmed } from './pages.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
 import { packageUrl } from './sources/talk.mjs';
 import { STEPS } from './setup.mjs';
-import { hang } from './line.mjs';
+import { hang, urgent } from './line.mjs';
 
 export const SITE = 'https://wire.syntropex.tech';
 const DIR = process.env.WIRE_DATA ?? 'data', OUT = process.env.WIRE_OUT ?? 'dist';
@@ -66,8 +66,7 @@ json('servers', { wire: 1, packages: registry.packages });
 // What the timer watches: when Wire last updated, and when each source last answered.
 json('status', { ...head, sources: status.sources });
 
-// The page's example is the real check run on a made-up project, so it can never claim what the
-// check would not say.
+// The real check, run on a made-up project before anything is published.
 const feed = clean(check);
 if (feed.advisories.length !== check.advisories.length || feed.models.length !== check.models.length) throw new Error('the check would throw away part of its own feed');
 const soon = feed.models.filter((m) => Date.parse(m.date) > Date.now() + 3 * 864e5 && m.replacements.length && !/tts|audio|image|realtime/.test(m.id)).sort((a, b) => a.date.localeCompare(b.date))[0];
@@ -78,7 +77,7 @@ const example = compareAll(feed, {
 }).found.filter((f) => f.level <= 3);
 if (!example.length) throw new Error('the check found nothing in the made-up project, so something is wrong with it');
 
-put('index.html', home({ all, status, missing, example, line: hang({ all, feed, tools, advisories, releases }), tools, servers: registry.packages.length, site: SITE }));
+put('index.html', home({ all, status, missing, urgent: urgent({ all, feed, tools }), line: hang({ all, feed, tools, advisories, releases }), tools, servers: registry.packages.length, site: SITE }));
 put('unconfirmed.html', unconfirmed({ chatter, status, missing, site: SITE }));
 put('llms.txt', `# Wire
 
