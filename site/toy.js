@@ -43,9 +43,14 @@ export function toy({ box, svg, chat, shakeButton, soundButton, still, told }) {
     y0 = phone ? 56 : 80; sag = phone ? 22 : 36; N = phone ? 44 : 84; dx = (endX + 10) / (N - 1);
     y = new Float32Array(N); v = new Float32Array(N);
     svg.setAttribute('viewBox', `0 0 ${W} ${H}`); path.setAttribute('stroke-width', fat);
-    const want = choose(all, phone ? 3 : W < 1000 ? 5 : 7), old = items; back.replaceChildren(); front.replaceChildren();
+    const want = choose(all, phone ? 3 : W < 1000 ? 5 : 7), old = items;
+    // A phone has little room, so there each thing gets the width it needs: all of it on the screen, with even gaps.
+    const across = (d) => (d.s === 'sock' ? [40, 94] : [SHAPE[d.s].w + 3, SHAPE[d.s].w + 3]), sum = want.reduce((n, d) => n + across(d)[0] + across(d)[1], 0);
+    if (phone && sum) scale = Math.max(W / 520, Math.min(scale, (W - 24) / sum));
+    let edge = 0; const gap = (W - 12 - sum * scale) / Math.max(1, want.length - 1), spot = want.map((d) => { const x = 6 + edge + across(d)[0] * scale; edge += (across(d)[0] + across(d)[1]) * scale + gap; return x; });
+    back.replaceChildren(); front.replaceChildren();
     items = want.map((d, k) => {
-      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: endX * ((k + 0.5) / want.length) - (d.s === 'sock' ? 34 * scale : 0), a: 0, w: 0, wear: 0, state: was && was.state !== 'up' ? 'gone' : 'up' };
+      const was = old.find((o) => o.d === d), item = { ...d, d, g: el('g'), p: el('g'), x: phone && want.length > 1 ? spot[k] : endX * ((k + 0.5) / want.length) - (d.s === 'sock' ? 34 * scale : 0), a: 0, w: 0, wear: 0, state: was && was.state !== 'up' ? 'gone' : 'up' };
       if (item.state === 'gone' && d.fix) { item.state = 'up'; was.fixed = true; }
       item.look = was?.fixed ? d.fix : d; item.fixed = was?.fixed; back.append(item.g); front.append(item.p); dress(item, item.look); pegs(item); return item;
     });
