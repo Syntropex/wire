@@ -63,6 +63,13 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.37536",
+  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+  "votes": 85,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37536"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 78,
@@ -75,13 +82,6 @@
   "votes": 77,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
- },
- {
-  "id": "2612.37536",
-  "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 74,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.29160",
@@ -196,6 +196,13 @@
   "url": "https://arxiv.org/abs/2612.35234"
  },
  {
+  "id": "2612.37744",
+  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+  "votes": 41,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37744"
+ },
+ {
   "id": "2612.34071",
   "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
   "votes": 40,
@@ -203,11 +210,11 @@
   "url": "https://arxiv.org/abs/2612.34071"
  },
  {
-  "id": "2612.37744",
-  "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-  "votes": 40,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37744"
+  "id": "2612.32044",
+  "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+  "votes": 39,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32044"
  },
  {
   "id": "2612.36998",
@@ -238,6 +245,13 @@
   "url": "https://arxiv.org/abs/2612.35410"
  },
  {
+  "id": "2612.35112",
+  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "votes": 36,
+  "date": "2026-12-23T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35112"
+ },
+ {
   "id": "2612.29342",
   "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
   "votes": 35,
@@ -245,11 +259,11 @@
   "url": "https://arxiv.org/abs/2612.29342"
  },
  {
-  "id": "2612.35112",
-  "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
+  "id": "2612.37079",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 33,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35112"
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.31262",
@@ -264,19 +278,5 @@
   "votes": 30,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37602"
- },
- {
-  "id": "2612.34691",
-  "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-  "votes": 28,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34691"
- },
- {
-  "id": "2612.36271",
-  "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
-  "votes": 27,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36271"
  }
 ]
