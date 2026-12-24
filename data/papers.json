@@ -7,6 +7,13 @@
   "url": "https://arxiv.org/abs/2612.34628"
  },
  {
+  "id": "2612.39766",
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "votes": 186,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39766"
+ },
+ {
   "id": "2612.18102",
   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
   "votes": 168,
@@ -28,16 +35,9 @@
   "url": "https://arxiv.org/abs/2612.23279"
  },
  {
-  "id": "2612.39766",
-  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 136,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39766"
- },
- {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 128,
+  "votes": 131,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -56,18 +56,18 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.37079",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "votes": 92,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37079"
+ },
+ {
   "id": "2612.35593",
   "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
   "votes": 91,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
- },
- {
-  "id": "2612.37079",
-  "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 91,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.28817",
@@ -275,7 +275,7 @@
  {
   "id": "2612.34004",
   "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "votes": 34,
+  "votes": 35,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34004"
  }
