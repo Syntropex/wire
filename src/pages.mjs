@@ -97,7 +97,7 @@ export function home({ all, status, missing, example, tools, servers, site }) {
 <button type="button" class="btn silver" data-copy-from="setup">Copy the setup prompt</button>
 <details><summary>Read the prompt</summary><pre id="setup" tabindex="0">${h(PROMPT)}</pre></details></div>
 <h3 class="self">Or try it once first</h3>
-<p class="once">Run this in your project’s folder. It adds nothing to your project, and needs Node 18 or later and Git.</p>${copy(TRY, 'the command to try it once')}
+<p class="once">Run this in your project’s folder. It adds nothing to your project, and needs Node 18 or later.</p>${copy(TRY, 'the command to try it once')}
 <h3 class="self">Or add it yourself</h3>
 <details name="agent"><summary><h4>Claude Code</h4></summary><div>
 <ol class="steps"><li><p>Open <a href="https://claude.ai/customize/plugins">Plugins in your Claude account</a>, choose Add, then Add marketplace.</p></li>
