@@ -24,7 +24,7 @@ code,pre,textarea{font-family:var(--mono);font-size:.88em}
 .name{font:900 25px/44px Anybody,sans-serif;font-stretch:150%;letter-spacing:-.03em;text-decoration:none;color:var(--w)}
 .bar nav{display:flex;gap:26px}.bar nav a{line-height:44px;text-decoration:none;font-weight:600}.bar nav a:hover{text-decoration:underline}
 
-.btn{font:800 17px/1.1 Anybody,sans-serif;font-stretch:108%;display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border:0;border-radius:25px;background:var(--w);color:#fff;text-decoration:none;cursor:pointer;transition:transform .14s ease-out;touch-action:manipulation}
+.btn{font:800 17px/1.1 Anybody,sans-serif;font-stretch:108%;white-space:nowrap;display:inline-flex;align-items:center;min-height:50px;padding:0 22px;border:0;border-radius:25px;background:var(--w);color:#fff;text-decoration:none;cursor:pointer;transition:transform .14s ease-out;touch-action:manipulation}
 .btn:active{transform:scale(.97)}
 .btn.ink{background:var(--ink)}.btn.white{background:#fff;color:var(--w)}
 .link{font:600 17px/44px Familjen,sans-serif;background:none;border:0;padding:0;color:inherit;text-decoration:underline;text-underline-offset:.25em;text-decoration-thickness:2px;cursor:pointer;display:inline-block}
@@ -32,8 +32,8 @@ code,pre,textarea{font-family:var(--mono);font-size:.88em}
 
 .hero{padding-top:22px}.hero h1{padding:0 var(--pad)}
 h1 .bad{display:inline-block;transform:rotate(6deg) translateY(.05em)}
-.say{padding:22px var(--pad) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px 48px}.say>p{max-width:590px;font-size:19px;line-height:1.42}
-.go{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}.hint{font-size:15.5px;margin-top:8px}
+.say{padding:22px var(--pad) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px 48px}.say>p{max-width:590px;flex:0 1 590px;font-size:19px;line-height:1.42}
+.go{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}.say>div{flex:none}.hint{font-size:15.5px;margin-top:8px}
 .toy{position:relative;z-index:2;height:300px;scroll-margin-top:-24px}
 #line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 #line text{font-family:Anybody,sans-serif;font-weight:800;pointer-events:none}#line .mid{font-stretch:88%}#line .slim{font-stretch:72%}#line .small{font-weight:650;font-stretch:78%}
