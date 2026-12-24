@@ -213,7 +213,7 @@ const told = () => new Promise((done) => {
 
 const HELP = `Wire: does anything today affect this project?
 
-  check.mjs [folder]    compare the project in this folder (or the one named) with Wire's feed
+  [folder]              the project to look at; this folder if you leave it out
   --all                 every place a model is named, in tests, docs and long lists too
   --json                the answer as data
 
