@@ -30,7 +30,7 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 106,
+  "votes": 119,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -84,18 +84,18 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
+  "id": "2612.37079",
+  "title": "Parallelizing Flows for One-Pass Action Generation",
+  "votes": 72,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.37079"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29160"
- },
- {
-  "id": "2612.37079",
-  "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 65,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.37079"
  },
  {
   "id": "2612.19990",
