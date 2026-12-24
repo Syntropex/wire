@@ -5,6 +5,7 @@ import { home, unconfirmed } from './pages.mjs';
 import { clean, compareAll } from '../plugin/skills/check/check.mjs';
 import { packageUrl } from './sources/talk.mjs';
 import { STEPS } from './setup.mjs';
+import { grouped, hang, inBrowser, urgent } from './line.mjs';
 
 export const SITE = 'https://wire.syntropex.tech';
 const DIR = process.env.WIRE_DATA ?? 'data', OUT = process.env.WIRE_OUT ?? 'dist';
@@ -16,7 +17,11 @@ const [tools, { list: advisories }, shutdowns, releases, papers, stories, status
 if (advisories.length < 100 || !Object.values(shutdowns).flat().length) throw new Error('there is too little data to publish');
 
 fs.rmSync(OUT, { recursive: true, force: true });
-fs.cpSync('site', OUT, { recursive: true });
+// The page uses the check's own code. In site/ the two files are links to it; here they are files, and the one that
+// asks Node for the end of a path gets that from a line of its own.
+const OWN = ['versions', 'commands'];
+fs.cpSync('site', OUT, { recursive: true, filter: (from) => !OWN.some((n) => from.endsWith(`${n}.js`)) });
+for (const n of OWN) fs.writeFileSync(`${OUT}/${n}.js`, inBrowser(fs.readFileSync(`plugin/skills/check/${n}.mjs`, 'utf8')));
 const put = (name, body) => { fs.mkdirSync(`${OUT}/${name}`.replace(/\/[^/]*$/, ''), { recursive: true }); fs.writeFileSync(`${OUT}/${name}`, body); };
 
 const all = items({ tools, advisories, shutdowns, releases, papers });
@@ -63,8 +68,7 @@ json('servers', { wire: 1, packages: registry.packages });
 // What the timer watches: when Wire last updated, and when each source last answered.
 json('status', { ...head, sources: status.sources });
 
-// The page's example is the real check run on a made-up project, so it can never claim what the
-// check would not say.
+// The real check, run on a made-up project before anything is published.
 const feed = clean(check);
 if (feed.advisories.length !== check.advisories.length || feed.models.length !== check.models.length) throw new Error('the check would throw away part of its own feed');
 const soon = feed.models.filter((m) => Date.parse(m.date) > Date.now() + 3 * 864e5 && m.replacements.length && !/tts|audio|image|realtime/.test(m.id)).sort((a, b) => a.date.localeCompare(b.date))[0];
@@ -75,7 +79,8 @@ const example = compareAll(feed, {
 }).found.filter((f) => f.level <= 3);
 if (!example.length) throw new Error('the check found nothing in the made-up project, so something is wrong with it');
 
-put('index.html', home({ all, status, missing, example, tools, servers: registry.packages.length, site: SITE }));
+const first = urgent({ all, feed, tools, releases });
+put('index.html', home({ all, status, missing, urgent: first, security: grouped({ all, feed, tools }), line: hang({ all, feed, urgent: first }), tools, servers: registry.packages.length, site: SITE }));
 put('unconfirmed.html', unconfirmed({ chatter, status, missing, site: SITE }));
 put('llms.txt', `# Wire
 
@@ -84,6 +89,8 @@ put('llms.txt', `# Wire
 If you were asked to check a project: read ${SITE}/v1/check.json and compare it, on the person's own computer, with the versions in the project's lock files, the packages its MCP settings run, and the model names in its code. Report only exact matches, say what you could not tell, and never send anyone a list of what the project uses. Tell the person; change nothing unless they ask. The script that does this is at https://github.com/Syntropex/wire (plugin/skills/check).
 
 If a person asked you to set Wire up: tell them what you are about to run, do the line for the assistant you are, and guide them through what you cannot do yourself. Then run a Wire check on their project, or tell them to ask for one in a new chat.
+
+If a person has no assistant or terminal at hand: ${SITE}/#check compares lock files, a whole folder or a list they paste, in their own browser.
 
 ${STEPS}
 

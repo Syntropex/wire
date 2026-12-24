@@ -35,46 +35,52 @@ const h = (s) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 const found = said.split(/\n(?=\d+\. )/).slice(1).map((f) => f.split('\n').map((l) => l.trim()).filter(Boolean));
 if (found.length !== 3) throw new Error(`expected three answers:\n${said}`);
 
-const css = `
-  html, body { background: transparent; } body { width: max-content; }
-  .pic { background: var(--kit-stage); border-radius: 20px; overflow: hidden; position: relative; }
-  .big { font-weight: 650; letter-spacing: -0.035em; line-height: 1.04; }
-  .by { display: flex; align-items: center; gap: 22px; } .by b { font-weight: 650; font-size: 34px; letter-spacing: -0.02em; line-height: 40px; padding-left: 22px; border-left: 2px solid var(--kit-line-strong); }
-  .wide { display: grid; grid-template-columns: 1.08fr 1fr; align-items: center; gap: 56px; padding: 0 64px; } .wide .big { margin-top: 40px; font-size: 58px; } .wide .lede { margin-top: 24px; font-size: 25px; line-height: 1.45; }
-  .wide .proof > img { padding-inline: 20px; } .wide .answer { padding: 24px 26px; font-size: 20px; } .wide .answer .level { font-size: 18px; padding: 5px 12px; } .wide .where { font-size: 17px; margin-top: 10px; }
-  .chat { width: 1280px; padding: 40px 48px 44px; } .ask { display: table; margin-left: auto; padding: 12px 20px; border-radius: 12px; background: var(--kit-raised); font: 400 20px/1.5 var(--kit-mono); }
-  .chat ol { margin-top: 26px; display: grid; gap: 14px; } .chat .answer { font-size: 22px; line-height: 1.45; padding: 22px 26px; } .chat .where { font-size: 17px; margin-top: 8px; } .chat .first { font-size: 24px; font-weight: 600; margin-top: 8px; }
-  .phone.wide { grid-template-columns: 1fr; gap: 26px; padding: 44px 36px 40px; } .phone.wide .big { margin-top: 30px; font-size: 57px; } .phone .answer, .phone.chat .answer { font-size: 25px; } .phone .where, .phone.chat .where { font-size: 20px; } .phone.wide .proof > img { width: 82%; }
-  .phone.chat { width: 640px; padding: 32px 30px; } .phone .ask { font-size: 24px; } .phone.chat .first { font-size: 28px; }
-  .tile { width: 400px; height: 250px; display: grid; place-items: end center; } .tile img { width: 340px; }
-`;
-const answer = ([what, where]) => `<div class="answer"><p>${h(what.replace(/^\d+\. /, ''))}</p><p class="where">${h(where)}</p></div>`;
-const first = answer(found[0]).replace('<p>', '<p class="mark"><span class="level critical">Malicious release</span></p><p>');
-const wide = (w, hgt, more = '', style = '') => `<div class="pic wide ${more}" style="width:${w}px;height:${hgt}${style}"><div><p class="by"><img src="/brand/lockup-dark.svg" alt="" width="172" height="44"><b>Wire</b></p><p class="big">Does anything today affect your project?</p><p class="lede">A free daily check for the AI tools you build with. It sends nothing about your project.</p></div><div class="proof"><img src="/brand/hero.svg" alt="">${first}</div></div>`;
+const FONTS = '<link rel="stylesheet" href="/style.css">';
+const css = `body { width: max-content; overflow: visible; background: transparent; }
+  .pic { width: 1280px; background: #e9eeff; border-radius: 26px; padding: 40px 48px 44px; } .ask { display: table; margin: 0 0 26px auto; padding: 12px 20px; border-radius: 12px; background: #1238e6; color: #fff; font: 600 20px/1.5 var(--mono); }
+  .first { font: 900 44px/1 Anybody; font-stretch: 125%; letter-spacing: -.02em; margin-bottom: 24px; } ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+  li { background: #fff; border-left: 14px solid #d9150b; border-radius: 12px; padding: 20px 24px; font-size: 22px; line-height: 1.4; } .where { font: 500 17px/1.5 var(--mono); margin-top: 8px; }
+  .phone { width: 640px; padding: 32px 26px; } .phone li { font-size: 25px; } .phone .where { font-size: 21px; } .phone .ask { font-size: 24px; } .phone .first { font-size: 38px; }`;
+const said3 = (more) => `<div class="pic${more}"><p class="ask">/wire:check</p><p class="first">3 things affect this project</p><ol>${found.map(([what, where]) => `<li>${h(what.replace(/^\d+\. /, ''))}<p class="where">${h(where)}</p></li>`).join('')}</ol></div>`;
 
+// What hangs on the wire in the pictures that stay: what Wire follows, and warnings that will still be true next year.
+const HUNG = [
+  { s: 'shirt', c: 'ink', n: ['Coding', 'agents'], t: [] },
+  { s: 'towel', c: 'red', n: ['litellm', '1.82.8'], t: ['Malicious', 'release'], m: 1 },
+  { s: 'shirt', c: 'white', n: ['MCP', 'servers'], t: [], m: 1 },
+  { s: 'sock', c: 'red', n: ['gpt-4o'], t: ['Ends 2027'], m: 1 },
+  { s: 'towel', c: 'ink', n: ['AI', 'libraries'], t: [] },
+  { s: 'shirt', c: 'red', n: ['openclaw', 'before 2026.7.1'], t: ['Known hole'] },
+  { s: 'towel', c: 'white', n: ['Agent', 'frameworks'], t: [] },
+];
 const browser = await chromium.launch();
-const draw = async (file, body, scale) => {
-  const page = await browser.newPage({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: scale });
-  await page.goto(`${at}/robots.txt`);
-  await page.setContent(`<!doctype html><link rel="stylesheet" href="${at}/kit-tokens.css"><link rel="stylesheet" href="${at}/style.css"><style>${css}</style>${body.replaceAll('src="/', `src="${at}/`)}`, { waitUntil: 'networkidle' });
-  await page.evaluate(() => document.fonts.ready);
+/** The page's own first screen, without its buttons and menu. */
+const first = async (file, width, height, scale, more = '') => {
+  const page = await browser.newPage({ viewport: { width, height }, deviceScaleFactor: scale, reducedMotion: 'reduce' });
+  await page.route(`${at}/`, async (route) => { const r = await route.fetch(); await route.fulfill({ response: r, headers: { 'content-type': 'text/html' }, body: (await r.text()).replace(/data-line="[^"]*"/, () => `data-line="${h(JSON.stringify(HUNG))}"`) }); });
+  await page.goto(`${at}/`);
+  await page.addStyleTag({ content: `.bar nav, .start, .ctl, .stale, .urgent, .add, .news, #trust { display: none !important; } h1 { font-size: ${width > 600 ? 84 : 54}px !important; max-width: 1000px; } .say > p { max-width: 760px !important; } .toy { height: 330px !important; } ${more}` });
+  await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(900);
+  await page.screenshot({ path: file });
+  await page.close();
+};
+const draw = async (file, body) => {
+  const page = await browser.newPage({ viewport: { width: 1400, height: 900 }, deviceScaleFactor: 1.5 });
+  await page.route(`${at}/picture`, (route) => route.fulfill({ contentType: 'text/html', body: `<!doctype html>${FONTS}<style>${css}</style>${body}` }));
+  await page.goto(`${at}/picture`); await page.evaluate(() => document.fonts.ready);
   await page.locator('.pic').screenshot({ path: file, omitBackground: true });
   await page.close();
 };
 const news = async () => {
   const page = await browser.newPage({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1.5 });
-  await page.goto(`${at}/`, { waitUntil: 'networkidle' });
-  const [a, b] = await page.evaluate(() => { document.querySelector('.bar').style.position = 'static'; scrollTo(0, 0); return ['security', 'shutdowns'].map((id) => document.getElementById(id).getBoundingClientRect()).map((r, i) => (i ? r.bottom : r.top)); });
-  await page.screenshot({ path: path.join(out, 'news.png'), fullPage: true, clip: { x: 40, y: a + 1, width: 1200, height: b - a - 1 } });
+  await page.goto(`${at}/`); await page.evaluate(() => document.fonts.ready); await page.waitForTimeout(900);
+  const [top, bottom] = await page.evaluate(() => { document.querySelector('.bar').style.position = 'static'; scrollTo(0, 0); return [document.getElementById('urgent').getBoundingClientRect().top + 8, document.getElementById('urgent').getBoundingClientRect().bottom + 16]; });
+  await page.screenshot({ path: path.join(out, 'news.png'), fullPage: true, clip: { x: 0, y: top, width: 1280, height: bottom - top } });
   await page.close();
 };
 fs.mkdirSync(out, { recursive: true });
 await Promise.all([
-  draw(path.join(out, 'banner.png'), wide(1280, '540px'), 1.5),
-  draw(path.join(out, 'banner-phone.png'), wide(640, 'auto', 'phone'), 1.5),
-  draw(path.join(root, 'site/card.png'), wide(1200, '630px', '', ';border-radius:0'), 1),
-  ...[['check', ''], ['check-phone', ' phone']].map(([name, more]) => draw(path.join(out, `${name}.png`), `<div class="pic chat${more}"><p class="ask">/wire:check</p><p class="first">3 things affect this project</p><ol>${found.map((f) => `<li>${answer(f)}</li>`).join('')}</ol></div>`, 1.5)),
-  ...['security', 'shutdowns', 'releases', 'research'].map((n) => draw(path.join(out, `${n}.png`), `<div class="pic tile"><img src="/brand/${n}.svg" alt=""></div>`, 1.5)),
-  news(),
+  first(path.join(out, 'banner.png'), 1280, 640, 1.5), first(path.join(out, 'banner-phone.png'), 430, 640, 2), first(path.join(root, 'site/card.png'), 1200, 630, 1),
+  draw(path.join(out, 'check.png'), said3('')), draw(path.join(out, 'check-phone.png'), said3(' phone')), news(),
 ]);
 await browser.close(); server.close();
