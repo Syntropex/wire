@@ -2,14 +2,14 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 209,
+  "votes": 211,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 204,
+  "votes": 206,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 48,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
+ },
+ {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
@@ -217,6 +224,13 @@
   "url": "https://arxiv.org/abs/2612.29005"
  },
  {
+  "id": "2612.39353",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "votes": 44,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39353"
+ },
+ {
   "id": "2612.35234",
   "title": "Keep Moving, Robot",
   "votes": 43,
@@ -236,20 +250,6 @@
   "votes": 40,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34071"
- },
- {
-  "id": "2612.39353",
-  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-  "votes": 40,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39353"
- },
- {
-  "id": "2612.32186",
-  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 39,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32186"
  },
  {
   "id": "2612.36998",
