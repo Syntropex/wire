@@ -2,7 +2,7 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 206,
+  "votes": 209,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -238,6 +238,20 @@
   "url": "https://arxiv.org/abs/2612.34071"
  },
  {
+  "id": "2612.39353",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "votes": 40,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39353"
+ },
+ {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 39,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
+ },
+ {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
   "votes": 38,
@@ -264,19 +278,5 @@
   "votes": 36,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29491"
- },
- {
-  "id": "2612.35428",
-  "title": "Intellect-4",
-  "votes": 36,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35428"
- },
- {
-  "id": "2612.29342",
-  "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
-  "votes": 35,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29342"
  }
 ]
