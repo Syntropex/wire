@@ -1,4 +1,4 @@
-<p align="center"><a href="https://wire.syntropex.tech"><picture><source media="(max-width: 600px)" srcset="docs/pictures/banner-phone.png"><img src="docs/pictures/banner.png" width="100%" alt="Wire by Syntropex: shake out the bad ones. A free daily check for the AI tools your project depends on. Software hangs on a blue wire like washing; the red pieces are litellm 1.82.8, a malicious release, gpt-4o, which ends in 2027, and an openclaw with a known hole."></picture></a></p>
+<p align="center"><a href="https://wire.syntropex.tech"><picture><source media="(max-width: 600px)" srcset="docs/pictures/banner-phone.png"><img src="docs/pictures/banner.png" width="100%" alt="Wire by Syntropex: find the bad ones. A free daily check for the AI tools your project depends on. Software hangs on a blue wire as light bulbs; the bad ones are litellm 1.82.8, a malicious release, gpt-4o, which ends in 2027, and an openclaw with a known hole."></picture></a></p>
 
 # Wire
 

@@ -10,7 +10,7 @@ const make = (tag, cls, ...kids) => { const e = document.createElement(tag); if 
 const told = make('p', 'sr'); told.setAttribute('role', 'status'); $('#toy').append(told); $('.ctl').hidden = false;
 const say = (t) => { told.textContent = t; };
 const line = toy({ box: $('#toy'), svg: $('#line'), chat: $('#chat'), shakeButton: $('#shake'), soundButton: $('#sound'), still, told: say });
-const news = () => line.hang(JSON.parse($('#toy').dataset.line), { on: () => document.querySelectorAll('#urgent .first > li'), words: 'The bad ones fell off. A lineworker hung up what to use instead.' });
+const news = () => line.hang(JSON.parse($('#toy').dataset.line), { on: () => document.querySelectorAll('#urgent .first > li'), words: 'The bad ones fell out. A lineworker put in what to use instead.' });
 
 let w = 0, tall = 0;
 const fit = () => { const b = $('#toy'); if (b.clientWidth !== w || Math.abs(b.clientHeight - tall) > 1) { w = b.clientWidth; tall = b.clientHeight; line.size(); } };
@@ -64,7 +64,7 @@ async function check(inputs, { example = false, skipped = [], cut = false } = {}
   if (r.outside.length) { await known(); if (mine !== turn) return; r = run(got, feed); }
   const isModel = (n) => /^(gpt|claude|gemini|o\d|text-embedding|whisper|tts)(-|$)/i.test(n), alive = r.outside.filter(isModel); r.outside = r.outside.filter((n) => !isModel(n));
   const nBad = r.bad.length, compared = r.clean.length + r.maybe.length + nBad + alive.length, files = inputs.filter((i) => i.name), from = example ? 'This made-up project was' : files.length === 1 ? `${files[0].name} was` : files.length ? `${files.length} files were` : 'Your list was';
-  const kids = head(nBad ? `${many(nBad, 'thing')} to take down` : r.maybe.length ? 'Nothing certain, some to look at' : compared ? 'Nothing Wire knows about matches' : 'Nothing here to compare',
+  const kids = head(nBad ? `${many(nBad, 'thing')} to replace` : r.maybe.length ? 'Nothing certain, some to look at' : compared ? 'Nothing Wire knows about matches' : 'Nothing here to compare',
     ...(nBad || r.maybe.length ? [] : [compared ? 'That is not the same as safe. It means that no hole, malicious release or shutdown on Wire’s list names what you have.' : 'Wire follows AI tools and published MCP packages. It follows none of these, so it knows nothing about them either way.']));
   if (Date.now() - Date.parse(feed.updated) > feed.staleAfterHours * 36e5) kids.push(make('p', 'late', `Wire’s list has not been updated for more than ${feed.staleAfterHours} hours, so something newer may be missing.`));
   if (feed.missing.length) kids.push(make('p', 'late', `These sources could not be read last time, so what they say may be older: ${feed.missing.join(', ')}.`));
@@ -83,7 +83,7 @@ async function check(inputs, { example = false, skipped = [], cut = false } = {}
   foot.append(make('p', '', `${from} compared in this page with Wire’s list, updated ${day(feed.updated)}, ${feed.updated.slice(11, 16)} UTC. Nothing was sent.`)); kids.push(foot);
   show(...kids);
   const hung = pieces({ ...r, bad: many_ });
-  if (hung.length) line.hang(hung, { on: () => document.querySelectorAll('#mine .first > li'), words: 'The bad ones fell off.', shaken: true });
+  if (hung.length) line.hang(hung, { on: () => document.querySelectorAll('#mine .first > li'), words: 'The bad ones fell out.', shaken: true });
   paste(false); $('#toy').scrollIntoView({ block: 'start' });
 }
 

@@ -34,7 +34,7 @@ code,pre,textarea{font-family:var(--mono);font-size:.88em}
 h1 .bad{display:inline-block;transform:rotate(6deg) translateY(.05em)}
 .say{padding:22px var(--pad) 0;display:flex;justify-content:space-between;align-items:flex-start;gap:16px 48px}.say>p{max-width:590px;font-size:19px;line-height:1.42}
 .go{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center}.say>div{flex:none}.hint{font-size:15.5px;margin-top:8px}
-.toy{position:relative;z-index:2;height:300px;scroll-margin-top:-24px}
+.toy{position:relative;z-index:2;height:324px;scroll-margin-top:-24px}
 #line{position:absolute;inset:0;width:100%;height:100%;overflow:visible;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none}
 #line text{font-family:Anybody,sans-serif;font-weight:800;pointer-events:none}#line .mid{font-stretch:88%}#line .slim{font-stretch:72%}#line .small{font-weight:650;font-stretch:78%}
 .chat{position:absolute;left:0;top:0;background:var(--ink);color:#fff;border-radius:12px;padding:9px 14px;font-weight:600;font-size:15.5px;line-height:1.25;width:max-content;max-width:250px;opacity:0;pointer-events:none;transition:opacity .2s;z-index:3}
@@ -93,12 +93,12 @@ footer{padding:clamp(56px,6vw,80px) var(--pad) 40px;display:grid;gap:8px}
 footer p{display:flex;flex-wrap:wrap;gap:0 26px}footer a{line-height:44px}
 .made a{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:600}footer .small{display:block;font-size:15.5px;max-width:78ch}
 
-@media(min-width:601px) and (max-height:800px){.toy{height:272px}}
+@media(min-width:601px) and (max-height:800px){.toy{height:292px}}
 @media(max-width:1000px){.first{grid-template-columns:1fr 1fr;gap:26px 28px}.say{flex-direction:column}}
 @media(max-width:900px){.add,.lists{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.bar nav .wide{display:none}.safe{text-align:left}.lab img{height:30px}}
 @media(max-width:600px){
 body{font-size:16.5px}h1{font-size:12vw}.hero{padding-top:8px}.say{padding-top:14px;gap:12px}.say>p{font-size:17px;line-height:1.38}.hint{font-size:15px;margin-top:4px}
-.names{gap:8px}.bar{height:56px}.bar nav{gap:16px}.bar nav a{font-size:16px}.name{font-size:22px}.toy{height:228px}.shake,.yours{gap:8px 12px}.yours b{flex-basis:100%;margin-top:8px}.ctl .btn{font-size:14.5px;padding:0 12px}.ctl .link{font-size:15.5px}.yours{gap:4px 10px}.go{gap:4px 16px}.go .btn{font-size:15px;padding:0 16px;min-height:48px}.go .link{font-size:16px}.urgent{padding-top:30px}
+.names{gap:8px}.bar{height:56px}.bar nav{gap:16px}.bar nav a{font-size:16px}.name{font-size:22px}.toy{height:266px}.shake,.yours{gap:8px 12px}.yours b{flex-basis:100%;margin-top:8px}.ctl .btn{font-size:14.5px;padding:0 12px}.ctl .link{font-size:15.5px}.yours{gap:4px 10px}.go{gap:4px 16px}.go .btn{font-size:15px;padding:0 16px;min-height:48px}.go .link{font-size:16px}.urgent{padding-top:30px}
 .facts{grid-template-columns:1fr;gap:26px;margin-top:26px}.first{grid-template-columns:1fr;gap:18px}.first .d{margin-top:0}
 .btn{padding:0 20px;font-size:16px;font-stretch:100%}.talk h1{font-size:9vw}
 }
