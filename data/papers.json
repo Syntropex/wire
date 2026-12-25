@@ -2,7 +2,7 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 216,
+  "votes": 223,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -58,7 +58,7 @@
  {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 93,
+  "votes": 94,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
  },
@@ -105,6 +105,13 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 65,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
   "votes": 64,
@@ -117,13 +124,6 @@
   "votes": 63,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.19990"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 63,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.29238",
