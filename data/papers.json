@@ -58,9 +58,16 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 99,
+  "votes": 100,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
+ },
+ {
+  "id": "2612.41291",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "votes": 96,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.37079",
@@ -68,13 +75,6 @@
   "votes": 94,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
- },
- {
-  "id": "2612.41291",
-  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 94,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.35593",
@@ -112,6 +112,13 @@
   "url": "https://arxiv.org/abs/2612.31967"
  },
  {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 72,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
@@ -119,16 +126,9 @@
   "url": "https://arxiv.org/abs/2612.29160"
  },
  {
-  "id": "2612.32186",
-  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 71,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32186"
- },
- {
   "id": "2612.35112",
   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-  "votes": 67,
+  "votes": 68,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
  },
