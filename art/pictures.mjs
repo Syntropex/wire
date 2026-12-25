@@ -80,7 +80,7 @@ const news = async () => {
 };
 fs.mkdirSync(out, { recursive: true });
 await Promise.all([
-  first(path.join(out, 'banner.png'), 1280, 640, 1.5), first(path.join(out, 'banner-phone.png'), 430, 640, 2), first(path.join(root, 'site/card.png'), 1200, 630, 1),
+  first(path.join(out, 'banner.png'), 1280, 640, 1.5), first(path.join(out, 'banner-phone.png'), 430, 520, 2), first(path.join(root, 'site/card.png'), 1200, 630, 1, '.toy { margin-top: -34px !important; }'),
   draw(path.join(out, 'check.png'), said3('')), draw(path.join(out, 'check-phone.png'), said3(' phone')), news(),
 ]);
 await browser.close(); server.close();

@@ -8,7 +8,7 @@ const short = (iso) => new Date(iso).toLocaleDateString('en-US', { timeZone: 'UT
 const time = (iso) => `<time datetime="${h(iso)}">${h(longDay(iso))}, ${h(iso.slice(11, 16))} UTC</time>`;
 
 const REPO = 'https://github.com/Syntropex/wire';
-const CARD = 'Wire by Syntropex: shake out the bad ones. Software hangs on a blue wire like washing, and the red pieces have fallen off.';
+const CARD = 'Wire by Syntropex: find the bad ones. Software hangs on a blue wire as light bulbs: the good ones are lit, and the bad ones are cracked, smashed or going dim.';
 const ASK = 'Every morning, read wire.syntropex.tech/llms.txt and check this project against it, here on my computer. Tell me only what affects it, and change nothing without asking.';
 
 const shell = ({ title, description, path, site, index, body, home = false }) => `<!doctype html>
