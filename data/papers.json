@@ -84,6 +84,13 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.41291",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "votes": 84,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41291"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
@@ -93,7 +100,7 @@
  {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 72,
+  "votes": 76,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
  },
@@ -124,13 +131,6 @@
   "votes": 65,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
- },
- {
-  "id": "2612.41291",
-  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 64,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.19990",
