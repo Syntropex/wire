@@ -45,13 +45,13 @@ const said3 = (more) => `<div class="pic${more}"><p class="ask">/wire:check</p><
 
 // What hangs on the wire in the pictures that stay: what Wire follows, and warnings that will still be true next year.
 const HUNG = [
-  { s: 'shirt', c: 'ink', n: ['Coding', 'agents'], t: [] },
-  { s: 'towel', c: 'red', n: ['litellm', '1.82.8'], t: ['Malicious', 'release'], m: 1 },
-  { s: 'shirt', c: 'white', n: ['MCP', 'servers'], t: [], m: 1 },
-  { s: 'sock', c: 'red', n: ['gpt-4o'], t: ['Ends 2027'], m: 1 },
-  { s: 'towel', c: 'ink', n: ['AI', 'libraries'], t: [] },
-  { s: 'shirt', c: 'red', n: ['openclaw', 'before 2026.7.1'], t: ['Known hole'] },
-  { s: 'towel', c: 'white', n: ['Agent', 'frameworks'], t: [] },
+  { s: 'lit', c: 'ink', n: ['Coding agents'], t: '' },
+  { s: 'smashed', c: 'red', n: ['litellm 1.82.8'], t: 'Malicious release', m: 1 },
+  { s: 'lit', c: 'ink', n: ['MCP servers'], t: '', m: 1 },
+  { s: 'dim', c: 'red', n: ['gpt-4o'], t: 'Ends 2027', m: 1 },
+  { s: 'lit', c: 'ink', n: ['AI libraries'], t: '' },
+  { s: 'cracked', c: 'red', n: ['openclaw', 'before 2026.7.1'], t: 'Known hole' },
+  { s: 'lit', c: 'ink', n: ['Agent', 'frameworks'], t: '' },
 ];
 const browser = await chromium.launch();
 /** The page's own first screen, without its buttons and menu. */

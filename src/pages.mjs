@@ -85,16 +85,16 @@ const copy = (text, label) => `<div class="cp"><code>${h(text)}</code><button ty
 export function home({ all, status, missing, urgent, security = all.filter((i) => i.section === 'security'), line, tools, servers, site }) {
   const of = (s) => all.filter((i) => i.section === s);
   return shell({
-    title: 'Wire: shake the bad ones out of your project', path: '/', site, index: true, home: true,
+    title: 'Wire: find the bad ones in your project', path: '/', site, index: true, home: true,
     description: 'A free daily check for the AI tools your project depends on: security holes, malicious releases and model shutdowns. It runs on your computer and sends nothing about your project.',
     body: `${stale(status, missing)}
-<section class="hero"><h1>Shake out the <span class="bad">bad</span> ones</h1>
+<section class="hero"><h1>Find the <span class="bad">bad</span> ones</h1>
 <div class="say"><p>Wire is a free daily check for the AI tools your project depends on. It finds security holes, malicious releases and models about to shut down, and tells you the fix.</p>
 <div class="start"><p class="go"><button type="button" class="btn" data-copy-from="setup">Copy the setup prompt</button></p>
 <p class="hint">Paste the prompt into your AI assistant to set it up.</p></div></div>
 <div class="toy" id="toy" data-line="${h(JSON.stringify(line))}"><svg id="line" aria-hidden="true"></svg><p id="chat" class="chat" aria-hidden="true"></p></div>
-<div class="ctl" id="check" hidden><p class="shake"><button type="button" id="shake" class="btn ink">Shake the wire</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button></p>
-<p class="yours"><b id="yours-t">Now hang yours up</b><label class="btn line file">Open files<input type="file" id="file" multiple aria-describedby="yours-d"></label><button class="btn line" type="button" id="write" aria-expanded="false" aria-controls="box">Paste a list</button><button class="link" type="button" id="sample">Try an example</button></p>
+<div class="ctl" id="check" hidden><p class="shake"><button type="button" id="shake" class="btn ink">Swap the bad ones</button><button type="button" id="sound" class="snd" aria-pressed="true">Sound on</button></p>
+<p class="yours"><b id="yours-t">Now check yours</b><label class="btn line file">Open files<input type="file" id="file" multiple aria-describedby="yours-d"></label><button class="btn line" type="button" id="write" aria-expanded="false" aria-controls="box">Paste a list</button><button class="link" type="button" id="sample">Try an example</button></p>
 <p class="safe" id="yours-d">Lock files, <code>package.json</code>, <code>requirements.txt</code>, MCP settings or code<span class="mouse">, or drop your whole folder here</span>. It is compared in this page and never sent.</p>
 <form class="box" id="box" novalidate hidden><label for="paste">Package names with versions, or a whole file. One per line works.</label>
 <textarea id="paste" rows="6" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="litellm==1.82.8&#10;openai==3.76.0&#10;gpt-4o"></textarea>

@@ -97,6 +97,11 @@ wrong**.
   each red thing falls onto its own card, and a lineworker hangs up what to use instead, if there is anything. A tap says
   what a thing is. `site/pieces.js` turns findings into things to hang, for both. What is said of the news is what the
   daily check finds, and a new version with a known hole is never hung up as good.
+- **Bulbs, not washing** (the owner, December 25, 2026, who asked whether to change it from clothes: a red shirt has to be
+  explained and a broken bulb does not). Each thing is a bulb with a tag: lit when nothing is listed, cracked for a known
+  hole, smashed for a malicious release, dimming for a model about to end, off when it can't be told. Only the tag has
+  words. A tap breaks a bulb, any bulb, and the lineworker screws in what to use instead, or the same one again if nothing
+  was wrong with it. Yellow is only ever light. Flat: no glow, and nothing flickers.
 - `site/toy.js` moves the wire: one loop, stopped at rest, off screen and on a hidden tab. Sound is made only after a
   press. Reduced motion swaps the things with no movement. With no script the wire is gone, and the cards say it all.
 - **Checking your own files.** `site/check.js` reads them in the browser and compares them with `/v1/check.json`, the daily

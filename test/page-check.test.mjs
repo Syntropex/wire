@@ -143,7 +143,7 @@ test('the red things on the wire are the urgent ones, in the same order, and not
 test('what a person checked hangs in the order of the answers, and nothing goes up instead when there is no fix', () => {
   const own = open({ ...raw, advisories: [...raw.advisories, { id: 'GHSA-aaaa-bbbb-hhhh', eco: 'npm', name: 'openai', severity: 'low', kind: 'a leak', ranges: [{ from: '0' }], url: URL_ }] });
   const r = run(read('litellm==1.82.8\nopenclaw@2.1.0\nopenai@3.0.0\ngpt-4o\nold-server@1.0.0\nlitellm', own), own, now), l = pieces(r, now);
-  assert.deepEqual(l.map((i) => [i.n[0], i.c, i.fix?.n.at(-1) ?? null]), [['litellm', 'red', '1.90.0'], ['gpt-4o', 'red', 'gpt-6-luna'], ['old-server', 'red', null], ['openai', 'red', null], ['litellm', 'white', null], ['openclaw', 'ink', null]]);
+  assert.deepEqual(l.map((i) => [i.n[0], i.c, i.fix?.n.at(-1) ?? null]), [['litellm 1.82.8', 'red', 'litellm 1.90.0'], ['gpt-4o', 'red', 'gpt-6-luna'], ['old-server', 'red', null], ['openai 3.0.0', 'red', null], ['litellm', 'white', null], ['openclaw 2.1.0', 'ink', null]]);
   assert.deepEqual(l.slice(0, r.bad.length).map((i) => i.c), r.bad.map(() => 'red'));
   assert.deepEqual([choose(l, 7).length, choose(l, 5).map((i) => i.c), choose(l.slice(0, 4), 3).length, choose([], 7)], [6, ['red', 'white', 'red', 'ink', 'red'], 3, []]);
 });

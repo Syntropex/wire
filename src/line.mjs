@@ -3,7 +3,7 @@
 import { compareAll } from '../plugin/skills/check/check.mjs';
 import { ending, fresh, holed, malicious } from '../site/pieces.js';
 
-const DAY = 864e5, ROOM = 14;   // letters a shirt has room for
+const DAY = 864e5, ROOM = 14;   // letters a tag has room for
 const NODE = "import path from 'node:path';";
 /** The check's own code as a browser can load it. The only thing it asks Node for is the last part of a path. */
 export function inBrowser(code) {
@@ -62,7 +62,7 @@ export function urgent({ all, feed, tools, releases = {} }, now = Date.now()) {
     const use = clear(feed, p, /^Update to (\S+) or later/.exec(hole.action)?.[1], now);
     const what = `${more ? `${same.length} new holes in ${names.get(hole.tool) ?? p.name}, the worst rated ${worst}` : `${hole.title}, rated ${hole.severity}`}.${same.some((i) => i.exploited) ? ' Attackers are using this now.' : ''}`;
     const act = use ? `Update to ${use} or later.` : more ? 'Update to the newest version.' : hole.action;
-    out.push({ name: p.name, what, act, source: hole.source, date: hole.date, piece: { ...holed(p.name, '', same.length, use), t: [more ? `${same.length} new holes` : 'New hole'], say: `${what} ${act}` } });
+    out.push({ name: p.name, what, act, source: hole.source, date: hole.date, piece: { ...holed(p.name, '', same.length, use), t: more ? `${same.length} new holes` : 'New hole', say: `${what} ${act}` } });
   }
   const gone = new Set(feed.models.map((m) => m.id));
   for (const i of all.filter((x) => x.section === 'shutdowns' && x.ends && Date.parse(x.ends) + DAY > now).slice(0, 2)) {
@@ -77,5 +77,5 @@ export function hang({ all, feed, urgent: first }, now = Date.now()) {
   const found = finder(feed, now), taken = new Set(first.map((i) => i.name));
   const good = all.filter((i) => i.section === 'releases' && !taken.has(i.packages[0].name) && !found(i.packages[0].eco, i.packages[0].name, i.version))
     .map((i) => ({ name: i.title.slice(0, -i.version.length - 1), i })).filter(({ name }) => name.length <= ROOM).slice(0, 7 - Math.min(4, first.length));
-  return [...first.map((i) => i.piece), ...good.map(({ name, i }, k) => fresh(name, i.version, i.date, k))];
+  return [...first.map((i) => i.piece), ...good.map(({ name, i }) => fresh(name, i.version, i.date))];
 }
