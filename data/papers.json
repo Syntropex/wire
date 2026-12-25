@@ -9,7 +9,7 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 213,
+  "votes": 214,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -121,7 +121,7 @@
  {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 62,
+  "votes": 63,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
  },
@@ -217,18 +217,18 @@
   "url": "https://arxiv.org/abs/2612.34577"
  },
  {
+  "id": "2612.39353",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "votes": 46,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39353"
+ },
+ {
   "id": "2612.30173",
   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
   "votes": 45,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.30173"
- },
- {
-  "id": "2612.39353",
-  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-  "votes": 45,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39353"
  },
  {
   "id": "2612.29005",
