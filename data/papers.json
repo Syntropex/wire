@@ -1,17 +1,17 @@
 [
  {
+  "id": "2612.39766",
+  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+  "votes": 213,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39766"
+ },
+ {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
   "votes": 212,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
- },
- {
-  "id": "2612.39766",
-  "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 208,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39766"
  },
  {
   "id": "2612.34628",
@@ -156,9 +156,23 @@
  {
   "id": "2612.39625",
   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 54,
+  "votes": 55,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
+ },
+ {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 55,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 54,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
  },
  {
   "id": "2612.34550",
@@ -187,13 +201,6 @@
   "votes": 49,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29072"
- },
- {
-  "id": "2612.32186",
-  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 49,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32186"
  },
  {
   "id": "2612.28863",
@@ -271,12 +278,5 @@
   "votes": 37,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35410"
- },
- {
-  "id": "2612.29491",
-  "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-  "votes": 36,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29491"
  }
 ]
