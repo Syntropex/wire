@@ -56,6 +56,13 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.41450",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "votes": 99,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41450"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 94,
@@ -65,7 +72,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 93,
+  "votes": 94,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -103,13 +110,6 @@
   "votes": 77,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
- },
- {
-  "id": "2612.41450",
-  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 72,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41450"
  },
  {
   "id": "2612.29160",
