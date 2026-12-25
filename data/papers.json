@@ -2,14 +2,14 @@
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 211,
+  "votes": 212,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 206,
+  "votes": 208,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -191,7 +191,7 @@
  {
   "id": "2612.32186",
   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 48,
+  "votes": 49,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
  },
@@ -252,18 +252,18 @@
   "url": "https://arxiv.org/abs/2612.34071"
  },
  {
+  "id": "2612.34004",
+  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+  "votes": 39,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34004"
+ },
+ {
   "id": "2612.36998",
   "title": "Looping Can Improve LLM Self-Assessment",
   "votes": 38,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36998"
- },
- {
-  "id": "2612.34004",
-  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "votes": 38,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34004"
  },
  {
   "id": "2612.35410",
