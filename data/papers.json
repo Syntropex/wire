@@ -9,14 +9,14 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 199,
+  "votes": 200,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
  {
   "id": "2612.37536",
   "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-  "votes": 189,
+  "votes": 193,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37536"
  },
@@ -114,7 +114,7 @@
  {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 62,
+  "votes": 63,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
  },
@@ -245,6 +245,13 @@
   "url": "https://arxiv.org/abs/2612.36998"
  },
  {
+  "id": "2612.34004",
+  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
+  "votes": 37,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34004"
+ },
+ {
   "id": "2612.29491",
   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
   "votes": 36,
@@ -264,13 +271,6 @@
   "votes": 36,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35410"
- },
- {
-  "id": "2612.34004",
-  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "votes": 36,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34004"
  },
  {
   "id": "2612.29342",
