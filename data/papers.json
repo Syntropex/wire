@@ -98,18 +98,25 @@
   "url": "https://arxiv.org/abs/2612.29160"
  },
  {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 71,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 70,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
+ },
+ {
   "id": "2612.35112",
   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
   "votes": 67,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 66,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.32044",
@@ -154,13 +161,6 @@
   "url": "https://arxiv.org/abs/2612.29132"
  },
  {
-  "id": "2612.32186",
-  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 58,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32186"
- },
- {
   "id": "2612.39625",
   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
   "votes": 56,
@@ -203,6 +203,13 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
+  "id": "2612.41291",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "votes": 49,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41291"
+ },
+ {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
@@ -210,18 +217,18 @@
   "url": "https://arxiv.org/abs/2612.28863"
  },
  {
+  "id": "2612.39353",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "votes": 47,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39353"
+ },
+ {
   "id": "2612.34577",
   "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
   "votes": 46,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
- },
- {
-  "id": "2612.39353",
-  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-  "votes": 46,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39353"
  },
  {
   "id": "2612.36232",
@@ -271,12 +278,5 @@
   "votes": 39,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34004"
- },
- {
-  "id": "2612.36998",
-  "title": "Looping Can Improve LLM Self-Assessment",
-  "votes": 38,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.36998"
  }
 ]
