@@ -2,7 +2,7 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 223,
+  "votes": 224,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -107,14 +107,14 @@
  {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 65,
+  "votes": 66,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 64,
+  "votes": 65,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
  },
@@ -156,7 +156,7 @@
  {
   "id": "2612.32186",
   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 57,
+  "votes": 58,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
  },
@@ -224,6 +224,13 @@
   "url": "https://arxiv.org/abs/2612.39353"
  },
  {
+  "id": "2612.36232",
+  "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+  "votes": 46,
+  "date": "2026-12-24T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.36232"
+ },
+ {
   "id": "2612.30173",
   "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
   "votes": 45,
@@ -271,12 +278,5 @@
   "votes": 38,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36998"
- },
- {
-  "id": "2612.35410",
-  "title": "BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout",
-  "votes": 37,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35410"
  }
 ]
