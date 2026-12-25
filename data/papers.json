@@ -65,7 +65,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 92,
+  "votes": 93,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -103,6 +103,13 @@
   "votes": 77,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
+  "id": "2612.41450",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "votes": 72,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41450"
  },
  {
   "id": "2612.29160",
@@ -271,12 +278,5 @@
   "votes": 40,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34071"
- },
- {
-  "id": "2612.34004",
-  "title": "EmbodiGrade: Benchmarking Embodied Generalization from Lab Skills to Real-World Works",
-  "votes": 39,
-  "date": "2026-12-24T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34004"
  }
 ]
