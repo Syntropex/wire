@@ -13,27 +13,6 @@
   "latest": "1.19.6",
   "recent": []
  },
- "pypi:aider-chat": {
-  "tool": "aider",
-  "eco": "PyPI",
-  "name": "aider-chat",
-  "latest": "0.86.2",
-  "recent": []
- },
- "npm:@anthropic-ai/claude-code": {
-  "tool": "claude-code",
-  "eco": "npm",
-  "name": "@anthropic-ai/claude-code",
-  "latest": "2.1.358",
-  "recent": []
- },
- "npm:@github/copilot": {
-  "tool": "github-copilot-cli",
-  "eco": "npm",
-  "name": "@github/copilot",
-  "latest": "1.0.129",
-  "recent": []
- },
  "npm:openclaw": {
   "tool": "openclaw",
   "eco": "npm",
@@ -46,45 +25,12 @@
    ]
   ]
  },
- "npm:@openai/codex": {
-  "tool": "codex-cli",
-  "eco": "npm",
-  "name": "@openai/codex",
-  "latest": "0.180.0",
-  "recent": [
-   [
-    "0.180.0",
-    "2026-12-23T01:52:57.450Z"
-   ],
-   [
-    "0.179.0",
-    "2026-12-17T23:07:06.769Z"
-   ],
-   [
-    "0.178.0",
-    "2026-12-15T22:19:09.151Z"
-   ],
-   [
-    "0.177.0",
-    "2026-12-11T00:37:24.385Z"
-   ],
-   [
-    "0.176.0",
-    "2026-12-10T19:58:49.538Z"
-   ],
-   [
-    "0.175.0",
-    "2026-12-09T02:00:04.501Z"
-   ],
-   [
-    "0.174.0",
-    "2026-12-04T02:12:08.941Z"
-   ],
-   [
-    "0.173.0",
-    "2026-12-02T02:23:00.683Z"
-   ]
-  ]
+ "pypi:aider-chat": {
+  "tool": "aider",
+  "eco": "PyPI",
+  "name": "aider-chat",
+  "latest": "0.86.2",
+  "recent": []
  },
  "npm:@qwen-code/qwen-code": {
   "tool": "qwen-code",
@@ -106,35 +52,11 @@
    ]
   ]
  },
- "pypi:mcp": {
-  "tool": "mcp-sdk",
-  "eco": "PyPI",
-  "name": "mcp",
-  "latest": "2.4.1",
-  "recent": [
-   [
-    "2.4.0",
-    "2026-12-18T23:43:52.000Z"
-   ]
-  ]
- },
- "pypi:mcp-server-git": {
-  "tool": "mcp-git-server",
-  "eco": "PyPI",
-  "name": "mcp-server-git",
-  "latest": "2026.12.18",
-  "recent": [
-   [
-    "2026.12.5",
-    "2026-12-05T09:10:51.000Z"
-   ]
-  ]
- },
- "npm:@continuedev/cli": {
-  "tool": "continue-cli",
+ "npm:@anthropic-ai/claude-code": {
+  "tool": "claude-code",
   "eco": "npm",
-  "name": "@continuedev/cli",
-  "latest": "1.5.47",
+  "name": "@anthropic-ai/claude-code",
+  "latest": "2.1.358",
   "recent": []
  },
  "npm:@google/gemini-cli": {
@@ -156,6 +78,20 @@
     "2026-12-02T05:47:23.314Z"
    ]
   ]
+ },
+ "npm:@github/copilot": {
+  "tool": "github-copilot-cli",
+  "eco": "npm",
+  "name": "@github/copilot",
+  "latest": "1.0.129",
+  "recent": []
+ },
+ "npm:@continuedev/cli": {
+  "tool": "continue-cli",
+  "eco": "npm",
+  "name": "@continuedev/cli",
+  "latest": "1.5.47",
+  "recent": []
  },
  "npm:@modelcontextprotocol/inspector": {
   "tool": "mcp-inspector",
@@ -181,6 +117,18 @@
    ]
   ]
  },
+ "pypi:mcp-server-git": {
+  "tool": "mcp-git-server",
+  "eco": "PyPI",
+  "name": "mcp-server-git",
+  "latest": "2026.12.18",
+  "recent": [
+   [
+    "2026.12.5",
+    "2026-12-05T09:10:51.000Z"
+   ]
+  ]
+ },
  "npm:@modelcontextprotocol/server-github": {
   "tool": "mcp-github-server",
   "eco": "npm",
@@ -196,39 +144,41 @@
   "latest": "2.2.4",
   "recent": []
  },
- "npm:@modelcontextprotocol/sdk": {
+ "pypi:mcp": {
   "tool": "mcp-sdk",
-  "eco": "npm",
-  "name": "@modelcontextprotocol/sdk",
-  "latest": "1.32.3",
-  "recent": []
- },
- "npm:@modelcontextprotocol/server-postgres": {
-  "tool": "mcp-postgres-server",
-  "eco": "npm",
-  "name": "@modelcontextprotocol/server-postgres",
-  "latest": "0.6.2",
-  "recent": [],
-  "dropped": "2026-12-21T21:52:09.668Z"
- },
- "pypi:fastmcp": {
-  "tool": "fastmcp",
   "eco": "PyPI",
-  "name": "fastmcp",
-  "latest": "4.2.11",
-  "recent": []
- },
- "npm:@modelcontextprotocol/server-filesystem": {
-  "tool": "mcp-filesystem-server",
-  "eco": "npm",
-  "name": "@modelcontextprotocol/server-filesystem",
-  "latest": "2.5.0",
+  "name": "mcp",
+  "latest": "2.4.1",
   "recent": [
    [
-    "2.5.0",
-    "2026-12-18T07:22:37.743Z"
+    "2.4.0",
+    "2026-12-18T23:43:52.000Z"
    ]
   ]
+ },
+ "npm:fastmcp": {
+  "tool": "fastmcp",
+  "eco": "npm",
+  "name": "fastmcp",
+  "latest": "4.30.43",
+  "recent": [
+   [
+    "4.30.0",
+    "2026-11-26T20:32:35.155Z"
+   ],
+   [
+    "4.29.0",
+    "2026-11-26T07:51:29.143Z"
+   ]
+  ]
+ },
+ "npm:@modelcontextprotocol/server-puppeteer": {
+  "tool": "mcp-puppeteer-server",
+  "eco": "npm",
+  "name": "@modelcontextprotocol/server-puppeteer",
+  "latest": "2025.5.12",
+  "recent": [],
+  "dropped": "2026-12-21T21:52:09.734Z"
  },
  "npm:chrome-devtools-mcp": {
   "tool": "chrome-devtools-mcp",
@@ -250,13 +200,44 @@
    ]
   ]
  },
- "npm:@modelcontextprotocol/server-puppeteer": {
-  "tool": "mcp-puppeteer-server",
+ "pypi:fastmcp": {
+  "tool": "fastmcp",
+  "eco": "PyPI",
+  "name": "fastmcp",
+  "latest": "4.2.11",
+  "recent": []
+ },
+ "pypi:mcp-server-fetch": {
+  "tool": "mcp-fetch-server",
+  "eco": "PyPI",
+  "name": "mcp-server-fetch",
+  "latest": "2026.12.18",
+  "recent": [
+   [
+    "2026.12.5",
+    "2026-12-05T09:10:55.000Z"
+   ]
+  ]
+ },
+ "npm:mcp-remote": {
+  "tool": "mcp-remote",
   "eco": "npm",
-  "name": "@modelcontextprotocol/server-puppeteer",
-  "latest": "2025.5.12",
-  "recent": [],
-  "dropped": "2026-12-21T21:52:09.734Z"
+  "name": "mcp-remote",
+  "latest": "0.19.1",
+  "recent": [
+   [
+    "0.19.0",
+    "2026-12-17T06:54:18.639Z"
+   ],
+   [
+    "0.18.0",
+    "2026-12-07T09:35:53.413Z"
+   ],
+   [
+    "0.17.0",
+    "2026-11-26T07:43:45.977Z"
+   ]
+  ]
  },
  "pypi:anthropic": {
   "tool": "anthropic-sdk",
@@ -310,57 +291,6 @@
    ]
   ]
  },
- "npm:mcp-remote": {
-  "tool": "mcp-remote",
-  "eco": "npm",
-  "name": "mcp-remote",
-  "latest": "0.19.1",
-  "recent": [
-   [
-    "0.19.0",
-    "2026-12-17T06:54:18.639Z"
-   ],
-   [
-    "0.18.0",
-    "2026-12-07T09:35:53.413Z"
-   ],
-   [
-    "0.17.0",
-    "2026-11-26T07:43:45.977Z"
-   ]
-  ]
- },
- "npm:figma-developer-mcp": {
-  "tool": "figma-mcp",
-  "eco": "npm",
-  "name": "figma-developer-mcp",
-  "latest": "0.13.3",
-  "recent": []
- },
- "npm:@supabase/mcp-server-supabase": {
-  "tool": "supabase-mcp",
-  "eco": "npm",
-  "name": "@supabase/mcp-server-supabase",
-  "latest": "0.23.0",
-  "recent": [
-   [
-    "0.23.0",
-    "2026-12-23T13:20:51.188Z"
-   ],
-   [
-    "0.22.0",
-    "2026-12-16T10:45:04.389Z"
-   ],
-   [
-    "0.21.0",
-    "2026-11-26T19:57:04.306Z"
-   ],
-   [
-    "0.20.0",
-    "2026-11-26T12:01:52.746Z"
-   ]
-  ]
- },
  "npm:@playwright/mcp": {
   "tool": "playwright-mcp",
   "eco": "npm",
@@ -368,322 +298,19 @@
   "latest": "0.0.88",
   "recent": []
  },
- "npm:@anthropic-ai/claude-agent-sdk": {
-  "tool": "claude-agent-sdk",
+ "npm:@modelcontextprotocol/sdk": {
+  "tool": "mcp-sdk",
   "eco": "npm",
-  "name": "@anthropic-ai/claude-agent-sdk",
-  "latest": "0.3.358",
+  "name": "@modelcontextprotocol/sdk",
+  "latest": "1.32.3",
   "recent": []
  },
- "npm:fastmcp": {
-  "tool": "fastmcp",
+ "npm:figma-developer-mcp": {
+  "tool": "figma-mcp",
   "eco": "npm",
-  "name": "fastmcp",
-  "latest": "4.30.43",
-  "recent": [
-   [
-    "4.30.0",
-    "2026-11-26T20:32:35.155Z"
-   ],
-   [
-    "4.29.0",
-    "2026-11-26T07:51:29.143Z"
-   ]
-  ]
- },
- "npm:@anthropic-ai/sdk": {
-  "tool": "anthropic-sdk",
-  "eco": "npm",
-  "name": "@anthropic-ai/sdk",
-  "latest": "1.25.0",
-  "recent": [
-   [
-    "1.25.0",
-    "2026-12-22T18:40:05.220Z"
-   ],
-   [
-    "1.24.0",
-    "2026-12-21T19:45:43.946Z"
-   ],
-   [
-    "1.23.0",
-    "2026-12-18T18:51:36.363Z"
-   ],
-   [
-    "1.22.0",
-    "2026-12-16T17:11:03.185Z"
-   ],
-   [
-    "1.21.0",
-    "2026-12-14T20:20:50.200Z"
-   ],
-   [
-    "1.20.0",
-    "2026-12-10T18:18:07.822Z"
-   ],
-   [
-    "1.19.0",
-    "2026-12-09T18:57:25.503Z"
-   ],
-   [
-    "1.18.0",
-    "2026-12-07T18:44:52.173Z"
-   ],
-   [
-    "1.17.0",
-    "2026-12-03T18:40:02.573Z"
-   ],
-   [
-    "1.16.0",
-    "2026-12-01T16:45:47.204Z"
-   ],
-   [
-    "1.15.0",
-    "2026-11-30T19:36:24.213Z"
-   ]
-  ]
- },
- "pypi:claude-agent-sdk": {
-  "tool": "claude-agent-sdk",
-  "eco": "PyPI",
-  "name": "claude-agent-sdk",
-  "latest": "0.2.205",
+  "name": "figma-developer-mcp",
+  "latest": "0.13.3",
   "recent": []
- },
- "pypi:google-adk": {
-  "tool": "google-adk",
-  "eco": "PyPI",
-  "name": "google-adk",
-  "latest": "1.40.0",
-  "recent": [
-   [
-    "1.40.0",
-    "2026-12-18T02:17:25.000Z"
-   ],
-   [
-    "2.17.0",
-    "2026-12-17T01:15:35.000Z"
-   ],
-   [
-    "2.16.0",
-    "2026-12-03T23:00:56.000Z"
-   ]
-  ]
- },
- "npm:openai": {
-  "tool": "openai-sdk",
-  "eco": "npm",
-  "name": "openai",
-  "latest": "7.82.1",
-  "recent": [
-   [
-    "7.82.0",
-    "2026-12-23T00:50:37.382Z"
-   ],
-   [
-    "7.81.0",
-    "2026-12-22T19:41:52.423Z"
-   ],
-   [
-    "7.80.0",
-    "2026-12-19T20:06:51.717Z"
-   ],
-   [
-    "7.79.0",
-    "2026-12-18T17:44:37.942Z"
-   ],
-   [
-    "7.77.0",
-    "2026-12-16T22:42:25.973Z"
-   ],
-   [
-    "7.76.0",
-    "2026-12-16T07:03:42.954Z"
-   ],
-   [
-    "7.75.0",
-    "2026-12-16T02:11:53.930Z"
-   ],
-   [
-    "7.74.0",
-    "2026-12-12T04:39:26.333Z"
-   ],
-   [
-    "7.73.0",
-    "2026-12-11T20:31:18.022Z"
-   ],
-   [
-    "7.72.0",
-    "2026-12-09T22:31:48.603Z"
-   ],
-   [
-    "7.71.0",
-    "2026-12-05T04:31:40.227Z"
-   ],
-   [
-    "7.70.0",
-    "2026-12-05T03:17:23.277Z"
-   ],
-   [
-    "7.69.0",
-    "2026-12-03T05:53:43.339Z"
-   ],
-   [
-    "7.68.0",
-    "2026-12-02T02:47:48.830Z"
-   ],
-   [
-    "7.67.0",
-    "2026-12-01T23:10:55.069Z"
-   ],
-   [
-    "7.66.0",
-    "2026-11-30T21:31:16.945Z"
-   ],
-   [
-    "7.65.0",
-    "2026-11-26T07:24:26.357Z"
-   ]
-  ]
- },
- "pypi:mistralai": {
-  "tool": "mistral-sdk",
-  "eco": "PyPI",
-  "name": "mistralai",
-  "latest": "3.14.0",
-  "recent": [
-   [
-    "3.14.0",
-    "2026-12-22T12:26:12.000Z"
-   ],
-   [
-    "3.13.0",
-    "2026-12-21T18:20:07.000Z"
-   ],
-   [
-    "3.12.0",
-    "2026-12-14T15:10:41.000Z"
-   ],
-   [
-    "3.11.0",
-    "2026-12-01T21:52:11.000Z"
-   ],
-   [
-    "3.10.0",
-    "2026-11-30T14:47:51.000Z"
-   ]
-  ]
- },
- "npm:@google/adk": {
-  "tool": "google-adk",
-  "eco": "npm",
-  "name": "@google/adk",
-  "latest": "2.7.0",
-  "recent": [
-   [
-    "2.7.0",
-    "2026-12-18T07:29:05.108Z"
-   ],
-   [
-    "2.6.0",
-    "2026-12-10T22:33:51.884Z"
-   ]
-  ]
- },
- "npm:@openai/agents": {
-  "tool": "openai-agents-sdk",
-  "eco": "npm",
-  "name": "@openai/agents",
-  "latest": "0.25.0",
-  "recent": [
-   [
-    "0.25.0",
-    "2026-12-21T21:18:39.268Z"
-   ],
-   [
-    "0.24.0",
-    "2026-12-18T04:14:16.252Z"
-   ],
-   [
-    "0.23.0",
-    "2026-11-30T19:11:40.637Z"
-   ]
-  ]
- },
- "npm:@google/genai": {
-  "tool": "google-gen-ai-sdk",
-  "eco": "npm",
-  "name": "@google/genai",
-  "latest": "3.12.0",
-  "recent": [
-   [
-    "3.12.0",
-    "2026-12-18T17:01:45.633Z"
-   ],
-   [
-    "3.11.0",
-    "2026-12-16T17:40:53.747Z"
-   ],
-   [
-    "3.10.0",
-    "2026-12-15T20:41:04.608Z"
-   ],
-   [
-    "3.9.0",
-    "2026-12-10T00:17:09.020Z"
-   ],
-   [
-    "3.8.0",
-    "2026-12-08T03:06:18.521Z"
-   ],
-   [
-    "3.7.0",
-    "2026-12-03T00:38:21.457Z"
-   ]
-  ]
- },
- "pypi:cohere": {
-  "tool": "cohere-sdk",
-  "eco": "PyPI",
-  "name": "cohere",
-  "latest": "7.4.0",
-  "recent": [
-   [
-    "7.4.0",
-    "2026-12-15T16:25:20.000Z"
-   ]
-  ]
- },
- "npm:cohere-ai": {
-  "tool": "cohere-sdk",
-  "eco": "npm",
-  "name": "cohere-ai",
-  "latest": "8.3.1",
-  "recent": []
- },
- "npm:@mistralai/mistralai": {
-  "tool": "mistral-sdk",
-  "eco": "npm",
-  "name": "@mistralai/mistralai",
-  "latest": "4.3.0",
-  "recent": [
-   [
-    "4.3.0",
-    "2026-12-21T18:45:44.245Z"
-   ],
-   [
-    "4.2.0",
-    "2026-12-16T07:38:41.034Z"
-   ],
-   [
-    "4.1.0",
-    "2026-12-02T08:01:18.186Z"
-   ],
-   [
-    "4.0.0",
-    "2026-11-30T15:04:06.374Z"
-   ]
-  ]
  },
  "npm:@upstash/context7-mcp": {
   "tool": "context7-mcp",
@@ -694,404 +321,6 @@
    [
     "4.9.0",
     "2026-11-26T15:45:30.223Z"
-   ]
-  ]
- },
- "npm:ai": {
-  "tool": "vercel-ai-sdk",
-  "eco": "npm",
-  "name": "ai",
-  "latest": "7.1.20",
-  "recent": [
-   [
-    "7.1.0",
-    "2026-12-03T20:38:18.299Z"
-   ]
-  ]
- },
- "pypi:langchain": {
-  "tool": "langchain",
-  "eco": "PyPI",
-  "name": "langchain",
-  "latest": "1.7.1",
-  "recent": [
-   [
-    "1.7.0",
-    "2026-12-15T00:01:11.000Z"
-   ],
-   [
-    "1.6.0",
-    "2026-12-10T21:19:46.000Z"
-   ]
-  ]
- },
- "pypi:langchain-core": {
-  "tool": "langchain",
-  "eco": "PyPI",
-  "name": "langchain-core",
-  "latest": "1.9.6",
-  "recent": [
-   [
-    "1.9.0",
-    "2026-12-03T16:25:24.000Z"
-   ]
-  ]
- },
- "pypi:langchain-community": {
-  "tool": "langchain",
-  "eco": "PyPI",
-  "name": "langchain-community",
-  "latest": "0.4.2",
-  "recent": []
- },
- "pypi:langchain-openai": {
-  "tool": "langchain",
-  "eco": "PyPI",
-  "name": "langchain-openai",
-  "latest": "1.8.11",
-  "recent": []
- },
- "pypi:langchain-experimental": {
-  "tool": "langchain",
-  "eco": "PyPI",
-  "name": "langchain-experimental",
-  "latest": "0.4.2",
-  "recent": []
- },
- "npm:groq-sdk": {
-  "tool": "groq-sdk",
-  "eco": "npm",
-  "name": "groq-sdk",
-  "latest": "1.6.0",
-  "recent": []
- },
- "npm:langchain": {
-  "tool": "langchain",
-  "eco": "npm",
-  "name": "langchain",
-  "latest": "1.6.14",
-  "recent": []
- },
- "pypi:langgraph": {
-  "tool": "langgraph",
-  "eco": "PyPI",
-  "name": "langgraph",
-  "latest": "1.3.6",
-  "recent": [
-   [
-    "1.3.0",
-    "2026-12-08T22:33:03.000Z"
-   ]
-  ]
- },
- "pypi:langgraph-api": {
-  "tool": "langgraph",
-  "eco": "PyPI",
-  "name": "langgraph-api",
-  "latest": "0.19.8",
-  "recent": [
-   [
-    "0.20.0",
-    "2026-12-10T20:54:51.000Z"
-   ],
-   [
-    "0.19.4",
-    "2026-12-10T19:16:49.000Z"
-   ],
-   [
-    "0.15.18",
-    "2026-12-08T15:01:41.000Z"
-   ],
-   [
-    "0.18.8",
-    "2026-12-07T22:46:03.000Z"
-   ],
-   [
-    "0.16.16",
-    "2026-12-07T20:31:32.000Z"
-   ],
-   [
-    "0.17.10",
-    "2026-12-03T19:13:37.000Z"
-   ]
-  ]
- },
- "npm:@langchain/community": {
-  "tool": "langchain",
-  "eco": "npm",
-  "name": "@langchain/community",
-  "latest": "1.1.29",
-  "recent": [],
-  "dropped": "2026-12-21T21:52:11.205Z"
- },
- "pypi:langsmith": {
-  "tool": "langsmith",
-  "eco": "PyPI",
-  "name": "langsmith",
-  "latest": "0.18.3",
-  "recent": [
-   [
-    "0.18.0",
-    "2026-12-17T14:51:54.000Z"
-   ],
-   [
-    "0.17.0",
-    "2026-12-16T03:02:17.000Z"
-   ]
-  ]
- },
- "npm:@langchain/core": {
-  "tool": "langchain",
-  "eco": "npm",
-  "name": "@langchain/core",
-  "latest": "1.5.7",
-  "recent": []
- },
- "pypi:llama-index": {
-  "tool": "llamaindex",
-  "eco": "PyPI",
-  "name": "llama-index",
-  "latest": "0.14.26",
-  "recent": []
- },
- "pypi:llama-index-core": {
-  "tool": "llamaindex",
-  "eco": "PyPI",
-  "name": "llama-index-core",
-  "latest": "0.14.26",
-  "recent": []
- },
- "pypi:litellm": {
-  "tool": "litellm",
-  "eco": "PyPI",
-  "name": "litellm",
-  "latest": "1.115.1",
-  "recent": [
-   [
-    "1.115.0",
-    "2026-12-22T21:48:39.000Z"
-   ],
-   [
-    "1.114.0",
-    "2026-12-16T19:31:19.000Z"
-   ],
-   [
-    "1.113.0",
-    "2026-12-08T22:14:56.000Z"
-   ],
-   [
-    "1.112.3",
-    "2026-12-07T21:02:44.000Z"
-   ],
-   [
-    "1.108.26",
-    "2026-12-05T21:02:33.000Z"
-   ]
-  ]
- },
- "npm:langsmith": {
-  "tool": "langsmith",
-  "eco": "npm",
-  "name": "langsmith",
-  "latest": "0.16.2",
-  "recent": [
-   [
-    "0.16.0",
-    "2026-12-17T14:57:22.276Z"
-   ],
-   [
-    "0.15.0",
-    "2026-12-16T03:12:32.188Z"
-   ]
-  ]
- },
- "npm:@langchain/langgraph": {
-  "tool": "langgraph",
-  "eco": "npm",
-  "name": "@langchain/langgraph",
-  "latest": "1.8.2",
-  "recent": [
-   [
-    "1.8.0",
-    "2026-12-12T01:00:15.239Z"
-   ]
-  ]
- },
- "pypi:crewai": {
-  "tool": "crewai",
-  "eco": "PyPI",
-  "name": "crewai",
-  "latest": "1.15.54",
-  "recent": []
- },
- "pypi:autogen-core": {
-  "tool": "autogen",
-  "eco": "PyPI",
-  "name": "autogen-core",
-  "latest": "0.7.5",
-  "recent": []
- },
- "pypi:pyautogen": {
-  "tool": "autogen",
-  "eco": "PyPI",
-  "name": "pyautogen",
-  "latest": "0.10.0",
-  "recent": []
- },
- "npm:llamaindex": {
-  "tool": "llamaindex",
-  "eco": "npm",
-  "name": "llamaindex",
-  "latest": "0.12.1",
-  "recent": []
- },
- "pypi:semantic-kernel": {
-  "tool": "semantic-kernel",
-  "eco": "PyPI",
-  "name": "semantic-kernel",
-  "latest": "1.48.0",
-  "recent": [
-   [
-    "1.48.0",
-    "2026-12-08T15:33:10.000Z"
-   ]
-  ]
- },
- "pypi:pydantic-ai-slim": {
-  "tool": "pydantic-ai",
-  "eco": "PyPI",
-  "name": "pydantic-ai-slim",
-  "latest": "2.84.0",
-  "recent": [
-   [
-    "2.84.0",
-    "2026-12-23T00:23:54.000Z"
-   ],
-   [
-    "2.83.0",
-    "2026-12-19T14:22:27.000Z"
-   ],
-   [
-    "2.82.0",
-    "2026-12-16T22:56:16.000Z"
-   ],
-   [
-    "2.81.0",
-    "2026-12-11T20:50:45.000Z"
-   ],
-   [
-    "2.80.0",
-    "2026-12-09T01:14:31.000Z"
-   ],
-   [
-    "2.79.0",
-    "2026-12-04T21:58:44.000Z"
-   ],
-   [
-    "2.78.0",
-    "2026-12-02T17:49:43.000Z"
-   ],
-   [
-    "2.77.0",
-    "2026-11-28T00:01:30.000Z"
-   ],
-   [
-    "2.76.0",
-    "2026-11-27T01:00:06.000Z"
-   ],
-   [
-    "2.75.0",
-    "2026-11-25T18:43:58.000Z"
-   ]
-  ]
- },
- "pypi:haystack-ai": {
-  "tool": "haystack",
-  "eco": "PyPI",
-  "name": "haystack-ai",
-  "latest": "3.6.0",
-  "recent": []
- },
- "pypi:dspy": {
-  "tool": "dspy",
-  "eco": "PyPI",
-  "name": "dspy",
-  "latest": "3.5.1",
-  "recent": []
- },
- "npm:@mastra/core": {
-  "tool": "mastra",
-  "eco": "npm",
-  "name": "@mastra/core",
-  "latest": "1.91.0",
-  "recent": [
-   [
-    "1.91.0",
-    "2026-12-18T00:46:42.857Z"
-   ],
-   [
-    "1.90.0",
-    "2026-12-17T14:03:16.613Z"
-   ],
-   [
-    "1.89.0",
-    "2026-12-09T23:05:56.996Z"
-   ],
-   [
-    "1.88.0",
-    "2026-12-09T09:43:28.495Z"
-   ],
-   [
-    "1.87.0",
-    "2026-12-02T12:38:55.348Z"
-   ]
-  ]
- },
- "npm:mastra": {
-  "tool": "mastra",
-  "eco": "npm",
-  "name": "mastra",
-  "latest": "1.44.1",
-  "recent": [
-   [
-    "1.44.0",
-    "2026-12-17T14:01:41.549Z"
-   ],
-   [
-    "1.43.0",
-    "2026-12-09T22:59:38.080Z"
-   ],
-   [
-    "1.42.0",
-    "2026-12-09T09:37:53.426Z"
-   ],
-   [
-    "1.41.0",
-    "2026-12-02T12:22:19.332Z"
-   ]
-  ]
- },
- "pypi:mcp-server-fetch": {
-  "tool": "mcp-fetch-server",
-  "eco": "PyPI",
-  "name": "mcp-server-fetch",
-  "latest": "2026.12.18",
-  "recent": [
-   [
-    "2026.12.5",
-    "2026-12-05T09:10:55.000Z"
-   ]
-  ]
- },
- "pypi:langgraph-checkpoint": {
-  "tool": "langgraph",
-  "eco": "PyPI",
-  "name": "langgraph-checkpoint",
-  "latest": "4.4.2",
-  "recent": [
-   [
-    "4.4.0",
-    "2026-12-14T22:28:59.000Z"
    ]
   ]
  },
@@ -1171,6 +400,709 @@
    ]
   ]
  },
+ "npm:@supabase/mcp-server-supabase": {
+  "tool": "supabase-mcp",
+  "eco": "npm",
+  "name": "@supabase/mcp-server-supabase",
+  "latest": "0.23.0",
+  "recent": [
+   [
+    "0.23.0",
+    "2026-12-23T13:20:51.188Z"
+   ],
+   [
+    "0.22.0",
+    "2026-12-16T10:45:04.389Z"
+   ],
+   [
+    "0.21.0",
+    "2026-11-26T19:57:04.306Z"
+   ],
+   [
+    "0.20.0",
+    "2026-11-26T12:01:52.746Z"
+   ]
+  ]
+ },
+ "pypi:claude-agent-sdk": {
+  "tool": "claude-agent-sdk",
+  "eco": "PyPI",
+  "name": "claude-agent-sdk",
+  "latest": "0.2.205",
+  "recent": []
+ },
+ "pypi:google-genai": {
+  "tool": "google-gen-ai-sdk",
+  "eco": "PyPI",
+  "name": "google-genai",
+  "latest": "3.12.0",
+  "recent": [
+   [
+    "3.12.0",
+    "2026-12-18T16:51:03.000Z"
+   ],
+   [
+    "3.11.0",
+    "2026-12-16T17:24:37.000Z"
+   ],
+   [
+    "3.10.0",
+    "2026-12-15T20:30:32.000Z"
+   ],
+   [
+    "3.9.0",
+    "2026-12-10T00:04:04.000Z"
+   ],
+   [
+    "3.8.0",
+    "2026-12-08T03:14:16.000Z"
+   ],
+   [
+    "3.7.0",
+    "2026-12-02T23:53:27.000Z"
+   ]
+  ]
+ },
+ "npm:openai": {
+  "tool": "openai-sdk",
+  "eco": "npm",
+  "name": "openai",
+  "latest": "7.82.1",
+  "recent": [
+   [
+    "7.82.0",
+    "2026-12-23T00:50:37.382Z"
+   ],
+   [
+    "7.81.0",
+    "2026-12-22T19:41:52.423Z"
+   ],
+   [
+    "7.80.0",
+    "2026-12-19T20:06:51.717Z"
+   ],
+   [
+    "7.79.0",
+    "2026-12-18T17:44:37.942Z"
+   ],
+   [
+    "7.77.0",
+    "2026-12-16T22:42:25.973Z"
+   ],
+   [
+    "7.76.0",
+    "2026-12-16T07:03:42.954Z"
+   ],
+   [
+    "7.75.0",
+    "2026-12-16T02:11:53.930Z"
+   ],
+   [
+    "7.74.0",
+    "2026-12-12T04:39:26.333Z"
+   ],
+   [
+    "7.73.0",
+    "2026-12-11T20:31:18.022Z"
+   ],
+   [
+    "7.72.0",
+    "2026-12-09T22:31:48.603Z"
+   ],
+   [
+    "7.71.0",
+    "2026-12-05T04:31:40.227Z"
+   ],
+   [
+    "7.70.0",
+    "2026-12-05T03:17:23.277Z"
+   ],
+   [
+    "7.69.0",
+    "2026-12-03T05:53:43.339Z"
+   ],
+   [
+    "7.68.0",
+    "2026-12-02T02:47:48.830Z"
+   ],
+   [
+    "7.67.0",
+    "2026-12-01T23:10:55.069Z"
+   ],
+   [
+    "7.66.0",
+    "2026-11-30T21:31:16.945Z"
+   ],
+   [
+    "7.65.0",
+    "2026-11-26T07:24:26.357Z"
+   ]
+  ]
+ },
+ "npm:@anthropic-ai/sdk": {
+  "tool": "anthropic-sdk",
+  "eco": "npm",
+  "name": "@anthropic-ai/sdk",
+  "latest": "1.25.0",
+  "recent": [
+   [
+    "1.25.0",
+    "2026-12-22T18:40:05.220Z"
+   ],
+   [
+    "1.24.0",
+    "2026-12-21T19:45:43.946Z"
+   ],
+   [
+    "1.23.0",
+    "2026-12-18T18:51:36.363Z"
+   ],
+   [
+    "1.22.0",
+    "2026-12-16T17:11:03.185Z"
+   ],
+   [
+    "1.21.0",
+    "2026-12-14T20:20:50.200Z"
+   ],
+   [
+    "1.20.0",
+    "2026-12-10T18:18:07.822Z"
+   ],
+   [
+    "1.19.0",
+    "2026-12-09T18:57:25.503Z"
+   ],
+   [
+    "1.18.0",
+    "2026-12-07T18:44:52.173Z"
+   ],
+   [
+    "1.17.0",
+    "2026-12-03T18:40:02.573Z"
+   ],
+   [
+    "1.16.0",
+    "2026-12-01T16:45:47.204Z"
+   ],
+   [
+    "1.15.0",
+    "2026-11-30T19:36:24.213Z"
+   ]
+  ]
+ },
+ "npm:@modelcontextprotocol/server-filesystem": {
+  "tool": "mcp-filesystem-server",
+  "eco": "npm",
+  "name": "@modelcontextprotocol/server-filesystem",
+  "latest": "2.5.0",
+  "recent": [
+   [
+    "2.5.0",
+    "2026-12-18T07:22:37.743Z"
+   ]
+  ]
+ },
+ "pypi:mistralai": {
+  "tool": "mistral-sdk",
+  "eco": "PyPI",
+  "name": "mistralai",
+  "latest": "3.14.0",
+  "recent": [
+   [
+    "3.14.0",
+    "2026-12-22T12:26:12.000Z"
+   ],
+   [
+    "3.13.0",
+    "2026-12-21T18:20:07.000Z"
+   ],
+   [
+    "3.12.0",
+    "2026-12-14T15:10:41.000Z"
+   ],
+   [
+    "3.11.0",
+    "2026-12-01T21:52:11.000Z"
+   ],
+   [
+    "3.10.0",
+    "2026-11-30T14:47:51.000Z"
+   ]
+  ]
+ },
+ "pypi:openai-agents": {
+  "tool": "openai-agents-sdk",
+  "eco": "PyPI",
+  "name": "openai-agents",
+  "latest": "0.30.0",
+  "recent": [
+   [
+    "0.30.0",
+    "2026-12-24T08:37:02.000Z"
+   ],
+   [
+    "0.29.0",
+    "2026-12-21T21:17:40.000Z"
+   ],
+   [
+    "0.28.0",
+    "2026-12-18T17:10:22.000Z"
+   ],
+   [
+    "0.27.0",
+    "2026-12-09T18:31:07.000Z"
+   ]
+  ]
+ },
+ "pypi:cohere": {
+  "tool": "cohere-sdk",
+  "eco": "PyPI",
+  "name": "cohere",
+  "latest": "7.4.0",
+  "recent": [
+   [
+    "7.4.0",
+    "2026-12-15T16:25:20.000Z"
+   ]
+  ]
+ },
+ "npm:@openai/agents": {
+  "tool": "openai-agents-sdk",
+  "eco": "npm",
+  "name": "@openai/agents",
+  "latest": "0.25.0",
+  "recent": [
+   [
+    "0.25.0",
+    "2026-12-21T21:18:39.268Z"
+   ],
+   [
+    "0.24.0",
+    "2026-12-18T04:14:16.252Z"
+   ],
+   [
+    "0.23.0",
+    "2026-11-30T19:11:40.637Z"
+   ]
+  ]
+ },
+ "npm:cohere-ai": {
+  "tool": "cohere-sdk",
+  "eco": "npm",
+  "name": "cohere-ai",
+  "latest": "8.3.1",
+  "recent": []
+ },
+ "npm:@google/genai": {
+  "tool": "google-gen-ai-sdk",
+  "eco": "npm",
+  "name": "@google/genai",
+  "latest": "3.12.0",
+  "recent": [
+   [
+    "3.12.0",
+    "2026-12-18T17:01:45.633Z"
+   ],
+   [
+    "3.11.0",
+    "2026-12-16T17:40:53.747Z"
+   ],
+   [
+    "3.10.0",
+    "2026-12-15T20:41:04.608Z"
+   ],
+   [
+    "3.9.0",
+    "2026-12-10T00:17:09.020Z"
+   ],
+   [
+    "3.8.0",
+    "2026-12-08T03:06:18.521Z"
+   ],
+   [
+    "3.7.0",
+    "2026-12-03T00:38:21.457Z"
+   ]
+  ]
+ },
+ "pypi:google-adk": {
+  "tool": "google-adk",
+  "eco": "PyPI",
+  "name": "google-adk",
+  "latest": "1.40.0",
+  "recent": [
+   [
+    "1.40.0",
+    "2026-12-18T02:17:25.000Z"
+   ],
+   [
+    "2.17.0",
+    "2026-12-17T01:15:35.000Z"
+   ],
+   [
+    "2.16.0",
+    "2026-12-03T23:00:56.000Z"
+   ]
+  ]
+ },
+ "npm:@google/adk": {
+  "tool": "google-adk",
+  "eco": "npm",
+  "name": "@google/adk",
+  "latest": "2.7.0",
+  "recent": [
+   [
+    "2.7.0",
+    "2026-12-18T07:29:05.108Z"
+   ],
+   [
+    "2.6.0",
+    "2026-12-10T22:33:51.884Z"
+   ]
+  ]
+ },
+ "npm:@anthropic-ai/claude-agent-sdk": {
+  "tool": "claude-agent-sdk",
+  "eco": "npm",
+  "name": "@anthropic-ai/claude-agent-sdk",
+  "latest": "0.3.358",
+  "recent": []
+ },
+ "pypi:groq": {
+  "tool": "groq-sdk",
+  "eco": "PyPI",
+  "name": "groq",
+  "latest": "1.7.0",
+  "recent": []
+ },
+ "npm:ai": {
+  "tool": "vercel-ai-sdk",
+  "eco": "npm",
+  "name": "ai",
+  "latest": "7.1.20",
+  "recent": [
+   [
+    "7.1.0",
+    "2026-12-03T20:38:18.299Z"
+   ]
+  ]
+ },
+ "npm:langchain": {
+  "tool": "langchain",
+  "eco": "npm",
+  "name": "langchain",
+  "latest": "1.6.14",
+  "recent": []
+ },
+ "pypi:langchain": {
+  "tool": "langchain",
+  "eco": "PyPI",
+  "name": "langchain",
+  "latest": "1.7.1",
+  "recent": [
+   [
+    "1.7.0",
+    "2026-12-15T00:01:11.000Z"
+   ],
+   [
+    "1.6.0",
+    "2026-12-10T21:19:46.000Z"
+   ]
+  ]
+ },
+ "npm:@langchain/community": {
+  "tool": "langchain",
+  "eco": "npm",
+  "name": "@langchain/community",
+  "latest": "1.1.29",
+  "recent": [],
+  "dropped": "2026-12-21T21:52:11.205Z"
+ },
+ "pypi:langchain-core": {
+  "tool": "langchain",
+  "eco": "PyPI",
+  "name": "langchain-core",
+  "latest": "1.9.6",
+  "recent": [
+   [
+    "1.9.0",
+    "2026-12-03T16:25:24.000Z"
+   ]
+  ]
+ },
+ "pypi:langgraph": {
+  "tool": "langgraph",
+  "eco": "PyPI",
+  "name": "langgraph",
+  "latest": "1.3.6",
+  "recent": [
+   [
+    "1.3.0",
+    "2026-12-08T22:33:03.000Z"
+   ]
+  ]
+ },
+ "pypi:langchain-community": {
+  "tool": "langchain",
+  "eco": "PyPI",
+  "name": "langchain-community",
+  "latest": "0.4.2",
+  "recent": []
+ },
+ "pypi:langgraph-api": {
+  "tool": "langgraph",
+  "eco": "PyPI",
+  "name": "langgraph-api",
+  "latest": "0.19.8",
+  "recent": [
+   [
+    "0.20.0",
+    "2026-12-10T20:54:51.000Z"
+   ],
+   [
+    "0.19.4",
+    "2026-12-10T19:16:49.000Z"
+   ],
+   [
+    "0.15.18",
+    "2026-12-08T15:01:41.000Z"
+   ],
+   [
+    "0.18.8",
+    "2026-12-07T22:46:03.000Z"
+   ],
+   [
+    "0.16.16",
+    "2026-12-07T20:31:32.000Z"
+   ],
+   [
+    "0.17.10",
+    "2026-12-03T19:13:37.000Z"
+   ]
+  ]
+ },
+ "npm:groq-sdk": {
+  "tool": "groq-sdk",
+  "eco": "npm",
+  "name": "groq-sdk",
+  "latest": "1.6.0",
+  "recent": []
+ },
+ "pypi:langchain-openai": {
+  "tool": "langchain",
+  "eco": "PyPI",
+  "name": "langchain-openai",
+  "latest": "1.8.11",
+  "recent": []
+ },
+ "pypi:langchain-experimental": {
+  "tool": "langchain",
+  "eco": "PyPI",
+  "name": "langchain-experimental",
+  "latest": "0.4.2",
+  "recent": []
+ },
+ "pypi:langgraph-checkpoint": {
+  "tool": "langgraph",
+  "eco": "PyPI",
+  "name": "langgraph-checkpoint",
+  "latest": "4.4.2",
+  "recent": [
+   [
+    "4.4.0",
+    "2026-12-14T22:28:59.000Z"
+   ]
+  ]
+ },
+ "npm:@modelcontextprotocol/server-postgres": {
+  "tool": "mcp-postgres-server",
+  "eco": "npm",
+  "name": "@modelcontextprotocol/server-postgres",
+  "latest": "0.6.2",
+  "recent": [],
+  "dropped": "2026-12-21T21:52:09.668Z"
+ },
+ "pypi:llama-index-core": {
+  "tool": "llamaindex",
+  "eco": "PyPI",
+  "name": "llama-index-core",
+  "latest": "0.14.26",
+  "recent": []
+ },
+ "pypi:langsmith": {
+  "tool": "langsmith",
+  "eco": "PyPI",
+  "name": "langsmith",
+  "latest": "0.18.3",
+  "recent": [
+   [
+    "0.18.0",
+    "2026-12-17T14:51:54.000Z"
+   ],
+   [
+    "0.17.0",
+    "2026-12-16T03:02:17.000Z"
+   ]
+  ]
+ },
+ "npm:langsmith": {
+  "tool": "langsmith",
+  "eco": "npm",
+  "name": "langsmith",
+  "latest": "0.16.2",
+  "recent": [
+   [
+    "0.16.0",
+    "2026-12-17T14:57:22.276Z"
+   ],
+   [
+    "0.15.0",
+    "2026-12-16T03:12:32.188Z"
+   ]
+  ]
+ },
+ "pypi:llama-index": {
+  "tool": "llamaindex",
+  "eco": "PyPI",
+  "name": "llama-index",
+  "latest": "0.14.26",
+  "recent": []
+ },
+ "pypi:autogen-core": {
+  "tool": "autogen",
+  "eco": "PyPI",
+  "name": "autogen-core",
+  "latest": "0.7.5",
+  "recent": []
+ },
+ "pypi:autogen-agentchat": {
+  "tool": "autogen",
+  "eco": "PyPI",
+  "name": "autogen-agentchat",
+  "latest": "0.7.5",
+  "recent": []
+ },
+ "pypi:pyautogen": {
+  "tool": "autogen",
+  "eco": "PyPI",
+  "name": "pyautogen",
+  "latest": "0.10.0",
+  "recent": []
+ },
+ "npm:@openai/codex": {
+  "tool": "codex-cli",
+  "eco": "npm",
+  "name": "@openai/codex",
+  "latest": "0.180.0",
+  "recent": [
+   [
+    "0.180.0",
+    "2026-12-23T01:52:57.450Z"
+   ],
+   [
+    "0.179.0",
+    "2026-12-17T23:07:06.769Z"
+   ],
+   [
+    "0.178.0",
+    "2026-12-15T22:19:09.151Z"
+   ],
+   [
+    "0.177.0",
+    "2026-12-11T00:37:24.385Z"
+   ],
+   [
+    "0.176.0",
+    "2026-12-10T19:58:49.538Z"
+   ],
+   [
+    "0.175.0",
+    "2026-12-09T02:00:04.501Z"
+   ],
+   [
+    "0.174.0",
+    "2026-12-04T02:12:08.941Z"
+   ],
+   [
+    "0.173.0",
+    "2026-12-02T02:23:00.683Z"
+   ]
+  ]
+ },
+ "pypi:semantic-kernel": {
+  "tool": "semantic-kernel",
+  "eco": "PyPI",
+  "name": "semantic-kernel",
+  "latest": "1.48.0",
+  "recent": [
+   [
+    "1.48.0",
+    "2026-12-08T15:33:10.000Z"
+   ]
+  ]
+ },
+ "pypi:litellm": {
+  "tool": "litellm",
+  "eco": "PyPI",
+  "name": "litellm",
+  "latest": "1.115.1",
+  "recent": [
+   [
+    "1.115.0",
+    "2026-12-22T21:48:39.000Z"
+   ],
+   [
+    "1.114.0",
+    "2026-12-16T19:31:19.000Z"
+   ],
+   [
+    "1.113.0",
+    "2026-12-08T22:14:56.000Z"
+   ],
+   [
+    "1.112.3",
+    "2026-12-07T21:02:44.000Z"
+   ],
+   [
+    "1.108.26",
+    "2026-12-05T21:02:33.000Z"
+   ]
+  ]
+ },
+ "npm:@langchain/langgraph": {
+  "tool": "langgraph",
+  "eco": "npm",
+  "name": "@langchain/langgraph",
+  "latest": "1.8.2",
+  "recent": [
+   [
+    "1.8.0",
+    "2026-12-12T01:00:15.239Z"
+   ]
+  ]
+ },
+ "npm:llamaindex": {
+  "tool": "llamaindex",
+  "eco": "npm",
+  "name": "llamaindex",
+  "latest": "0.12.1",
+  "recent": []
+ },
+ "pypi:crewai": {
+  "tool": "crewai",
+  "eco": "PyPI",
+  "name": "crewai",
+  "latest": "1.15.54",
+  "recent": []
+ },
+ "pypi:crewai-tools": {
+  "tool": "crewai",
+  "eco": "PyPI",
+  "name": "crewai-tools",
+  "latest": "1.15.54",
+  "recent": []
+ },
  "pypi:pydantic-ai": {
   "tool": "pydantic-ai",
   "eco": "PyPI",
@@ -1219,144 +1151,109 @@
    ]
   ]
  },
- "pypi:groq": {
-  "tool": "groq-sdk",
+ "pypi:haystack-ai": {
+  "tool": "haystack",
   "eco": "PyPI",
-  "name": "groq",
-  "latest": "1.7.0",
+  "name": "haystack-ai",
+  "latest": "3.6.0",
   "recent": []
  },
- "pypi:crewai-tools": {
-  "tool": "crewai",
+ "pypi:dspy": {
+  "tool": "dspy",
   "eco": "PyPI",
-  "name": "crewai-tools",
-  "latest": "1.15.54",
+  "name": "dspy",
+  "latest": "3.5.1",
   "recent": []
  },
- "pypi:google-genai": {
-  "tool": "google-gen-ai-sdk",
+ "pypi:pydantic-ai-slim": {
+  "tool": "pydantic-ai",
   "eco": "PyPI",
-  "name": "google-genai",
-  "latest": "3.12.0",
+  "name": "pydantic-ai-slim",
+  "latest": "2.84.0",
   "recent": [
    [
-    "3.12.0",
-    "2026-12-18T16:51:03.000Z"
+    "2.84.0",
+    "2026-12-23T00:23:54.000Z"
    ],
    [
-    "3.11.0",
-    "2026-12-16T17:24:37.000Z"
+    "2.83.0",
+    "2026-12-19T14:22:27.000Z"
    ],
    [
-    "3.10.0",
-    "2026-12-15T20:30:32.000Z"
+    "2.82.0",
+    "2026-12-16T22:56:16.000Z"
    ],
    [
-    "3.9.0",
-    "2026-12-10T00:04:04.000Z"
+    "2.81.0",
+    "2026-12-11T20:50:45.000Z"
    ],
    [
-    "3.8.0",
-    "2026-12-08T03:14:16.000Z"
+    "2.80.0",
+    "2026-12-09T01:14:31.000Z"
    ],
    [
-    "3.7.0",
-    "2026-12-02T23:53:27.000Z"
+    "2.79.0",
+    "2026-12-04T21:58:44.000Z"
+   ],
+   [
+    "2.78.0",
+    "2026-12-02T17:49:43.000Z"
+   ],
+   [
+    "2.77.0",
+    "2026-11-28T00:01:30.000Z"
+   ],
+   [
+    "2.76.0",
+    "2026-11-27T01:00:06.000Z"
+   ],
+   [
+    "2.75.0",
+    "2026-11-25T18:43:58.000Z"
    ]
   ]
  },
- "pypi:autogen-agentchat": {
-  "tool": "autogen",
-  "eco": "PyPI",
-  "name": "autogen-agentchat",
-  "latest": "0.7.5",
-  "recent": []
- },
- "pypi:smolagents": {
-  "tool": "smolagents",
-  "eco": "PyPI",
-  "name": "smolagents",
-  "latest": "1.26.2",
-  "recent": []
- },
- "pypi:agno": {
-  "tool": "agno",
-  "eco": "PyPI",
-  "name": "agno",
-  "latest": "3.3.6",
+ "npm:mastra": {
+  "tool": "mastra",
+  "eco": "npm",
+  "name": "mastra",
+  "latest": "1.44.1",
   "recent": [
    [
-    "3.3.0",
-    "2026-12-02T14:16:26.000Z"
+    "1.44.0",
+    "2026-12-17T14:01:41.549Z"
+   ],
+   [
+    "1.43.0",
+    "2026-12-09T22:59:38.080Z"
+   ],
+   [
+    "1.42.0",
+    "2026-12-09T09:37:53.426Z"
+   ],
+   [
+    "1.41.0",
+    "2026-12-02T12:22:19.332Z"
    ]
   ]
  },
- "pypi:browser-use": {
-  "tool": "browser-use",
-  "eco": "PyPI",
-  "name": "browser-use",
-  "latest": "1.0.12",
-  "recent": []
- },
- "pypi:stagehand": {
-  "tool": "stagehand",
-  "eco": "PyPI",
-  "name": "stagehand",
-  "latest": null,
-  "recent": []
- },
- "pypi:instructor": {
-  "tool": "instructor",
-  "eco": "PyPI",
-  "name": "instructor",
-  "latest": "1.18.0",
+ "npm:@copilotkit/runtime": {
+  "tool": "copilotkit",
+  "eco": "npm",
+  "name": "@copilotkit/runtime",
+  "latest": "1.93.1",
   "recent": [
    [
-    "1.18.0",
-    "2026-11-26T21:23:37.000Z"
-   ]
-  ]
- },
- "pypi:guardrails-ai": {
-  "tool": "guardrails",
-  "eco": "PyPI",
-  "name": "guardrails-ai",
-  "latest": "0.11.0",
-  "recent": []
- },
- "pypi:langflow": {
-  "tool": "langflow",
-  "eco": "PyPI",
-  "name": "langflow",
-  "latest": "1.14.1",
-  "recent": [
+    "1.93.0",
+    "2026-12-16T00:54:35.001Z"
+   ],
    [
-    "1.14.0",
-    "2026-12-08T23:47:46.000Z"
-   ]
-  ]
- },
- "pypi:langflow-base": {
-  "tool": "langflow",
-  "eco": "PyPI",
-  "name": "langflow-base",
-  "latest": "1.14.1",
-  "recent": [
+    "1.92.0",
+    "2026-12-09T01:34:47.946Z"
+   ],
    [
-    "1.14.0",
-    "2026-12-08T23:47:32.000Z"
-   ]
-  ]
- },
- "pypi:open-webui": {
-  "tool": "open-webui",
-  "eco": "PyPI",
-  "name": "open-webui",
-  "latest": "0.14.3",
-  "recent": [
-   [
-    "0.14.0",
-    "2026-12-07T23:30:19.000Z"
+    "1.91.0",
+    "2026-12-01T15:03:45.614Z"
    ]
   ]
  },
@@ -1380,64 +1277,86 @@
    ]
   ]
  },
- "npm:@browserbasehq/stagehand": {
-  "tool": "stagehand",
+ "npm:@mistralai/mistralai": {
+  "tool": "mistral-sdk",
   "eco": "npm",
-  "name": "@browserbasehq/stagehand",
-  "latest": "4.5.0",
+  "name": "@mistralai/mistralai",
+  "latest": "4.3.0",
   "recent": [
    [
-    "4.5.0",
-    "2026-11-25T18:57:16.492Z"
+    "4.3.0",
+    "2026-12-21T18:45:44.245Z"
+   ],
+   [
+    "4.2.0",
+    "2026-12-16T07:38:41.034Z"
+   ],
+   [
+    "4.1.0",
+    "2026-12-02T08:01:18.186Z"
+   ],
+   [
+    "4.0.0",
+    "2026-11-30T15:04:06.374Z"
    ]
   ]
  },
- "pypi:openai-agents": {
-  "tool": "openai-agents-sdk",
+ "pypi:instructor": {
+  "tool": "instructor",
   "eco": "PyPI",
-  "name": "openai-agents",
-  "latest": "0.30.0",
+  "name": "instructor",
+  "latest": "1.18.0",
   "recent": [
    [
-    "0.30.0",
-    "2026-12-24T08:37:02.000Z"
-   ],
-   [
-    "0.29.0",
-    "2026-12-21T21:17:40.000Z"
-   ],
-   [
-    "0.28.0",
-    "2026-12-18T17:10:22.000Z"
-   ],
-   [
-    "0.27.0",
-    "2026-12-09T18:31:07.000Z"
+    "1.18.0",
+    "2026-11-26T21:23:37.000Z"
    ]
   ]
  },
- "npm:flowise-components": {
-  "tool": "flowise",
+ "pypi:agno": {
+  "tool": "agno",
+  "eco": "PyPI",
+  "name": "agno",
+  "latest": "3.3.6",
+  "recent": [
+   [
+    "3.3.0",
+    "2026-12-02T14:16:26.000Z"
+   ]
+  ]
+ },
+ "npm:@langchain/core": {
+  "tool": "langchain",
   "eco": "npm",
-  "name": "flowise-components",
-  "latest": "3.1.4",
+  "name": "@langchain/core",
+  "latest": "1.5.7",
   "recent": []
  },
- "pypi:gradio": {
-  "tool": "gradio",
+ "pypi:langflow-base": {
+  "tool": "langflow",
   "eco": "PyPI",
-  "name": "gradio",
-  "latest": "6.34.0",
+  "name": "langflow-base",
+  "latest": "1.14.1",
   "recent": [
    [
-    "6.34.0",
-    "2026-12-17T23:26:48.000Z"
-   ],
-   [
-    "6.33.0",
-    "2026-12-01T20:52:33.000Z"
+    "1.14.0",
+    "2026-12-08T23:47:32.000Z"
    ]
   ]
+ },
+ "pypi:browser-use": {
+  "tool": "browser-use",
+  "eco": "PyPI",
+  "name": "browser-use",
+  "latest": "1.0.12",
+  "recent": []
+ },
+ "pypi:stagehand": {
+  "tool": "stagehand",
+  "eco": "PyPI",
+  "name": "stagehand",
+  "latest": null,
+  "recent": []
  },
  "npm:n8n": {
   "tool": "n8n",
@@ -1446,12 +1365,75 @@
   "latest": "2.50.20",
   "recent": []
  },
+ "pypi:smolagents": {
+  "tool": "smolagents",
+  "eco": "PyPI",
+  "name": "smolagents",
+  "latest": "1.26.2",
+  "recent": []
+ },
+ "npm:@instructor-ai/instructor": {
+  "tool": "instructor",
+  "eco": "npm",
+  "name": "@instructor-ai/instructor",
+  "latest": "1.7.0",
+  "recent": []
+ },
+ "npm:flowise": {
+  "tool": "flowise",
+  "eco": "npm",
+  "name": "flowise",
+  "latest": "3.1.4",
+  "recent": []
+ },
+ "npm:flowise-components": {
+  "tool": "flowise",
+  "eco": "npm",
+  "name": "flowise-components",
+  "latest": "3.1.4",
+  "recent": []
+ },
+ "pypi:streamlit": {
+  "tool": "streamlit",
+  "eco": "PyPI",
+  "name": "streamlit",
+  "latest": "1.69.0",
+  "recent": [
+   [
+    "1.69.0",
+    "2026-12-21T20:47:18.000Z"
+   ],
+   [
+    "1.68.0",
+    "2026-12-01T21:32:22.000Z"
+   ]
+  ]
+ },
  "pypi:chainlit": {
   "tool": "chainlit",
   "eco": "PyPI",
   "name": "chainlit",
   "latest": "2.12.0",
   "recent": []
+ },
+ "pypi:guardrails-ai": {
+  "tool": "guardrails",
+  "eco": "PyPI",
+  "name": "guardrails-ai",
+  "latest": "0.11.0",
+  "recent": []
+ },
+ "pypi:mlflow": {
+  "tool": "mlflow",
+  "eco": "PyPI",
+  "name": "mlflow",
+  "latest": "3.19.0",
+  "recent": [
+   [
+    "3.19.0",
+    "2026-12-21T05:22:08.000Z"
+   ]
+  ]
  },
  "npm:n8n-workflow": {
   "tool": "n8n",
@@ -1477,44 +1459,47 @@
    ]
   ]
  },
- "npm:@instructor-ai/instructor": {
-  "tool": "instructor",
-  "eco": "npm",
-  "name": "@instructor-ai/instructor",
-  "latest": "1.7.0",
+ "pypi:langflow": {
+  "tool": "langflow",
+  "eco": "PyPI",
+  "name": "langflow",
+  "latest": "1.14.1",
+  "recent": [
+   [
+    "1.14.0",
+    "2026-12-08T23:47:46.000Z"
+   ]
+  ]
+ },
+ "pypi:gradio": {
+  "tool": "gradio",
+  "eco": "PyPI",
+  "name": "gradio",
+  "latest": "6.34.0",
+  "recent": [
+   [
+    "6.34.0",
+    "2026-12-17T23:26:48.000Z"
+   ],
+   [
+    "6.33.0",
+    "2026-12-01T20:52:33.000Z"
+   ]
+  ]
+ },
+ "pypi:ollama": {
+  "tool": "ollama",
+  "eco": "PyPI",
+  "name": "ollama",
+  "latest": "0.6.5",
   "recent": []
  },
- "npm:@copilotkit/runtime": {
-  "tool": "copilotkit",
-  "eco": "npm",
-  "name": "@copilotkit/runtime",
-  "latest": "1.93.1",
-  "recent": [
-   [
-    "1.93.0",
-    "2026-12-16T00:54:35.001Z"
-   ],
-   [
-    "1.92.0",
-    "2026-12-09T01:34:47.946Z"
-   ],
-   [
-    "1.91.0",
-    "2026-12-01T15:03:45.614Z"
-   ]
-  ]
- },
- "pypi:mlflow": {
-  "tool": "mlflow",
+ "pypi:llama-cpp-python": {
+  "tool": "llama-cpp-python",
   "eco": "PyPI",
-  "name": "mlflow",
-  "latest": "3.19.0",
-  "recent": [
-   [
-    "3.19.0",
-    "2026-12-21T05:22:08.000Z"
-   ]
-  ]
+  "name": "llama-cpp-python",
+  "latest": "0.3.38",
+  "recent": []
  },
  "pypi:ray": {
   "tool": "ray",
@@ -1540,19 +1525,17 @@
    ]
   ]
  },
- "pypi:ollama": {
-  "tool": "ollama",
+ "pypi:open-webui": {
+  "tool": "open-webui",
   "eco": "PyPI",
-  "name": "ollama",
-  "latest": "0.6.5",
-  "recent": []
- },
- "pypi:llama-cpp-python": {
-  "tool": "llama-cpp-python",
-  "eco": "PyPI",
-  "name": "llama-cpp-python",
-  "latest": "0.3.38",
-  "recent": []
+  "name": "open-webui",
+  "latest": "0.14.3",
+  "recent": [
+   [
+    "0.14.0",
+    "2026-12-07T23:30:19.000Z"
+   ]
+  ]
  },
  "pypi:sglang": {
   "tool": "sglang",
@@ -1566,15 +1549,23 @@
    ]
   ]
  },
- "npm:@gradio/client": {
-  "tool": "gradio",
-  "eco": "npm",
-  "name": "@gradio/client",
-  "latest": "2.9.0",
+ "pypi:transformers": {
+  "tool": "transformers",
+  "eco": "PyPI",
+  "name": "transformers",
+  "latest": "5.27.1",
   "recent": [
    [
-    "2.9.0",
-    "2026-12-01T20:52:41.902Z"
+    "5.27.0",
+    "2026-12-07T17:05:09.000Z"
+   ],
+   [
+    "5.26.0",
+    "2026-12-04T02:08:47.000Z"
+   ],
+   [
+    "5.25.0",
+    "2026-12-01T18:03:52.000Z"
    ]
   ]
  },
@@ -1602,6 +1593,53 @@
    ]
   ]
  },
+ "npm:ollama": {
+  "tool": "ollama",
+  "eco": "npm",
+  "name": "ollama",
+  "latest": "0.6.4",
+  "recent": []
+ },
+ "npm:mlflow": {
+  "tool": "mlflow",
+  "eco": "npm",
+  "name": "mlflow",
+  "latest": "2.0.7",
+  "recent": []
+ },
+ "pypi:onnx": {
+  "tool": "onnx",
+  "eco": "PyPI",
+  "name": "onnx",
+  "latest": "1.24.0",
+  "recent": [
+   [
+    "1.24.0",
+    "2026-12-18T10:53:18.000Z"
+   ]
+  ]
+ },
+ "pypi:onnxruntime": {
+  "tool": "onnx",
+  "eco": "PyPI",
+  "name": "onnxruntime",
+  "latest": "1.32.0",
+  "recent": []
+ },
+ "npm:@huggingface/transformers": {
+  "tool": "transformers",
+  "eco": "npm",
+  "name": "@huggingface/transformers",
+  "latest": "4.3.2",
+  "recent": []
+ },
+ "pypi:bentoml": {
+  "tool": "bentoml",
+  "eco": "PyPI",
+  "name": "bentoml",
+  "latest": "1.4.40",
+  "recent": []
+ },
  "pypi:diffusers": {
   "tool": "diffusers",
   "eco": "PyPI",
@@ -1609,23 +1647,31 @@
   "latest": "0.43.0",
   "recent": []
  },
- "pypi:transformers": {
-  "tool": "transformers",
+ "pypi:notebook": {
+  "tool": "jupyter",
   "eco": "PyPI",
-  "name": "transformers",
-  "latest": "5.27.1",
+  "name": "notebook",
+  "latest": "7.7.0",
   "recent": [
    [
-    "5.27.0",
-    "2026-12-07T17:05:09.000Z"
+    "7.7.0",
+    "2026-12-14T17:10:20.000Z"
+   ]
+  ]
+ },
+ "npm:@huggingface/hub": {
+  "tool": "hugging-face-hub",
+  "eco": "npm",
+  "name": "@huggingface/hub",
+  "latest": "2.19.0",
+  "recent": [
+   [
+    "2.19.0",
+    "2026-12-18T10:13:22.433Z"
    ],
    [
-    "5.26.0",
-    "2026-12-04T02:08:47.000Z"
-   ],
-   [
-    "5.25.0",
-    "2026-12-01T18:03:52.000Z"
+    "2.18.0",
+    "2026-11-27T10:32:07.719Z"
    ]
   ]
  },
@@ -1641,6 +1687,25 @@
    ]
   ]
  },
+ "pypi:jupyter-server": {
+  "tool": "jupyter",
+  "eco": "PyPI",
+  "name": "jupyter-server",
+  "latest": "2.21.3",
+  "recent": []
+ },
+ "pypi:tensorflow": {
+  "tool": "tensorflow",
+  "eco": "PyPI",
+  "name": "tensorflow",
+  "latest": "2.22.1",
+  "recent": [
+   [
+    "2.22.0",
+    "2026-11-30T17:40:57.000Z"
+   ]
+  ]
+ },
  "pypi:keras": {
   "tool": "keras",
   "eco": "PyPI",
@@ -1653,38 +1718,45 @@
    ]
   ]
  },
- "pypi:onnx": {
-  "tool": "onnx",
-  "eco": "PyPI",
-  "name": "onnx",
-  "latest": "1.24.0",
+ "npm:@gradio/client": {
+  "tool": "gradio",
+  "eco": "npm",
+  "name": "@gradio/client",
+  "latest": "2.9.0",
   "recent": [
    [
-    "1.24.0",
-    "2026-12-18T10:53:18.000Z"
+    "2.9.0",
+    "2026-12-01T20:52:41.902Z"
    ]
   ]
  },
- "npm:mlflow": {
-  "tool": "mlflow",
+ "npm:@mastra/core": {
+  "tool": "mastra",
   "eco": "npm",
-  "name": "mlflow",
-  "latest": "2.0.7",
-  "recent": []
- },
- "pypi:onnxruntime": {
-  "tool": "onnx",
-  "eco": "PyPI",
-  "name": "onnxruntime",
-  "latest": "1.32.0",
-  "recent": []
- },
- "pypi:bentoml": {
-  "tool": "bentoml",
-  "eco": "PyPI",
-  "name": "bentoml",
-  "latest": "1.4.40",
-  "recent": []
+  "name": "@mastra/core",
+  "latest": "1.91.0",
+  "recent": [
+   [
+    "1.91.0",
+    "2026-12-18T00:46:42.857Z"
+   ],
+   [
+    "1.90.0",
+    "2026-12-17T14:03:16.613Z"
+   ],
+   [
+    "1.89.0",
+    "2026-12-09T23:05:56.996Z"
+   ],
+   [
+    "1.88.0",
+    "2026-12-09T09:43:28.495Z"
+   ],
+   [
+    "1.87.0",
+    "2026-12-02T12:38:55.348Z"
+   ]
+  ]
  },
  "pypi:jupyterlab": {
   "tool": "jupyter",
@@ -1698,22 +1770,15 @@
    ]
   ]
  },
- "pypi:jupyter-server": {
-  "tool": "jupyter",
-  "eco": "PyPI",
-  "name": "jupyter-server",
-  "latest": "2.21.3",
-  "recent": []
- },
- "pypi:notebook": {
-  "tool": "jupyter",
-  "eco": "PyPI",
-  "name": "notebook",
-  "latest": "7.7.0",
+ "npm:@browserbasehq/stagehand": {
+  "tool": "stagehand",
+  "eco": "npm",
+  "name": "@browserbasehq/stagehand",
+  "latest": "4.5.0",
   "recent": [
    [
-    "7.7.0",
-    "2026-12-14T17:10:20.000Z"
+    "4.5.0",
+    "2026-11-25T18:57:16.492Z"
    ]
   ]
  },
@@ -1736,36 +1801,6 @@
    ]
   ]
  },
- "pypi:streamlit": {
-  "tool": "streamlit",
-  "eco": "PyPI",
-  "name": "streamlit",
-  "latest": "1.69.0",
-  "recent": [
-   [
-    "1.69.0",
-    "2026-12-21T20:47:18.000Z"
-   ],
-   [
-    "1.68.0",
-    "2026-12-01T21:32:22.000Z"
-   ]
-  ]
- },
- "npm:ollama": {
-  "tool": "ollama",
-  "eco": "npm",
-  "name": "ollama",
-  "latest": "0.6.4",
-  "recent": []
- },
- "npm:flowise": {
-  "tool": "flowise",
-  "eco": "npm",
-  "name": "flowise",
-  "latest": "3.1.4",
-  "recent": []
- },
  "pypi:pinecone": {
   "tool": "pinecone",
   "eco": "PyPI",
@@ -1782,78 +1817,12 @@
    ]
   ]
  },
- "pypi:weaviate-client": {
-  "tool": "weaviate",
-  "eco": "PyPI",
-  "name": "weaviate-client",
-  "latest": "4.25.1",
-  "recent": [
-   [
-    "4.25.0",
-    "2026-11-26T11:47:37.000Z"
-   ]
-  ]
- },
- "npm:@huggingface/hub": {
-  "tool": "hugging-face-hub",
-  "eco": "npm",
-  "name": "@huggingface/hub",
-  "latest": "2.19.0",
-  "recent": [
-   [
-    "2.19.0",
-    "2026-12-18T10:13:22.433Z"
-   ],
-   [
-    "2.18.0",
-    "2026-11-27T10:32:07.719Z"
-   ]
-  ]
- },
- "pypi:pymilvus": {
-  "tool": "milvus",
-  "eco": "PyPI",
-  "name": "pymilvus",
-  "latest": "3.0.7",
-  "recent": []
- },
- "npm:@huggingface/transformers": {
-  "tool": "transformers",
-  "eco": "npm",
-  "name": "@huggingface/transformers",
-  "latest": "4.3.2",
-  "recent": []
- },
- "pypi:langfuse": {
+ "npm:langfuse": {
   "tool": "langfuse",
-  "eco": "PyPI",
+  "eco": "npm",
   "name": "langfuse",
-  "latest": "5.3.0",
-  "recent": [
-   [
-    "5.3.0",
-    "2026-12-02T09:07:02.000Z"
-   ]
-  ]
- },
- "pypi:tiktoken": {
-  "tool": "tiktoken",
-  "eco": "PyPI",
-  "name": "tiktoken",
-  "latest": "0.14.0",
+  "latest": "3.39.2",
   "recent": []
- },
- "pypi:tensorflow": {
-  "tool": "tensorflow",
-  "eco": "PyPI",
-  "name": "tensorflow",
-  "latest": "2.22.1",
-  "recent": [
-   [
-    "2.22.0",
-    "2026-11-30T17:40:57.000Z"
-   ]
-  ]
  },
  "npm:@qdrant/js-client-rest": {
   "tool": "qdrant",
@@ -1867,19 +1836,17 @@
    ]
   ]
  },
- "npm:weaviate-client": {
+ "pypi:weaviate-client": {
   "tool": "weaviate",
-  "eco": "npm",
+  "eco": "PyPI",
   "name": "weaviate-client",
-  "latest": "3.15.4",
-  "recent": []
- },
- "npm:chromadb": {
-  "tool": "chromadb",
-  "eco": "npm",
-  "name": "chromadb",
-  "latest": "3.5.0",
-  "recent": []
+  "latest": "4.25.1",
+  "recent": [
+   [
+    "4.25.0",
+    "2026-11-26T11:47:37.000Z"
+   ]
+  ]
  },
  "npm:@pinecone-database/pinecone": {
   "tool": "pinecone",
@@ -1897,6 +1864,32 @@
    ]
   ]
  },
+ "npm:weaviate-client": {
+  "tool": "weaviate",
+  "eco": "npm",
+  "name": "weaviate-client",
+  "latest": "3.15.4",
+  "recent": []
+ },
+ "pypi:pymilvus": {
+  "tool": "milvus",
+  "eco": "PyPI",
+  "name": "pymilvus",
+  "latest": "3.0.7",
+  "recent": []
+ },
+ "pypi:langfuse": {
+  "tool": "langfuse",
+  "eco": "PyPI",
+  "name": "langfuse",
+  "latest": "5.3.0",
+  "recent": [
+   [
+    "5.3.0",
+    "2026-12-02T09:07:02.000Z"
+   ]
+  ]
+ },
  "npm:@zilliz/milvus2-sdk-node": {
   "tool": "milvus",
   "eco": "npm",
@@ -1904,11 +1897,18 @@
   "latest": "3.0.13",
   "recent": []
  },
- "npm:langfuse": {
-  "tool": "langfuse",
+ "pypi:tiktoken": {
+  "tool": "tiktoken",
+  "eco": "PyPI",
+  "name": "tiktoken",
+  "latest": "0.14.0",
+  "recent": []
+ },
+ "npm:tiktoken": {
+  "tool": "tiktoken",
   "eco": "npm",
-  "name": "langfuse",
-  "latest": "3.39.2",
+  "name": "tiktoken",
+  "latest": "1.0.22",
   "recent": []
  },
  "npm:promptfoo": {
@@ -1927,11 +1927,11 @@
    ]
   ]
  },
- "npm:tiktoken": {
-  "tool": "tiktoken",
+ "npm:chromadb": {
+  "tool": "chromadb",
   "eco": "npm",
-  "name": "tiktoken",
-  "latest": "1.0.22",
+  "name": "chromadb",
+  "latest": "3.5.0",
   "recent": []
  }
 }
