@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.35524",
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "votes": 61,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35524"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
- },
- {
-  "id": "2612.35524",
-  "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 60,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35524"
  },
  {
   "id": "2612.29132",
@@ -184,7 +184,7 @@
  {
   "id": "2612.39625",
   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 57,
+  "votes": 58,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
  },
