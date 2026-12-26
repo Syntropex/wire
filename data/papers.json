@@ -44,7 +44,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 132,
+  "votes": 134,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -273,10 +273,10 @@
   "url": "https://arxiv.org/abs/2612.37744"
  },
  {
-  "id": "2612.34071",
-  "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
-  "votes": 40,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34071"
+  "id": "2612.35524",
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "votes": 41,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35524"
  }
 ]
