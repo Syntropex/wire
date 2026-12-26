@@ -44,7 +44,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 143,
+  "votes": 140,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -72,7 +72,7 @@
  {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 95,
+  "votes": 91,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
  },
@@ -96,13 +96,6 @@
   "votes": 85,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31363"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 79,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.10994",
@@ -147,6 +140,13 @@
   "url": "https://arxiv.org/abs/2612.19990"
  },
  {
+  "id": "2612.35524",
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "votes": 62,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35524"
+ },
+ {
   "id": "2612.29238",
   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
   "votes": 61,
@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
-  "id": "2612.35524",
-  "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 61,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35524"
- },
- {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
+ },
+ {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 59,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.29132",
