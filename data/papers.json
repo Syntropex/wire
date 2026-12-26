@@ -2,7 +2,7 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 226,
+  "votes": 227,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -44,14 +44,14 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 134,
+  "votes": 135,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 104,
+  "votes": 105,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.35524",
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "votes": 53,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35524"
+ },
+ {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
   "votes": 52,
@@ -201,13 +208,6 @@
   "votes": 51,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.27404"
- },
- {
-  "id": "2612.35524",
-  "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 51,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35524"
  },
  {
   "id": "2612.29408",
