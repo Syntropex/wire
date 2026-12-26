@@ -49,6 +49,13 @@
   "url": "https://arxiv.org/abs/2612.33656"
  },
  {
+  "id": "2612.41450",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "votes": 101,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41450"
+ },
+ {
   "id": "2612.36899",
   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
   "votes": 100,
@@ -56,16 +63,9 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
-  "id": "2612.41450",
-  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 100,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41450"
- },
- {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 96,
+  "votes": 97,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -98,18 +98,18 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 78,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 77,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.32186",
