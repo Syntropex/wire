@@ -23,7 +23,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 176,
+  "votes": 177,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -42,18 +42,18 @@
   "url": "https://arxiv.org/abs/2612.12272"
  },
  {
+  "id": "2612.41291",
+  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+  "votes": 138,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41291"
+ },
+ {
   "id": "2612.23279",
   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
   "votes": 137,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.23279"
- },
- {
-  "id": "2612.41291",
-  "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 137,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.33656",
@@ -72,7 +72,7 @@
  {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
-  "votes": 94,
+  "votes": 95,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.37079"
  },
@@ -170,7 +170,7 @@
  {
   "id": "2612.35524",
   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 59,
+  "votes": 60,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
  },
@@ -184,7 +184,7 @@
  {
   "id": "2612.39625",
   "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-  "votes": 56,
+  "votes": 57,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
  },
