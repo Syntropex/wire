@@ -9,7 +9,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 228,
+  "votes": 229,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 61,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35514"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 60,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.29132",
