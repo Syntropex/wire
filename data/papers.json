@@ -2,7 +2,7 @@
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 232,
+  "votes": 233,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -44,7 +44,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 142,
+  "votes": 147,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -126,18 +126,18 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
+  "id": "2612.35524",
+  "title": "Omni-Agent: Harnessing Agents for Any Modality",
+  "votes": 66,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.35524"
+ },
+ {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
   "votes": 65,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
- },
- {
-  "id": "2612.35524",
-  "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 65,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.35524"
  },
  {
   "id": "2612.19990",
