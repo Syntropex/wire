@@ -9,7 +9,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 223,
+  "votes": 226,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -30,7 +30,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 181,
+  "votes": 185,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -98,18 +98,18 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.32186",
+  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+  "votes": 78,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.32186"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.10994"
- },
- {
-  "id": "2612.32186",
-  "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 77,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.32186"
  },
  {
   "id": "2612.29160",
