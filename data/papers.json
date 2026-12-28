@@ -114,7 +114,7 @@
  {
   "id": "2612.41456",
   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 72,
+  "votes": 73,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
  },
@@ -231,6 +231,13 @@
   "url": "https://arxiv.org/abs/2612.29408"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 50,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.29072",
   "title": "PEAR-Go: Learning to Use Robots Efficiently",
   "votes": 49,
@@ -243,13 +250,6 @@
   "votes": 49,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39353"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 49,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.28863",
