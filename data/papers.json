@@ -2,7 +2,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 239,
+  "votes": 240,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -140,6 +140,13 @@
   "url": "https://arxiv.org/abs/2612.32044"
  },
  {
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "votes": 64,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41456"
+ },
+ {
   "id": "2612.19990",
   "title": "Can Video Generation Models Really Learn to Reason?",
   "votes": 63,
@@ -166,13 +173,6 @@
   "votes": 61,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31362"
- },
- {
-  "id": "2612.41456",
-  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 61,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41456"
  },
  {
   "id": "2612.35514",
@@ -245,18 +245,18 @@
   "url": "https://arxiv.org/abs/2612.39353"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 49,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 47,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.34577",
