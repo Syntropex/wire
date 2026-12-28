@@ -30,7 +30,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 191,
+  "votes": 192,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -98,18 +98,18 @@
   "url": "https://arxiv.org/abs/2612.31363"
  },
  {
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "votes": 82,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41456"
+ },
+ {
   "id": "2612.32186",
   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
   "votes": 81,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
- },
- {
-  "id": "2612.41456",
-  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 81,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41456"
  },
  {
   "id": "2612.10994",
