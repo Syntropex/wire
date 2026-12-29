@@ -2,7 +2,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 242,
+  "votes": 243,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -84,18 +84,18 @@
   "url": "https://arxiv.org/abs/2612.35593"
  },
  {
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "votes": 91,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41456"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.41456",
-  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 90,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41456"
  },
  {
   "id": "2612.31363",
@@ -121,7 +121,7 @@
  {
   "id": "2612.35524",
   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 72,
+  "votes": 73,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
  },
