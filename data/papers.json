@@ -217,6 +217,13 @@
   "url": "https://arxiv.org/abs/2612.36232"
  },
  {
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 53,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
   "votes": 52,
@@ -229,13 +236,6 @@
   "votes": 51,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.27404"
- },
- {
-  "id": "2612.44721",
-  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 51,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44721"
  },
  {
   "id": "2612.29408",
