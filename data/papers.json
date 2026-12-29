@@ -93,7 +93,7 @@
  {
   "id": "2612.41456",
   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 86,
+  "votes": 87,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
  },
@@ -135,7 +135,7 @@
  {
   "id": "2612.35524",
   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 70,
+  "votes": 71,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
  },
@@ -203,18 +203,18 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 55,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.36232",
   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 53,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.34550",
