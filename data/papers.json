@@ -2,7 +2,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 252,
+  "votes": 253,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -30,7 +30,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 200,
+  "votes": 201,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -175,6 +175,13 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 61,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -194,13 +201,6 @@
   "votes": 60,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34357"
- },
- {
-  "id": "2612.44721",
-  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 60,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44721"
  },
  {
   "id": "2612.29132",
