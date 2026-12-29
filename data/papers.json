@@ -2,14 +2,14 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 245,
+  "votes": 247,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
  {
   "id": "2612.39766",
   "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-  "votes": 239,
+  "votes": 240,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39766"
  },
@@ -30,7 +30,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 195,
+  "votes": 198,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -72,7 +72,7 @@
  {
   "id": "2612.41456",
   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 93,
+  "votes": 95,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
  },
@@ -107,7 +107,7 @@
  {
   "id": "2612.32186",
   "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
-  "votes": 82,
+  "votes": 83,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
  },
@@ -121,7 +121,7 @@
  {
   "id": "2612.35524",
   "title": "Omni-Agent: Harnessing Agents for Any Modality",
-  "votes": 73,
+  "votes": 74,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
  },
@@ -142,9 +142,16 @@
  {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-  "votes": 65,
+  "votes": 66,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
+ },
+ {
+  "id": "2612.31967",
+  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+  "votes": 64,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.19990",
@@ -152,13 +159,6 @@
   "votes": 63,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.19990"
- },
- {
-  "id": "2612.31967",
-  "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-  "votes": 63,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.31967"
  },
  {
   "id": "2612.29238",
@@ -189,18 +189,18 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 59,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29132"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 57,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.25628",
@@ -238,18 +238,18 @@
   "url": "https://arxiv.org/abs/2612.29408"
  },
  {
+  "id": "2612.39353",
+  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+  "votes": 50,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39353"
+ },
+ {
   "id": "2612.29072",
   "title": "PEAR-Go: Learning to Use Robots Efficiently",
   "votes": 49,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29072"
- },
- {
-  "id": "2612.39353",
-  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-  "votes": 49,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39353"
  },
  {
   "id": "2612.28863",
@@ -273,10 +273,10 @@
   "url": "https://arxiv.org/abs/2612.30173"
  },
  {
-  "id": "2612.29005",
-  "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-  "votes": 44,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29005"
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 45,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
  }
 ]
