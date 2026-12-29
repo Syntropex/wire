@@ -70,6 +70,13 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "votes": 92,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41456"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 91,
@@ -82,13 +89,6 @@
   "votes": 91,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
- },
- {
-  "id": "2612.41456",
-  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 91,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41456"
  },
  {
   "id": "2612.28817",
@@ -198,7 +198,7 @@
  {
   "id": "2612.34357",
   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 56,
+  "votes": 57,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34357"
  },
