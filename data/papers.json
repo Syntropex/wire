@@ -21,18 +21,18 @@
   "url": "https://arxiv.org/abs/2612.37536"
  },
  {
+  "id": "2612.41450",
+  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+  "votes": 202,
+  "date": "2026-12-25T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41450"
+ },
+ {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
   "votes": 201,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
- },
- {
-  "id": "2612.41450",
-  "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 201,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41450"
  },
  {
   "id": "2612.18102",
@@ -72,7 +72,7 @@
  {
   "id": "2612.41456",
   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 96,
+  "votes": 97,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
  },
@@ -147,18 +147,18 @@
   "url": "https://arxiv.org/abs/2612.32044"
  },
  {
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 66,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
   "votes": 65,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
- },
- {
-  "id": "2612.44721",
-  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 64,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44721"
  },
  {
   "id": "2612.19990",
