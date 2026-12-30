@@ -56,6 +56,13 @@
   "url": "https://arxiv.org/abs/2612.23279"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 109,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
   "votes": 101,
@@ -75,13 +82,6 @@
   "votes": 100,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 97,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.37079",
@@ -128,7 +128,7 @@
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 83,
+  "votes": 84,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
  },
