@@ -2,7 +2,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 254,
+  "votes": 255,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.34357"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 61,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -203,11 +210,11 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 59,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 60,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.29132",
@@ -229,6 +236,13 @@
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
+ },
+ {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 53,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.34550",
@@ -264,19 +278,5 @@
   "votes": 49,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29072"
- },
- {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 49,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
- },
- {
-  "id": "2612.28863",
-  "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-  "votes": 47,
-  "date": "2026-12-21T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.28863"
  }
 ]
