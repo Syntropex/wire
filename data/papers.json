@@ -2,7 +2,7 @@
  {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-  "votes": 253,
+  "votes": 254,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
  },
@@ -142,7 +142,7 @@
  {
   "id": "2612.44721",
   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 67,
+  "votes": 71,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
  },
@@ -182,6 +182,13 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 61,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -194,13 +201,6 @@
   "votes": 60,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 60,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.29132",
@@ -222,6 +222,13 @@
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
+ },
+ {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 53,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.34550",
@@ -271,12 +278,5 @@
   "votes": 46,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34577"
- },
- {
-  "id": "2612.30173",
-  "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles",
-  "votes": 45,
-  "date": "2026-12-23T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.30173"
  }
 ]
