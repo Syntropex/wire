@@ -51,7 +51,7 @@
  {
   "id": "2612.45408",
   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 143,
+  "votes": 148,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45408"
  },
@@ -107,9 +107,16 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 87,
+  "votes": 88,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 86,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.31363",
@@ -124,13 +131,6 @@
   "votes": 85,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
- },
- {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 84,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.44721",
