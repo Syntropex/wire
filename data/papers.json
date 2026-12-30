@@ -23,7 +23,7 @@
  {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-  "votes": 202,
+  "votes": 203,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
  },
@@ -72,7 +72,7 @@
  {
   "id": "2612.41456",
   "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 98,
+  "votes": 99,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
  },
@@ -126,6 +126,13 @@
   "url": "https://arxiv.org/abs/2612.35524"
  },
  {
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 74,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
@@ -138,13 +145,6 @@
   "votes": 71,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
- },
- {
-  "id": "2612.44721",
-  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 71,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44721"
  },
  {
   "id": "2612.32044",
@@ -203,6 +203,13 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 59,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
@@ -222,13 +229,6 @@
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 53,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.34550",
@@ -266,17 +266,17 @@
   "url": "https://arxiv.org/abs/2612.29072"
  },
  {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 49,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
+ },
+ {
   "id": "2612.28863",
   "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
   "votes": 47,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28863"
- },
- {
-  "id": "2612.34577",
-  "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-  "votes": 46,
-  "date": "2026-12-22T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34577"
  }
 ]
