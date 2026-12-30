@@ -154,6 +154,13 @@
   "url": "https://arxiv.org/abs/2612.32044"
  },
  {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 66,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
+ },
+ {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
   "votes": 65,
@@ -166,6 +173,13 @@
   "votes": 63,
   "date": "2026-12-21T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.19990"
+ },
+ {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 63,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.29238",
@@ -189,13 +203,6 @@
   "url": "https://arxiv.org/abs/2612.34357"
  },
  {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 61,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
- },
- {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -208,13 +215,6 @@
   "votes": 60,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
- },
- {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 60,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.29132",
@@ -231,18 +231,18 @@
   "url": "https://arxiv.org/abs/2612.25628"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 55,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
   "id": "2612.36232",
   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
- },
- {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 53,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.34550",
