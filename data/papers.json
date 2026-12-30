@@ -112,6 +112,20 @@
   "url": "https://arxiv.org/abs/2612.32186"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 81,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 79,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.44721",
   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
   "votes": 78,
@@ -128,16 +142,9 @@
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 76,
+  "votes": 77,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 76,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.35524",
@@ -215,13 +222,6 @@
   "votes": 60,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
- },
- {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 60,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.29132",
