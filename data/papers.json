@@ -98,6 +98,13 @@
   "url": "https://arxiv.org/abs/2612.28817"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 86,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
   "votes": 85,
@@ -112,11 +119,11 @@
   "url": "https://arxiv.org/abs/2612.32186"
  },
  {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 85,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 84,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.44245",
@@ -124,13 +131,6 @@
   "votes": 83,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 83,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.44721",
