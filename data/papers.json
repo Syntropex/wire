@@ -128,7 +128,7 @@
  {
   "id": "2612.44721",
   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 74,
+  "votes": 75,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
  },
@@ -147,18 +147,18 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 68,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
+ },
+ {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
   "votes": 66,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32044"
- },
- {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 66,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.31967",
@@ -224,18 +224,18 @@
   "url": "https://arxiv.org/abs/2612.29132"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 56,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
   "id": "2612.25628",
   "title": "FEAL: The First Exam for Agentic Laboratories",
   "votes": 55,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.25628"
- },
- {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 55,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.36232",
