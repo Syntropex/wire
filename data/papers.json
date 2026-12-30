@@ -121,7 +121,7 @@
  {
   "id": "2612.44721",
   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 76,
+  "votes": 77,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
  },
@@ -131,6 +131,13 @@
   "votes": 75,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
+ },
+ {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 75,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.29160",
@@ -147,13 +154,6 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 71,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
- },
- {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
   "votes": 66,
@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.32044"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 66,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.31967",
   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
   "votes": 65,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31967"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 64,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.19990",
