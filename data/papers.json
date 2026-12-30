@@ -112,6 +112,13 @@
   "url": "https://arxiv.org/abs/2612.32186"
  },
  {
+  "id": "2612.44721",
+  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+  "votes": 78,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
@@ -119,18 +126,18 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
-  "id": "2612.44721",
-  "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 77,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44721"
- },
- {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
   "votes": 76,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
+ },
+ {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 76,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.35524",
@@ -152,13 +159,6 @@
   "votes": 71,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 67,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.32044",
@@ -217,18 +217,18 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 60,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29132"
- },
- {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 57,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.25628",
