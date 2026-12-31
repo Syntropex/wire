@@ -28,18 +28,18 @@
   "url": "https://arxiv.org/abs/2612.41450"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 202,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.34628",
   "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
   "votes": 201,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34628"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 190,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.18102",
@@ -86,7 +86,7 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 94,
+  "votes": 97,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
  },
@@ -114,7 +114,7 @@
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 87,
+  "votes": 89,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
  },
@@ -189,6 +189,13 @@
   "url": "https://arxiv.org/abs/2612.19990"
  },
  {
+  "id": "2612.34357",
+  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+  "votes": 62,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.34357"
+ },
+ {
   "id": "2612.29238",
   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
   "votes": 61,
@@ -201,13 +208,6 @@
   "votes": 61,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31362"
- },
- {
-  "id": "2612.34357",
-  "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
-  "votes": 61,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.34357"
  },
  {
   "id": "2612.35514",
