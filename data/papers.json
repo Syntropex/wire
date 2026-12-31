@@ -72,7 +72,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 104,
+  "votes": 105,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -98,6 +98,13 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 92,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 91,
@@ -112,25 +119,18 @@
   "url": "https://arxiv.org/abs/2612.35593"
  },
  {
+  "id": "2612.44245",
+  "title": "When Agents Can Rewrite Model Weights",
+  "votes": 91,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.44245"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.44245",
-  "title": "When Agents Can Rewrite Model Weights",
-  "votes": 90,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.44245"
- },
- {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 89,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
  },
  {
   "id": "2612.31363",
@@ -163,7 +163,7 @@
  {
   "id": "2612.45391",
   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-  "votes": 76,
+  "votes": 77,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45391"
  },
