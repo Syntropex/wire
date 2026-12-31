@@ -72,7 +72,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 103,
+  "votes": 104,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -126,6 +126,13 @@
   "url": "https://arxiv.org/abs/2612.44245"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 89,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
   "votes": 85,
@@ -138,13 +145,6 @@
   "votes": 85,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
- },
- {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 85,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
  },
  {
   "id": "2612.44721",
@@ -161,18 +161,18 @@
   "url": "https://arxiv.org/abs/2612.10994"
  },
  {
+  "id": "2612.45391",
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "votes": 76,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45391"
+ },
+ {
   "id": "2612.35524",
   "title": "Omni-Agent: Harnessing Agents for Any Modality",
   "votes": 75,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
- },
- {
-  "id": "2612.45391",
-  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-  "votes": 75,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45391"
  },
  {
   "id": "2612.29160",
