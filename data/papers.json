@@ -93,7 +93,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 96,
+  "votes": 97,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -161,6 +161,20 @@
   "url": "https://arxiv.org/abs/2612.35524"
  },
  {
+  "id": "2612.45391",
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "votes": 75,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45391"
+ },
+ {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 75,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.29160",
   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
   "votes": 71,
@@ -173,13 +187,6 @@
   "votes": 71,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
- },
- {
-  "id": "2612.45391",
-  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-  "votes": 69,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45391"
  },
  {
   "id": "2612.32044",
@@ -203,6 +210,13 @@
   "url": "https://arxiv.org/abs/2612.19990"
  },
  {
+  "id": "2612.47620",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "votes": 63,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47620"
+ },
+ {
   "id": "2612.34357",
   "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
   "votes": 62,
@@ -222,20 +236,6 @@
   "votes": 61,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.31362"
- },
- {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 61,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
- },
- {
-  "id": "2612.47620",
-  "title": "Learning the dynamics of clinical trajectories during hospitalization",
-  "votes": 61,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47620"
  },
  {
   "id": "2612.35514",
