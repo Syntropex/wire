@@ -105,6 +105,13 @@
   "url": "https://arxiv.org/abs/2612.35593"
  },
  {
+  "id": "2612.47164",
+  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "votes": 91,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47164"
+ },
+ {
   "id": "2612.28817",
   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
   "votes": 90,
@@ -138,13 +145,6 @@
   "votes": 82,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
- },
- {
-  "id": "2612.47164",
-  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 82,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47164"
  },
  {
   "id": "2612.10994",
@@ -231,18 +231,18 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 59,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29132"
- },
- {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 56,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
  },
  {
   "id": "2612.25628",
@@ -259,6 +259,13 @@
   "url": "https://arxiv.org/abs/2612.36232"
  },
  {
+  "id": "2612.47620",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "votes": 53,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47620"
+ },
+ {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
   "votes": 52,
@@ -271,12 +278,5 @@
   "votes": 51,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.27404"
- },
- {
-  "id": "2612.29408",
-  "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-  "votes": 50,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29408"
  }
 ]
