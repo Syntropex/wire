@@ -1,17 +1,17 @@
 [
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 489,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.41291",
   "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
   "votes": 255,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41291"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 249,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.39766",
@@ -65,7 +65,7 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 108,
+  "votes": 110,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
  },
@@ -135,7 +135,7 @@
  {
   "id": "2612.44721",
   "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-  "votes": 80,
+  "votes": 82,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
  },
@@ -259,6 +259,13 @@
   "url": "https://arxiv.org/abs/2612.27404"
  },
  {
+  "id": "2612.47164",
+  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "votes": 51,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47164"
+ },
+ {
   "id": "2612.29408",
   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
   "votes": 50,
@@ -271,12 +278,5 @@
   "votes": 50,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39353"
- },
- {
-  "id": "2612.29072",
-  "title": "PEAR-Go: Learning to Use Robots Efficiently",
-  "votes": 49,
-  "date": "2026-12-18T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.29072"
  }
 ]
