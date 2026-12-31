@@ -21,18 +21,18 @@
   "url": "https://arxiv.org/abs/2612.37536"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 219,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.41450",
   "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
   "votes": 204,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41450"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 202,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.34628",
@@ -86,7 +86,7 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 97,
+  "votes": 100,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
  },
