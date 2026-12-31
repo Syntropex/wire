@@ -35,18 +35,18 @@
   "url": "https://arxiv.org/abs/2612.34628"
  },
  {
+  "id": "2612.45408",
+  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+  "votes": 175,
+  "date": "2026-12-29T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45408"
+ },
+ {
   "id": "2612.18102",
   "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
   "votes": 168,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.18102"
- },
- {
-  "id": "2612.45408",
-  "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 167,
-  "date": "2026-12-29T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45408"
  },
  {
   "id": "2612.12272",
@@ -70,18 +70,18 @@
   "url": "https://arxiv.org/abs/2612.33656"
  },
  {
+  "id": "2612.41456",
+  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+  "votes": 101,
+  "date": "2026-12-28T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.41456"
+ },
+ {
   "id": "2612.36899",
   "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
   "votes": 100,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36899"
- },
- {
-  "id": "2612.41456",
-  "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
-  "votes": 100,
-  "date": "2026-12-28T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.41456"
  },
  {
   "id": "2612.37079",
@@ -107,14 +107,14 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 88,
+  "votes": 90,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 86,
+  "votes": 87,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
  },
