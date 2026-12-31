@@ -2,7 +2,7 @@
  {
   "id": "2612.45408",
   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 340,
+  "votes": 341,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45408"
  },
@@ -91,6 +91,13 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.47164",
+  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "votes": 96,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47164"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 91,
@@ -103,13 +110,6 @@
   "votes": 91,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
- },
- {
-  "id": "2612.47164",
-  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 91,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47164"
  },
  {
   "id": "2612.28817",
@@ -175,6 +175,13 @@
   "url": "https://arxiv.org/abs/2612.35112"
  },
  {
+  "id": "2612.45391",
+  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+  "votes": 69,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45391"
+ },
+ {
   "id": "2612.32044",
   "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
   "votes": 66,
@@ -217,6 +224,20 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 61,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
+  "id": "2612.47620",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "votes": 61,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47620"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -231,32 +252,11 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 60,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
- },
- {
-  "id": "2612.47620",
-  "title": "Learning the dynamics of clinical trajectories during hospitalization",
-  "votes": 60,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47620"
- },
- {
   "id": "2612.29132",
   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
   "votes": 58,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29132"
- },
- {
-  "id": "2612.45391",
-  "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-  "votes": 56,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45391"
  },
  {
   "id": "2612.25628",
