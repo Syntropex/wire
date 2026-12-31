@@ -2,7 +2,7 @@
  {
   "id": "2612.45408",
   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 489,
+  "votes": 339,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45408"
  },
@@ -65,7 +65,7 @@
  {
   "id": "2612.45409",
   "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 110,
+  "votes": 111,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45409"
  },
@@ -138,6 +138,13 @@
   "votes": 82,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44721"
+ },
+ {
+  "id": "2612.47164",
+  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "votes": 82,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47164"
  },
  {
   "id": "2612.10994",
@@ -231,6 +238,13 @@
   "url": "https://arxiv.org/abs/2612.29132"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 56,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.25628",
   "title": "FEAL: The First Exam for Agentic Laboratories",
   "votes": 55,
@@ -252,13 +266,6 @@
   "url": "https://arxiv.org/abs/2612.34550"
  },
  {
-  "id": "2612.47164",
-  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 52,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47164"
- },
- {
   "id": "2612.27404",
   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
   "votes": 51,
@@ -271,12 +278,5 @@
   "votes": 50,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.29408"
- },
- {
-  "id": "2612.39353",
-  "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-  "votes": 50,
-  "date": "2026-12-25T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39353"
  }
 ]
