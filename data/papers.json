@@ -37,7 +37,7 @@
  {
   "id": "2612.45408",
   "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
-  "votes": 175,
+  "votes": 190,
   "date": "2026-12-29T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45408"
  },
@@ -84,6 +84,13 @@
   "url": "https://arxiv.org/abs/2612.36899"
  },
  {
+  "id": "2612.45409",
+  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+  "votes": 94,
+  "date": "2026-12-30T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.45409"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 91,
@@ -103,13 +110,6 @@
   "votes": 90,
   "date": "2026-12-18T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.28817"
- },
- {
-  "id": "2612.45409",
-  "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
-  "votes": 90,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45409"
  },
  {
   "id": "2612.44245",
