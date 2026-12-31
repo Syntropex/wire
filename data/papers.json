@@ -70,6 +70,13 @@
   "url": "https://arxiv.org/abs/2612.45409"
  },
  {
+  "id": "2612.47164",
+  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+  "votes": 102,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47164"
+ },
+ {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
   "votes": 101,
@@ -89,13 +96,6 @@
   "votes": 100,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36899"
- },
- {
-  "id": "2612.47164",
-  "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 97,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47164"
  },
  {
   "id": "2612.37079",
@@ -147,6 +147,13 @@
   "url": "https://arxiv.org/abs/2612.44721"
  },
  {
+  "id": "2612.48994",
+  "title": "Omni Agents' Last Exam",
+  "votes": 80,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48994"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
@@ -166,13 +173,6 @@
   "votes": 75,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45391"
- },
- {
-  "id": "2612.48994",
-  "title": "Omni Agents' Last Exam",
-  "votes": 75,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48994"
  },
  {
   "id": "2612.29160",
