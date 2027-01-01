@@ -93,7 +93,7 @@
  {
   "id": "2612.48994",
   "title": "Omni Agents' Last Exam",
-  "votes": 95,
+  "votes": 96,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48994"
  },
@@ -210,6 +210,13 @@
   "url": "https://arxiv.org/abs/2612.31362"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 61,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.35514",
   "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
   "votes": 60,
@@ -222,13 +229,6 @@
   "votes": 60,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39625"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 60,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.36232",
