@@ -58,7 +58,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 118,
+  "votes": 119,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -100,7 +100,7 @@
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 98,
+  "votes": 99,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
  },
@@ -161,6 +161,13 @@
   "url": "https://arxiv.org/abs/2612.35524"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 75,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.35112",
   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
   "votes": 71,
@@ -173,13 +180,6 @@
   "votes": 71,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47620"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 70,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.32044",
