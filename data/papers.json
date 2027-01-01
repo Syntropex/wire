@@ -65,7 +65,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 110,
+  "votes": 111,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -93,7 +93,7 @@
  {
   "id": "2612.48994",
   "title": "Omni Agents' Last Exam",
-  "votes": 94,
+  "votes": 95,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48994"
  },
@@ -170,7 +170,7 @@
  {
   "id": "2612.47620",
   "title": "Learning the dynamics of clinical trajectories during hospitalization",
-  "votes": 68,
+  "votes": 69,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47620"
  },
@@ -224,18 +224,18 @@
   "url": "https://arxiv.org/abs/2612.39625"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 57,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.36232",
   "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
   "votes": 54,
   "date": "2026-12-24T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.36232"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 54,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.34550",
