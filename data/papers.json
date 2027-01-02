@@ -100,14 +100,14 @@
  {
   "id": "2612.44245",
   "title": "When Agents Can Rewrite Model Weights",
-  "votes": 99,
+  "votes": 100,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.44245"
  },
  {
   "id": "2612.48821",
   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 95,
+  "votes": 97,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48821"
  },
@@ -259,18 +259,18 @@
   "url": "https://arxiv.org/abs/2612.47191"
  },
  {
+  "id": "2612.39189",
+  "title": "MetaEnv: Learning to Build an Agent-Native World",
+  "votes": 47,
+  "date": "2027-01-01T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39189"
+ },
+ {
   "id": "2612.48633",
   "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
   "votes": 46,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48633"
- },
- {
-  "id": "2612.39189",
-  "title": "MetaEnv: Learning to Build an Agent-Native World",
-  "votes": 45,
-  "date": "2027-01-01T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39189"
  },
  {
   "id": "2612.43893",
