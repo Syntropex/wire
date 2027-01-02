@@ -58,7 +58,7 @@
  {
   "id": "2612.48821",
   "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 125,
+  "votes": 127,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48821"
  },
@@ -238,18 +238,18 @@
   "url": "https://arxiv.org/abs/2612.36232"
  },
  {
+  "id": "2612.39189",
+  "title": "MetaEnv: Learning to Build an Agent-Native World",
+  "votes": 53,
+  "date": "2027-01-01T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39189"
+ },
+ {
   "id": "2612.34550",
   "title": "Ichnia: From General to Medical Deep Research",
   "votes": 52,
   "date": "2026-12-22T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.34550"
- },
- {
-  "id": "2612.39189",
-  "title": "MetaEnv: Learning to Build an Agent-Native World",
-  "votes": 52,
-  "date": "2027-01-01T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39189"
  },
  {
   "id": "2612.43788",
@@ -275,7 +275,7 @@
  {
   "id": "2612.48539",
   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-  "votes": 46,
+  "votes": 47,
   "date": "2027-01-01T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48539"
  }
