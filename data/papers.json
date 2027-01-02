@@ -58,7 +58,7 @@
  {
   "id": "2612.47164",
   "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
-  "votes": 120,
+  "votes": 121,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47164"
  },
@@ -149,7 +149,7 @@
  {
   "id": "2612.45391",
   "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
-  "votes": 79,
+  "votes": 80,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.45391"
  },
@@ -168,18 +168,18 @@
   "url": "https://arxiv.org/abs/2612.35524"
  },
  {
+  "id": "2612.47620",
+  "title": "Learning the dynamics of clinical trajectories during hospitalization",
+  "votes": 72,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.47620"
+ },
+ {
   "id": "2612.35112",
   "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
   "votes": 71,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35112"
- },
- {
-  "id": "2612.47620",
-  "title": "Learning the dynamics of clinical trajectories during hospitalization",
-  "votes": 71,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.47620"
  },
  {
   "id": "2612.32044",
@@ -254,14 +254,14 @@
  {
   "id": "2612.47191",
   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
-  "votes": 48,
+  "votes": 49,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47191"
  },
  {
   "id": "2612.39189",
   "title": "MetaEnv: Learning to Build an Agent-Native World",
-  "votes": 47,
+  "votes": 48,
   "date": "2027-01-01T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39189"
  },
@@ -273,10 +273,10 @@
   "url": "https://arxiv.org/abs/2612.48633"
  },
  {
-  "id": "2612.43893",
-  "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
-  "votes": 40,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.43893"
+  "id": "2612.48539",
+  "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+  "votes": 41,
+  "date": "2027-01-01T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48539"
  }
 ]
