@@ -119,6 +119,13 @@
   "url": "https://arxiv.org/abs/2612.35593"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 87,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.31363",
   "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
   "votes": 85,
@@ -131,13 +138,6 @@
   "votes": 85,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.32186"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 85,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.44721",
@@ -266,17 +266,17 @@
   "url": "https://arxiv.org/abs/2612.48633"
  },
  {
+  "id": "2612.39189",
+  "title": "MetaEnv: Learning to Build an Agent-Native World",
+  "votes": 41,
+  "date": "2027-01-01T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39189"
+ },
+ {
   "id": "2612.43893",
   "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
   "votes": 40,
   "date": "2026-12-30T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.43893"
- },
- {
-  "id": "2612.45443",
-  "title": "HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors",
-  "votes": 36,
-  "date": "2026-12-30T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.45443"
  }
 ]
