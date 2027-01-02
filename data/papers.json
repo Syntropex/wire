@@ -70,18 +70,18 @@
   "url": "https://arxiv.org/abs/2612.45409"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 108,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.48994",
   "title": "Omni Agents' Last Exam",
   "votes": 107,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48994"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 107,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.33656",
@@ -252,18 +252,18 @@
   "url": "https://arxiv.org/abs/2612.43788"
  },
  {
+  "id": "2612.39189",
+  "title": "MetaEnv: Learning to Build an Agent-Native World",
+  "votes": 50,
+  "date": "2027-01-01T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.39189"
+ },
+ {
   "id": "2612.47191",
   "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
   "votes": 49,
   "date": "2026-12-31T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.47191"
- },
- {
-  "id": "2612.39189",
-  "title": "MetaEnv: Learning to Build an Agent-Native World",
-  "votes": 48,
-  "date": "2027-01-01T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.39189"
  },
  {
   "id": "2612.48633",
@@ -275,7 +275,7 @@
  {
   "id": "2612.48539",
   "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
-  "votes": 41,
+  "votes": 43,
   "date": "2027-01-01T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.48539"
  }
