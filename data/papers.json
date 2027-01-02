@@ -77,6 +77,13 @@
   "url": "https://arxiv.org/abs/2612.48994"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 104,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.33656",
   "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
   "votes": 101,
@@ -89,13 +96,6 @@
   "votes": 101,
   "date": "2026-12-28T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.41456"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 101,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.36899",
