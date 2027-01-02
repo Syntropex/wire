@@ -105,6 +105,13 @@
   "url": "https://arxiv.org/abs/2612.44245"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 94,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.37079",
   "title": "Parallelizing Flows for One-Pass Action Generation",
   "votes": 91,
@@ -117,13 +124,6 @@
   "votes": 91,
   "date": "2026-12-23T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35593"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 89,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.31363",
@@ -268,7 +268,7 @@
  {
   "id": "2612.39189",
   "title": "MetaEnv: Learning to Build an Agent-Native World",
-  "votes": 43,
+  "votes": 45,
   "date": "2027-01-01T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.39189"
  },
