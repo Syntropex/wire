@@ -147,6 +147,13 @@
   "url": "https://arxiv.org/abs/2612.45391"
  },
  {
+  "id": "2612.48821",
+  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+  "votes": 79,
+  "date": "2026-12-31T00:00:00.000Z",
+  "url": "https://arxiv.org/abs/2612.48821"
+ },
+ {
   "id": "2612.10994",
   "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
   "votes": 77,
@@ -159,13 +166,6 @@
   "votes": 75,
   "date": "2026-12-25T00:00:00.000Z",
   "url": "https://arxiv.org/abs/2612.35524"
- },
- {
-  "id": "2612.48821",
-  "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-  "votes": 75,
-  "date": "2026-12-31T00:00:00.000Z",
-  "url": "https://arxiv.org/abs/2612.48821"
  },
  {
   "id": "2612.35112",
